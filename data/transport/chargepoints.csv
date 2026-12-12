@@ -1,0 +1,8 @@
+osm_id,name,operator,capacity,access,fee,wheelchair,lat,lon
+node/12881055558,Leicester Supercharger,Tesla,12,yes,yes,,52.667574,-1.167562
+node/14155034056,Blink,Blink,,,,,52.635449,-1.128692
+node/3274533413,Highcross Electric Car Charging Station,Highcross Shopping Centre,,,,,52.638816,-1.138672
+node/3274533414,,Leicester City Council,,,,,52.631432,-1.134592
+way/1302359868,,,,,,yes,52.602477,-1.105766
+way/1390768969,,Gridserve,,,,,52.657721,-1.083399
+way/1583795937,Sainsbury's Smart Charge,Sainsbury's,12,yes,,,52.667776,-1.106756

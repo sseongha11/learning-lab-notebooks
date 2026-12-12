@@ -1,0 +1,1670 @@
+ATCOCode,CommonName,Street,Indicator,Bearing,LocalityName,Easting,Northing,Longitude,Latitude,StopType,BusStopType,Status
+269000T01,Town Hall Square,Every Street,adj,N,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269018589,Rail Station,London Road,outside,,Leicester,7,0,-7.5571602,49.7668072,RSE,,inactive
+269030000,High Street H14,High Street,outside,E,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269030001,Gravel Street,GRAVEL STREET,Stand BJ,NE,Leicester,458641,304935,-1.134862,52.639022,BCT,MKD,active
+269030002,High Street H16,High Street,outside,NE,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269030003,High Street H17 ,High Street,outside,NE,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269030004,St Peter's Lane,St Peter's Lane,Stand AK,NE,Leicester,458636,304801,-1.134959,52.637814,BCT,MKD,active
+269030005,Haymarket,Belgrave Gate,H19 ,NE,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269030006,Haymarket,Belgrave Gate,H20,SW,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269030007,Bramcote Road,Rowley Fields Avenue,opp,E,Leicester,457058,301970,-1.158763,52.612534,BCT,MKD,active
+269030008,Barbara Road,Dumbleton Avenue,adj,N,Leicester,457058,302270,-1.158711,52.615231,BCT,MKD,active
+269030009,Orchard Street,Belgrave Gate,Stand BF,N,Leicester,458956,305119,-1.130174,52.640638,BCT,MKD,active
+269030010,Abbey Street,Abbey Street,Stand BE,NW,Leicester,458827,304982,-1.132105,52.63942,BCT,MKD,active
+269030010A,Mansfield House,Belgrave Gate,Stand BL,NE,Leicester,458869,304922,-1.131495,52.638877,BCT,MKD,inactive
+269030011,Gravel Street,Gravel Street,Stand BD,NE,Leicester,458659,304948,-1.134593,52.639133,BCT,MKD,active
+269030011A,St Margaret's Bus Station,Gravel Street,Set Down Only,,Leicester,7,0,-7.5571602,49.7668072,BCE,,inactive
+269030012,Thorpe Street,Braunstone Gate,adj,NE,Leicester,457976,304092,-1.144831,52.631514,BCT,MKD,active
+269030013,George Street,Belgrave Gate,opp,N,Leicester,459025,305272,-1.129128,52.642006,BCT,MKD,active
+269030014,Leicester College,BELGRAVE GATE,adj,N,Belgrave,459138,305486,-1.127416,52.643915,BCT,MKD,active
+269030015,Abbey Park Street,Belgrave Road,adj,N,Belgrave,459241,305700,-1.125859,52.645829,BCT,MKD,active
+269030016,Donaldson Road,Belgrave Road,opp,N,Belgrave,459320,305881,-1.124659,52.647448,BCT,MKD,active
+269030017,Law Street,Belgrave Road,adj,N,Belgrave,459462,306173,-1.122508,52.650057,BCT,MKD,active
+269030018,Slater Street,Frog Island,opp,N,Frog Island,458078,305196,-1.143135,52.641425,BCT,MKD,active
+269030019,Slater Street,Frog Island,adj,S,Frog Island,458081,305216,-1.143087,52.641604,BCT,MKD,active
+269030020,Cumberland Street,Highcross Street,adj,S,Black Friars,458246,304881,-1.140708,52.638575,BCT,MKD,active
+269030021,The New Joiners,Sanvey Gate,adj,E,Frog Island,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269030022,Pasture Lane,Sanvey Gate,adj,E,Frog Island,458415,305053,-1.13818,52.640103,BCT,MKD,active
+269030023,Pasture Lane,Sanvey Gate,opp,W,Frog Island,458438,305046,-1.137841,52.640038,BCT,MKD,active
+269030024,The New Joiners,Sanvey Gate,opp,W,Frog Island,458308,304999,-1.139771,52.639629,BCT,MKD,active
+269030025,St Margaret's Pastures,St Margaret's Way,opp,NW,Abbey Park,458388,305202,-1.138553,52.641445,BCT,MKD,active
+269030026,Blackbird Road,Abbey Lane,adjacent,N,Abbey Park,458322,306239,-1.13935,52.6507698,BCT,MKD,active
+269030027,Space Centre,Abbey Lane,near,N,Abbey Park,458374,306468,-1.138541,52.6528227,BCT,MKD,active
+269030028,Chale Road,Abbey Lane,opp,NE,Leicester,458482,306747,-1.1368953,52.655319,BCT,MKD,active
+269030029,Chale Road,Abbey Lane,adj,S,Leicester,458494,306727,-1.136717,52.655142,BCT,MKD,active
+269030030,Space Centre,Abbey Lane,by,S,Abbey Park,458427,306558,-1.137737,52.65363,BCT,MKD,active
+269030031,St Margaret's Pastures,St Margarets Way,adj,SE,Abbey Park,458400,305227,-1.138371,52.641669,BCT,MKD,active
+269030032,Abbey Park Street,Abbey Park Road,opp,NW,Belgrave,459104,305696,-1.127884,52.645808,BCT,MKD,active
+269030033,Abbey Park,Abbey Park Road,adj,NW,Abbey Park,458884,305885,-1.1311067,52.6475271,BCT,MKD,active
+269030034,Abbey Meadows,Abbey Park Road,opp,NW,Abbey Park,458732,306000,-1.133328,52.648581,BCT,MKD,active
+269030035,Swithland Avenue,Abbey Park Road,opp,W,Abbey Park,458574,306101,-1.13564,52.64951,BCT,MKD,active
+269030036,Abbey Lane,Abbey Park Road,E Bound,E,Abbey Park,458366,306174,-1.138706,52.650185,BCT,MKD,active
+269030037,Swithland Avenue,Abbey Park Road,adj,E,Abbey Park,458581,306117,-1.135539,52.649649,BCT,MKD,active
+269030038,Abbey Meadows,Abbey Park Road,adj,SE,Abbey Park,458729,306019,-1.1333736,52.6487484,BCT,MKD,active
+269030039,Abbey Park,Abbey Park Road,opp,SE,Abbey Park,458941,305860,-1.1302687,52.6472962,BCT,MKD,active
+269030040,Abbey Lane,Beaumont Leys Lane,adjacent,W,Belgrave,458541,306900,-1.135991,52.656692,BCT,MKD,active
+269030041,Parker Drive,Beaumont Leys Lane,opposite,W,Leicester,458227,307035,-1.140609,52.657939,BCT,MKD,active
+269030042,Heacham Drive,Beaumont Leys Lane,just after,W,Leicester,457898,307175,-1.145448,52.659233,BCT,MKD,active
+269030043,Devonshire Road,Blackbird Road,opp,N,Abbey Park,458004,306139,-1.144063,52.649909,BCT,MKD,active
+269030044,B&Q,Blackbird Road,outside,W,Abbey Park,458257,306183,-1.140316,52.650277,BCT,MKD,active
+269030045,Devonshire Road,Blackbird Road,adj,S,Abbey Park,458028,306138,-1.1437131,52.6498934,BCT,MKD,inactive
+269030046,Somerset Avenue,Parker Drive,N Bound,N,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269030047,Somerset Avenue,Parker Drive,opp,S,Leicester,457985,306530,-1.144275,52.653426,BCT,MKD,active
+269030048,Somerset Avenue,Parker Drive,outside,SE,Leicester,458011,306349,-1.143922,52.651796,BCT,MKD,active
+269030049,Danbury Drive,Somerset Avenue,opp,NW,Leicester,457941,306411,-1.1449511,52.6523567,BCT,MKD,active
+269030050,Wiltshire Road,Somerset Avenue,opp,NW,Leicester,457781,306479,-1.1473041,52.652985,BCT,MKD,active
+269030051,Wiltshire Road,Somerset Avenue,adj,SE,Leicester,457702,306550,-1.148454,52.653635,BCT,MKD,active
+269030052,Danbury Drive,Somerset Avenue,adj,SE,Leicester,457893,306442,-1.1456552,52.6526405,BCT,MKD,active
+269030053,Milverton Avenue,Avebury Avenue,opposite,E,Leicester,457520,306365,-1.151177,52.651992,BCT,MKD,active
+269030054,Minster Crescent,Avebury Avenue,adj,E,Leicester,457748,306389,-1.147802,52.652183,BCT,MKD,active
+269030055,Minster Crescent,Avebury Avenue,opp,W,Leicester,457790,306374,-1.147184,52.652044,BCT,MKD,active
+269030056,Milverton Avenue,Avebury Avenue,adj,W,Leicester,457492,306365,-1.15159,52.651995,BCT,MKD,active
+269030057,Somerset Avenue,Burnham Drive,opposite,N,Leicester,457624,306596,-1.149599,52.654057,BCT,MKD,active
+269030058,Babingley Drive,Burnham Drive,opp,N,Leicester,457726,306853,-1.148047,52.656357,BCT,MKD,active
+269030059,Babingley Drive,Burnham Drive,adj,S,Leicester,457731,306841,-1.147975,52.656248,BCT,MKD,active
+269030060,Somerset Avenue,Burnham Drive,adj,S,Leicester,457636,306606,-1.14942,52.654146,BCT,MKD,active
+269030061,Dersingham Road,Babingley Drive,opp,W,Leicester,457972,306705,-1.144436,52.655,BCT,MKD,inactive
+269030062,Soar Lane,Northgate Street,adj,NW,Leicester,458159,305032,-1.141966,52.639942,BCT,MKD,active
+269030063,Soar Lane,Northgate Street,opp,SE,Leicester,458191,304990,-1.141501,52.639561,BCT,MKD,active
+269030064,Dersingham Road,Babingley Drive,adj,E,Leicester,457995,306703,-1.144097,52.65498,BCT,MKD,inactive
+269030065,Rossett Drive,Heacham Drive,outside,E,Leicester,457653,306948,-1.149109,52.657218,BCT,MKD,active
+269030066,St Peters Lane,St Peters Lane,outside,W,Leicester,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269030067,Abbey Park Street,Abbey Park Road,outside,SE,Belgrave,459127,305708,-1.127542,52.645914,BCT,MKD,active
+269030068,B&Q,Blackbird Road,opposite,E,Abbey Park,458231,306213,-1.140695,52.65055,BCT,MKD,active
+269030069,Devonshire Road,St Margaret's Way,adjacent,N,Abbey Park,458282,306080,-1.1399693,52.6493449,BCT,MKD,active
+269030070,St Margaret's Bus Station,New Road,Stand SA,,Leicester,458669,304974,-1.134441,52.639366,BCS,,active
+269030071,St Margaret's Bus Station,,Stand SB,,Leicester,458668,304985,-1.134454,52.639465,BCS,,active
+269030072,St Margaret's Bus Station,,Stand SC,,Leicester,458671,304988,-1.134409,52.639491,BCS,,active
+269030073,St Margaret's Bus Station,,Stand SD,,Leicester,458674,304991,-1.134364,52.639518,BCS,,active
+269030074,St Margaret's Bus Station,,Stand SE,,Leicester,458679,304994,-1.13429,52.639544,BCS,,active
+269030075,St Margaret's Bus Station,,Stand SF,,Leicester,458683,304997,-1.13423,52.639571,BCS,,active
+269030076,St Margaret's Bus Station,,Stand SG,,Leicester,458686,304999,-1.134185,52.639588,BCS,,active
+269030077,St Margaret's Bus Station,,Stand SH,,Leicester,458690,305002,-1.134126,52.639615,BCS,,active
+269030078,St Margaret's Bus Station,,Stand SJ,,Leicester,458693,305005,-1.134081,52.639642,BCS,,active
+269030079,St Margaret's Bus Station,,Stand SK,,Leicester,458697,305008,-1.134021,52.639668,BCS,,active
+269030080,St Margaret's Bus Station,Gravel Street,Stand Z5,,Leicester,458694,304978,-1.134071,52.639399,BCS,,inactive
+269030081,Devonshire Road,St Margaret's Way,opp,S,Abbey Park,458299,306081,-1.1397179,52.649352,BCT,MKD,active
+269030082,St Margaret's Bus Station,,Stand SL,,Leicester,458701,305011,-1.133962,52.639695,BCS,,active
+269030083,St Margaret's Bus Station,,Stand SM,,Leicester,458705,305014,-1.133902,52.639721,BCS,,active
+269030084,St Margaret's Bus Station,,Stand SN,,Leicester,458709,305017,-1.133842,52.639748,BCS,,active
+269030085,St Margaret's Bus Station,,Stand SP,,Leicester,458713,305020,-1.133783,52.639774,BCS,,active
+269030086,St Margaret's Bus Station,,Stand SQ,,Leicester,458716,305022,-1.133738,52.639792,BCS,,active
+269030087,St Margaret's Bus Station,,Stand SR,,Leicester,458720,305025,-1.133678,52.639819,BCS,,active
+269030088,St Margaret's Bus Station,,Stand SS,,Leicester,458723,305027,-1.133634,52.639836,BCS,,active
+269030089,St Margaret's Bus Station,,Stand ST,,Leicester,458726,305030,-1.133589,52.639863,BCS,,active
+269030090,St Margaret's Bus Station,,Stand SU,,Leicester,458730,305032,-1.133529,52.63988,BCS,,active
+269030091,St Margaret's Bus Station,,Stand SV,,Leicester,458734,305034,-1.13347,52.639898,BCS,,active
+269030092,St Margaret's Bus Station,New Road,Stand SW,,Leicester,458738,305037,-1.13341,52.639924,BCS,,active
+269030093,St Margaret's Bus Station,,Stand SX,,Leicester,458740,305039,-1.13338,52.639942,BCS,,active
+269030101,Haymarket,Haymarket,H1,NE,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269030102,St Margaret's Bus Station,Gravel Street,Stand Z4,NE,Leicester,458714,304990,-1.133768,52.639506,BCT,MKD,inactive
+269030103,St Margaret's Bus Station,Gravel Street,Stand Z3,NE,Leicester,458730,305001,-1.133537,52.639604,BCT,MKD,inactive
+269030104,St Margaret's Bus Station,Gravel Street,Stand Z2,NE,Leicester,458748,305013,-1.133264,52.639707,BCT,MKD,inactive
+269030105,St Margaret's Bus Station,Gravel Street,Stand Z1,NE,Leicester,458767,305025,-1.132984,52.639813,BCT,MKD,inactive
+269030106,Savoy Street,Savoy Street,Stand BA,NW,Leicester,458821,304861,-1.132211,52.638335,BCT,MKD,active
+269030107,Savoy Street,Savoy Street,Stand BB,NW,Leicester,458807,304872,-1.132424,52.638436,BCT,MKD,active
+269030108,Savoy Street,Savoy Street,Stand BC,NW,Leicester,458793,304884,-1.13263,52.638542,BCT,MKD,active
+269030109,Haymarket,Belgrave Gate,H9,NE,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269030110,Ullswater Street,Eastern Boulevard,adj,S,Leicester,458159,303684,-1.142203,52.627825,BCT,HAR,active
+269030111,Lidl,Upperton Road,adj,W,West End,457919,303447,-1.145794,52.625716,BCT,HAR,inactive
+269030112,St Peter's Lane,St Peters Lane,Stand AA,SW,Leicester,458621,304776,-1.135186,52.637589,BCT,MKD,active
+269030113,St Peter's Lane,St Peters Lane,Stand AB,SW,Leicester,458607,304766,-1.135397,52.637507,BCT,MKD,active
+269030114,Causeway Lane,Causeway Lane,Stand AC,W,Leicester,458527,304775,-1.136574,52.637592,BCT,MKD,active
+269030115,Causeway Lane,Causeway Lane,Stand AD,W,Leicester,458503,304774,-1.136929,52.637586,BCT,MKD,active
+269030116,Causeway Lane,Causeway Lane,Stand AE,W,Leicester,458481,304775,-1.137254,52.637597,BCT,MKD,active
+269030117,Causeway Lane,Causeway Lane,Stand AF,W,Leicester,458455,304777,-1.137638,52.637618,BCT,MKD,active
+269030118,Causeway Lane,Causeway Lane,Stand AG,E,Leicester,458490,304791,-1.137118,52.63774,BCT,MKD,active
+269030119,Causeway Lane,Causeway Lane,Stand AH,E,Leicester,458510,304791,-1.136823,52.637738,BCT,MKD,active
+269030120,Causeway Lane,Causeway Lane,Stand AJ,E,Leicester,458532,304792,-1.136497,52.637744,BCT,MKD,active
+269030121,Haymarket,Haymarket,Stand BE,SW,Leicester,458784,304663,-1.132797,52.636558,BCT,MKD,inactive
+269030122,Church Gate,Church Gate,Bay 2,NW,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269030123,Sandacre Street,Mansfield Street,opp,SW,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269030125,Church Gate,Church Gate,Stand BF,NW,Leicester,458689,304722,-1.13419,52.637098,BCT,MKD,inactive
+269030126,St Margaret's Bus Station,Gravel Street,Set Down Only,,Leicester,458765,305040,-1.133011,52.639948,BCS,,inactive
+269030127,Church Gate,Church Gate,NW Bound,N,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269031000,Gas Museum,Aylestone Road,opp,S,Aylestone,458230,302417,-1.141377,52.616428,BCT,MKD,active
+269031001,Boundary Road,Aylestone Road,opp,S,Aylestone,458180,302264,-1.142143,52.615058,BCT,MKD,active
+269031002,Cavendish Road,Aylestone Road,adj,S,Aylestone,458168,301970,-1.142372,52.612417,BCT,MKD,active
+269031003,Grace Road,Aylestone Road,adj,SW,Aylestone,458079,301734,-1.143727,52.610305,BCT,MKD,active
+269031004,Montrose School,Wigston Lane,adj,SE,Aylestone,457662,300566,-1.150086,52.599847,BCT,MKD,active
+269031005,Hampshire Road,Aylestone Road,adj,SW,Aylestone,457702,301373,-1.1493622,52.6071046,BCT,MKD,active
+269031006,Hall Lane,Aylestone Road,opposite,SW,Aylestone,457549,301161,-1.151653,52.605211,BCT,MKD,active
+269031007,Wigston Lane,Aylestone Road,adj,SW,Aylestone,457347,300895,-1.154681,52.602841,BCT,MKD,active
+269031008,Wigston Lane,Aylestone Road,opp,NE,Aylestone,457317,300880,-1.155127,52.602709,BCT,MKD,active
+269031009,Hall Lane,Aylestone Road,outside,NE,Aylestone,457566,301203,-1.151395,52.605586,BCT,MKD,active
+269031010,Hampshire Road,Aylestone Road,opp,NE,Aylestone,457796,301541,-1.14794,52.6086,BCT,MKD,active
+269031011,Grace Road,Aylestone Road,opp,NE,Aylestone,458013,301713,-1.1447108,52.6101188,BCT,MKD,active
+269031012,Cavendish Road,Aylestone Road,opp,N,Aylestone,458154,302009,-1.142572,52.612769,BCT,MKD,active
+269031013,Boundary Road,Aylestone Road,adj,N,Aylestone,458171,302278,-1.142273,52.615185,BCT,MKD,active
+269031014,Gas Museum,Aylestone Road,outside,NE,Aylestone,458237,302461,-1.141266,52.616823,BCT,MKD,active
+269031015,Middleton Street,Lutterworth Road,opp,SW,Aylestone,457259,300793,-1.155998,52.601933,BCT,MKD,active
+269031016,Marsden Lane,Lutterworth Road,opp,SW,Aylestone,457146,300641,-1.157693,52.600579,BCT,MKD,active
+269031017,Monsell Drive,Lutterworth Road,adj,S,Aylestone,457077,300362,-1.158759,52.598078,BCT,MKD,active
+269031018,Red House Road,Lutterworth Road,opp,N,Leicester,457017,299678,-1.159763,52.591936,BCT,MKD,active
+269031019,Monsell Drive,Lutterworth Road,opp,N,Aylestone,457059,300360,-1.159025,52.598062,BCT,MKD,active
+269031020,Marsden Lane,Lutterworth Road,adj,NE,Aylestone,457195,300745,-1.156951,52.601509,BCT,MKD,active
+269031021,Heathcott Road,Saffron Lane,near,N,Aylestone,458440,301146,-1.1385,52.604981,BCT,MKD,active
+269031022,Wren Close,Saffron Lane,adj,N,Aylestone,458506,301384,-1.137484,52.607113,BCT,MKD,active
+269031023,Recreation Ground,Saffron Lane,opp,N,Aylestone,458531,301548,-1.137086,52.608585,BCT,MKD,active
+269031024,Lansdowne Road,Saffron Lane,outside,N,Aylestone,458576,301783,-1.13638,52.610692,BCT,MKD,active
+269031025,Lothair Road,Saffron Lane,adj,N,Aylestone,458529,302012,-1.137033,52.612756,BCT,MKD,active
+269031026,Lothair Road,Saffron Lane,opp,S,Aylestone,458552,301972,-1.136701,52.612394,BCT,MKD,active
+269031027,Aylestone Leisure Centre,Knighton Lane East,adj,E,Aylestone,458728,301708,-1.134149,52.610002,BCT,MKD,active
+269031028,Lorraine Road,Milligan Road,outside,N,Aylestone,458112,301103,-1.143351,52.604629,BCT,MKD,active
+269031029,Duncan Road,Milligan Road,near,N,Aylestone,458192,301311,-1.142133,52.606491,BCT,MKD,active
+269031030,Manners Road,Milligan Road,opp,N,Aylestone,458262,301492,-1.141068,52.60811,BCT,MKD,active
+269031031,Manners Road,Milligan Road,outside,S,Aylestone,458240,301411,-1.141407,52.607384,BCT,MKD,active
+269031032,Milligan Road,Duncan Road,W Bound,W,Aylestone,458108,301231,-1.143387,52.60578,BCT,MKD,active
+269031033,Aylestone Road,Duncan Road,outside,E,Aylestone,457802,301400,-1.147876,52.607332,BCT,MKD,active
+269031034,Milligan Road,Duncan Road,E Bound,SE,Aylestone,458191,301206,-1.142166,52.605547,BCT,MKD,active
+269031035,St Andrews Church,Middleton Street,opp,NW,Aylestone,457162,300953,-1.157403,52.603382,BCT,MKD,active
+269031036,St Andrews Church,Middleton Street,outside,SE,Aylestone,457136,301023,-1.157774,52.604014,BCT,MKD,active
+269031037,Lutterworth Road,Glenhills Way,W Bound,W,Aylestone,457162,300107,-1.157548,52.595777,BCT,MKD,active
+269031038,Lutterworth Road,Glenhills Way,E Bound,E,Aylestone,457133,300147,-1.15797,52.59614,BCT,MKD,active
+269031039,Lutterworth Road,Gilmorton Avenue,just after,W,Leicester,457004,299955,-1.1599124,52.5944317,BCT,MKD,active
+269031040,Hopyard Close,Gilmorton Avenue,adj,NW,Leicester,456796,299994,-1.1629761,52.594804,BCT,MKD,inactive
+269031041,Holts Close,Gilmorton Avenue,Adj,S,Leicester,456522,299863,-1.167043,52.5936549,BCT,MKD,active
+269031042,Lockhouse Close,Gilmorton Avenue,adj,E,Leicester,456613,299755,-1.1657182,52.5926746,BCT,MKD,inactive
+269031043,Lockhouse Close,Gilmorton Avenue,opp,W,Leicester,456658,299743,-1.1650561,52.5925621,BCT,MKD,active
+269031044,Holts Close,Gilmorton Avenue,opp,N,Leicester,456488,299838,-1.1675492,52.5934337,BCT,MKD,active
+269031045,Kings Lock Close,Gilmorton Avenue,outside,E,Leicester,456650,300058,-1.1651203,52.5953945,BCT,MKD,active
+269031046,Hopyard Close,Gilmorton Avenue,opp,E,Leicester,456812,299999,-1.162739,52.5948472,BCT,MKD,active
+269031047,Amanda Road,Rushton Drive,outside,N,Leicester,456800,299809,-1.1629487,52.5931406,BCT,MKD,inactive
+269031048,Nuthall Grove,Amanda Road,opp,N,Glen Parva,456850,299731,-1.162218,52.59243,BCT,MKD,inactive
+269031049,Nuthall Grove,Amanda Road,adj,S,Glen Parva,456864,299732,-1.162012,52.592437,BCT,MKD,inactive
+269031050,Middleton Street,Wigston Lane,near,SE,Aylestone,457353,300801,-1.154609,52.601995,BCT,MKD,active
+269031051,Gilmorton Avenue,Lutterworth Road,opp,S,Leicester,457066,299909,-1.1590051,52.5940117,BCT,MKD,active
+269031052,Gilmorton Avenue,Lutterworth Road,adj,N,Leicester,457055,300051,-1.1591431,52.5952893,BCT,MKD,active
+269031053,Red House Road,Lutterworth Road,adj,S,Leicester,457020,299564,-1.159743,52.590915,BCT,MKD,active
+269032000,Boston Road,Bennion Road,adj,N,Beaumont Leys,456228,307670,-1.170051,52.663857,BCT,MKD,active
+269032001,Beaumont Way,Bennion Road,opp,N,Beaumont Leys,456263,307986,-1.169485,52.6666907,BCT,MKD,inactive
+269032002,Heatherbrook Road,Bennion Road,adj,N,Beaumont Leys,456171,308273,-1.170791,52.669284,BCT,MKD,active
+269032003,Pinewood Close,Bennion Road,opp,NE,Beaumont Leys,456334,308478,-1.168346,52.671109,BCT,MKD,active
+269032004,Leycroft Road,Bennion Road,opp,NE,Beaumont Leys,456793,308687,-1.161523,52.67294,BCT,MKD,active
+269032005,Leycroft Road,Bennion Road,adj,SW,Beaumont Leys,456720,308603,-1.162616,52.672193,BCT,MKD,active
+269032006,Pinewood Close,Bennion Road,adj,SW,Beaumont Leys,456306,308449,-1.168765,52.670852,BCT,MKD,active
+269032007,Heatherbrook Road,Bennion Road,opp,S,Beaumont Leys,456209,308342,-1.170217,52.6699,BCT,MKD,active
+269032008,Beaumont Centre,Bennion Road,Stand A,S,Beaumont Leys,456292,307880,-1.169069,52.665738,BCT,MKD,active
+269032009,Beaumont Centre,Bennion Road,Stand B,S,Beaumont Leys,456290,307865,-1.169101,52.665604,BCT,MKD,active
+269032010,Beaumont Centre,Bennion Road,Stand C,S,Beaumont Leys,456288,307847,-1.169133,52.665442,BCT,MKD,active
+269032011,Beaumont Centre,Bennion Road,Stand D,S,Beaumont Leys,456285,307830,-1.169181,52.66529,BCT,MKD,active
+269032012,Boston Road,Bennion Road,opp,S,Beaumont Leys,456236,307657,-1.169935,52.66374,BCT,MKD,active
+269032013,The Riding,Beaumont Lodge Road,opposite,W,Beaumont Leys,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269032014,Beaumont Lodge School,Astill Lodge Road,opp,N,Beaumont Leys,456816,308867,-1.161151,52.674556,BCT,MKD,active
+269032015,Kingsbridge Crescent,Astill Lodge Road,opp,NW,Beaumont Leys,456596,309015,-1.164379,52.675909,BCT,MKD,active
+269032016,Grayswood Drive,Astill Lodge Road,opp,W,Beaumont Leys,456300,308893,-1.168778,52.674843,BCT,MKD,active
+269032017,Ipswich Close,Astill Lodge Road,outside,SW,Beaumont Leys,456179,308798,-1.170583,52.674002,BCT,MKD,active
+269032018,Maplewell Drive,Astill Lodge Road,adj,SE,Beaumont Leys,456187,308496,-1.170516,52.671286,BCT,MKD,active
+269032019,Maplewell Drive,Astill Lodge Road,opp,NW,Beaumont Leys,456162,308511,-1.170883,52.671424,BCT,MKD,active
+269032020,Heatherbrook School,Astill Lodge Road,adj,N,Beaumont Leys,456031,308691,-1.1727955,52.6730519,BCT,MKD,active
+269032021,Ipswich Close,Astill Lodge Road,opposite,E,Beaumont Leys,456162,308806,-1.170833,52.674076,BCT,MKD,active
+269032022,Grayswood Drive,Astill Lodge Road,adj,E,Beaumont Leys,456342,308900,-1.168155,52.674902,BCT,MKD,active
+269032023,Kingsbridge Crescent,Astill Lodge Road,opposite,SE,Beaumont Leys,456722,308992,-1.16252,52.675689,BCT,MKD,active
+269032024,Beaumont Lodge School,Astill Lodge Road,o/s,SE,Beaumont Leys,456846,308814,-1.1607223,52.6740729,BCT,MKD,active
+269032025,Tolwell Road,Leycroft Road,opp,W,Beaumont Leys,457254,308238,-1.154783,52.668856,BCT,MKD,active
+269032026,Walkers Crisps,Leycroft Road,opp,NW,Beaumont Leys,457044,308324,-1.157874,52.669651,BCT,MKD,inactive
+269032027,Bursom Road,Leycroft Road,opp,NW,Beaumont Leys,456867,308521,-1.160457,52.67144,BCT,MKD,active
+269032028,Bursom Road,Leycroft Road,adj,SE,Beaumont Leys,456794,308611,-1.161521,52.672257,BCT,MKD,active
+269032029,Walkers Crisps,Leycroft Road,outside,SE,Beaumont Leys,456920,308479,-1.15968,52.671057,BCT,MKD,active
+269032030,Tolwell Road,Leycroft Road,adj,E,Beaumont Leys,457277,308251,-1.154441,52.66897,BCT,MKD,active
+269032031,Sheene Road,Boston Road,opp,NW,Beaumont Leys,455961,307763,-1.173982,52.664721,BCT,MKD,inactive
+269032032,Bennion Road,Boston Road,just before,E,Beaumont Leys,456170,308022,-1.170848,52.667028,BCT,MKD,inactive
+269032033,Amadis Road,Orwell Drive,adj,N,Beaumont Leys,456398,307603,-1.167549,52.663238,BCT,MKD,active
+269032034,Amadis Road,Orwell Drive,opp,S,Beaumont Leys,456328,307703,-1.168567,52.664144,BCT,MKD,active
+269032035,Beaumont Centre,Rutherford Road,Stand E,N,Beaumont Leys,456308,307832,-1.16884,52.665305,BCT,MKD,active
+269032036,Beaumont Centre,Rutherford Road,Stand F,N,Beaumont Leys,456303,307847,-1.168912,52.665441,BCT,MKD,active
+269032037,Beaumont Centre,Rutherford Road,Stand G,N,Beaumont Leys,456303,307887,-1.168905,52.6658,BCT,MKD,active
+269032038,Churchward Avenue,Beaumont Leys Lane,outside,N,Leicester,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269032039,Tilling Road,Beaumont Leys Lane,adj,N,Leicester,457499,307821,-1.151234,52.665082,BCT,MKD,active
+269032040,Butterwick Drive,Beaumont Leys Lane,N Bound,N,Leicester,457457,307954,-1.151831,52.666282,BCT,MKD,active
+269032041,Butterwick Drive,Beaumont Leys Lane,S Bound,S,Leicester,457483,307941,-1.151449,52.666162,BCT,MKD,active
+269032042,Eskdale Road,Strasbourg Drive,adj,W,Leicester,457537,307312,-1.1507656,52.6604987,BCT,MKD,active
+269032043,Aysgarth Road,Strasbourg Drive,adj,NW,Leicester,457316,307390,-1.1540192,52.6612232,BCT,MKD,active
+269032044,Butterwick Drive,Strasbourg Drive,opposite,NW,Beaumont Leys,457054,307477,-1.1578775,52.6620328,BCT,MKD,active
+269032045,Farrier Lane,Strasbourg Drive,opp,SW,Beaumont Leys,456732,307444,-1.1626436,52.6617699,BCT,MKD,active
+269032046,Harris Road,Strasbourg Drive,opp,NE,Beaumont Leys,456679,307414,-1.1634323,52.6615058,BCT,MKD,active
+269032047,Farrier Lane,Strasbourg Drive,adj,NE,Beaumont Leys,456794,307490,-1.1617191,52.6621769,BCT,MKD,inactive
+269032048,Butterwick Drive,Strasbourg Drive,adj,E,Beaumont Leys,457010,307500,-1.158519,52.662248,BCT,CUS,active
+269032049,Aysgarth Road,Strasbourg Drive,opp,SE,Leicester,457374,307374,-1.1531645,52.6610732,BCT,MKD,active
+269032050,Eskdale Road,Strasbourg Drive,opp,SE,Leicester,457568,307315,-1.1503068,52.6605224,BCT,MKD,active
+269032051,Little Wood Close,Tilling Road,opp,NE,Leicester,457320,307548,-1.153927,52.662647,BCT,MKD,active
+269032052,Butterwick House,Tilling Road,adj,E,Leicester,457358,307725,-1.153335,52.664234,BCT,MKD,active
+269032053,Little Wood Close,Tilling Road,adj,SW,Leicester,457291,307505,-1.154364,52.662263,BCT,MKD,active
+269032054,Churchward Avenue,Collett Road,opp,E,Leicester,457485,307744,-1.151454,52.664391,BCT,MKD,active
+269032055,Churchward Avenue,TILLING ROAD,adj,W,Leicester,457432,307739,-1.152238,52.664356,BCT,MKD,active
+269032056,Beauville Drive,Strasbourg Drive,adj,NW,Beaumont Leys,456532,307433,-1.165597,52.661696,BCT,MKD,active
+269032057,Lomond Crescent,Heacham Drive,opp,SW,Leicester,457378,306843,-1.153192,52.656303,BCT,MKD,active
+269032058,Linney Road,Heacham Drive,opp,NW,Leicester,457103,306896,-1.157248,52.656809,BCT,MKD,active
+269032059,Baxters Close,Heacham Drive,adj,NW,Beaumont Leys,456855,307110,-1.160877,52.658758,BCT,MKD,active
+269032060,Calver Hey Road,Heacham Drive,adj,NW,Beaumont Leys,456618,307327,-1.164344,52.660734,BCT,MKD,active
+269032061,Calver Hey Road,Heacham Drive,opp,SE,Beaumont Leys,456658,307293,-1.163758,52.660424,BCT,MKD,active
+269032062,Baxters Close,Heacham Drive,opp,SE,Beaumont Leys,456914,307081,-1.16001,52.658492,BCT,MKD,active
+269032063,Linney Road,Heacham Drive,adj,SE,Leicester,457141,306868,-1.156691,52.656553,BCT,MKD,active
+269032064,Lomond Crescent,Heacham Drive,adj,NE,Leicester,457375,306854,-1.153235,52.656403,BCT,MKD,active
+269032065,Snow Hill,Anstey Lane,opposite,NW,Leicester,457230,306054,-1.155522,52.649223,BCT,MKD,active
+269032066,Avebury Avenue,Anstey Lane,opp,N,Leicester,457125,306209,-1.157042,52.650631,BCT,MKD,active
+269032067,English Martyrs School,Anstey Lane,adj,NW,Leicester,456928,306429,-1.159915,52.652629,BCT,MKD,active
+269032068,Beaumont Leys School,Anstey Lane,opposite,N,Leicester Frith,456758,306657,-1.162389,52.654697,BCT,MKD,active
+269032069,Milton Crescent Footpath,Anstey Lane,opp,NW,Leicester,456463,306894,-1.166709,52.656858,BCT,MKD,active
+269032070,Gorse Hill Hospital,Anstey Lane,opp,SE,Beaumont Leys,455838,307691,-1.175811,52.66409,BCT,MKD,active
+269032071,Glenfrith Way,Anstey Lane,just before,N,Leicester Frith,456101,307328,-1.171986,52.660796,BCT,MKD,active
+269032072,Gorse Hill Hospital,Anstey Lane,adj,NW,Beaumont Leys,455864,307636,-1.175434,52.663588,BCT,MKD,active
+269032073,Water Centre,Anstey Lane,opp,SE,Beaumont Leys,456228,307139,-1.1701467,52.6590807,BCT,MKD,inactive
+269032074,Milton Crescent Footpath,Anstey Lane,adj,SE,Leicester,456506,306876,-1.166076,52.656691,BCT,MKD,active
+269032075,Beaumont Leys School,Anstey Lane,adjacent,S,Leicester Frith,456789,306638,-1.161934,52.654523,BCT,MKD,active
+269032076,English Martyrs School,Anstey Lane,opp,SE,Leicester,457043,306327,-1.158233,52.6517,BCT,MKD,active
+269032077,Avebury Avenue,Anstey Lane,adj,S,Leicester,457146,306195,-1.156734,52.650503,BCT,MKD,active
+269032078,Brading Road,Buckminster Road,just after,NW,Leicester,457386,305908,-1.153236,52.647898,BCT,MKD,active
+269032079,Rockley Road,Avebury Avenue,opp,E,Leicester,457278,306411,-1.154745,52.652431,BCT,MKD,active
+269032080,Rockley Road,Avebury Avenue,adj,W,Leicester,457247,306390,-1.155207,52.652245,BCT,MKD,active
+269032081,Witherdell,Calver Hey Road,adj,NE,Beaumont Leys,456401,307052,-1.167598,52.658284,BCT,MKD,active
+269032082,Corbet Close,Calver Hey Road,opp,NE,Beaumont Leys,456612,307232,-1.164448,52.65988,BCT,MKD,active
+269032083,Corbet Close,Calver Hey Road,adj,SW,Beaumont Leys,456569,307190,-1.165091,52.659507,BCT,MKD,active
+269032084,Witherdell,Calver Hey Road,opp,SW,Beaumont Leys,456444,307083,-1.166957,52.658559,BCT,MKD,active
+269032085,Hallgate Drive,Glenfrith Way,opp,SW,Leicester,456083,307177,-1.1722838,52.6594372,BCT,MKD,active
+269032086,Groby Road,Glenfrith Way,S Bound,S,Leicester,455887,306508,-1.175289,52.653448,BCT,MKD,active
+269032087,Groby Road,Glenfrith Way,N Bound,N,Leicester,455878,306572,-1.175411,52.654024,BCT,MKD,active
+269032088,Hallgate Drive,Glenfrith Way,adj,NE,Leicester,455989,307062,-1.173687,52.658417,BCT,MKD,active
+269032089,Glenfield Hospital,South Service Road,South Entrance,W,Leicester,455593,306452,-1.179644,52.652974,BCT,MKD,active
+269032090,Humberstone Medical Centre,WYCOMBE ROAD,,W,Leicester,461907,305669,-1.086467,52.645254,BCT,MKD,active
+269032091,Glenfield Hospital,North Service Road,adj,E,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269032092,Glenfield Hospital Water Tank,North Service Road,opposite,W,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269032093,Skampton Road,Gamel Road,opp,NE,Goodwood,462805,304213,-1.073473,52.632063,BCT,MKD,active
+269032094,Glenfield Hospital,Leicester Road,outside,S,Leicester,455293,306600,-1.184053,52.654335,BCT,MKD,active
+269032095,Glenfield Hospital,East Service Road,Main Entrance,N,Leicester,455667,306642,-1.178518,52.654675,BCT,MKD,active
+269032096,Glenfield Hospital,Groby Road,adj,E,Leicester,455506,306428,-1.180934,52.652767,BCT,MKD,active
+269032097,Gilroes Cemetery,Groby Road,adj,SE,Leicester Frith,456151,306250,-1.17143,52.651101,BCT,MKD,active
+269032098,Heathley Park Drive,Groby Road,adj,SE,Leicester Frith,456465,306111,-1.166813,52.649819,BCT,MKD,active
+269032099,Darlington Road,Groby Road,opp,SE,Leicester Frith,456684,306021,-1.163592,52.648987,BCT,MKD,active
+269032100,Mary Road,Groby Road,opp,SE,Leicester Frith,456979,305858,-1.15926,52.647491,BCT,MKD,active
+269032101,Lime Grove,Butterwick Drive,adj,S,Leicester,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269032102,Lime Grove,Butterwick Drive,opp,N,Leicester,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269032103,Butterwick House,Tilling Road,opp,S,Leicester,457366,307634,-1.153232,52.663415,BCT,MKD,active
+269032104,Bennion Road,Boston Road,adj,W,Beaumont Leys,456153,307644,-1.171164,52.663631,BCT,MKD,inactive
+269032105,Water Centre,Anstey Lane,outside,,Leicester Frith,7,0,-7.5571602,49.7668072,BCS,,inactive
+269032105A,Water Centre,Anstey Lane,adj,NW,Beaumont Leys,456248,307088,-1.1698597,52.6586202,BCT,MKD,inactive
+269033000,Red Hill Circle,Red Hill Circle,adjacent,W,Belgrave,459019,307692,-1.128784,52.663759,BCT,MKD,active
+269033001,McDonald's,Abbey Lane,adj,SW,Belgrave,458936,307620,-1.130024,52.663121,BCT,MKD,active
+269033002,Thurcaston Road,Abbey Lane,adj,SW,Belgrave,458810,307375,-1.1319351,52.6609286,BCT,MKD,active
+269033003,Hobson Road,Abbey Lane,opp,S,Belgrave,458722,307093,-1.133281,52.658407,BCT,MKD,active
+269033004,Corporation Road,Abbey Lane,adj,SW,Belgrave,458648,306927,-1.134405,52.656923,BCT,MKD,active
+269033005,Corporation Road,Abbey Lane,opp,NE,Belgrave,458646,306969,-1.134427,52.657301,BCT,MKD,active
+269033006,Hobson Road,Abbey Lane,adj,N,Belgrave,458725,307169,-1.133224,52.65909,BCT,MKD,active
+269033007,Thurcaston Road,Abbey Lane,opp,NE,Belgrave,458780,307358,-1.132377,52.660783,BCT,MKD,active
+269033008,McDonald's,Abbey Lane,opp,NE,Belgrave,458895,307582,-1.130637,52.662784,BCT,MKD,active
+269033009,Abbey Lane,Beaumont Leys Lane,outside,E,Belgrave,458520,306921,-1.136298,52.656883,BCT,MKD,active
+269033010,Abbey Lane,Thurcaston Road,NW Bound,NW,Belgrave,458804,307467,-1.132003,52.66176,BCT,MKD,active
+269033011,Abbey Lane,Thurcaston Road,SE Bound,SE,Belgrave,458764,307584,-1.132573,52.662816,BCT,MKD,active
+269033012,Shirley Street,Loughborough Road,adj,N,Belgrave,459458,306925,-1.122432,52.656817,BCT,MKD,active
+269033013,Ellis Avenue,Loughborough Road,adj,N,Belgrave,459482,306368,-1.122177,52.651808,BCT,MKD,active
+269033014,Shaftesbury Avenue,Loughborough Road,opp,N,Belgrave,459456,306702,-1.122502,52.654813,BCT,MKD,active
+269033015,Victoria Road North,Loughborough Road,opp,N,Belgrave,459441,307080,-1.122655,52.658212,BCT,MKD,active
+269033016,Bath Street,Loughborough Road,opp,NW,Belgrave,459367,307251,-1.123718,52.659757,BCT,MKD,active
+269033017,New Bridge,Loughborough Road,outside,NW,Belgrave,459277,307406,-1.125021,52.66116,BCT,MKD,active
+269033018,Victoria Road North,Loughborough Road,adj,S,Belgrave,459467,306979,-1.122289,52.657301,BCT,MKD,active
+269033019,Shirley Street,Loughborough Road,opp,S,Belgrave,459474,306879,-1.122204,52.656402,BCT,MKD,active
+269033020,Shaftesbury Avenue,Loughborough Road,adj,S,Belgrave,459463,306651,-1.122407,52.654354,BCT,MKD,active
+269033021,Ellis Avenue,Loughborough Road,opp,S,Belgrave,459506,306330,-1.121829,52.651463,BCT,MKD,active
+269033022,Doncaster Road,Melton Road,opp,N,Belgrave,459563,306375,-1.120979,52.651862,BCT,MKD,active
+269033023,Lexham Street,Melton Road,adj,N,Belgrave,459660,306601,-1.119504,52.653883,BCT,MKD,active
+269033024,Arbour Road,Melton Road,opp,N,Belgrave,459750,306807,-1.118137,52.655724,BCT,MKD,active
+269033025,Moores Road,Melton Road,opp,NE,Belgrave,459797,306901,-1.117425,52.656564,BCT,MKD,active
+269033026,Belgrave Police Station,Melton Road,adj,SW,Belgrave,460023,307317,-1.114009,52.660279,BCT,MKD,active
+269033027,Lancashire Street,Melton Road,adj,S,Belgrave,459909,307085,-1.115736,52.658206,BCT,MKD,active
+269033028,Moores Road,Melton Road,adj,S,Belgrave,459786,306852,-1.117597,52.656125,BCT,MKD,active
+269033029,Arbour Road,Melton Road,adj,S,Belgrave,459724,306726,-1.118536,52.654999,BCT,MKD,active
+269033030,Lexham Street,Melton Road,opp,S,Belgrave,459657,306560,-1.119556,52.653514,BCT,MKD,active
+269033031,Checketts Road,Checketts Road,opposite,W,Belgrave,459786,307051,-1.117561,52.657914,BCT,MKD,active
+269033032,Bellholme Close,Checketts Road,opp,W,Belgrave,459548,307142,-1.121062,52.658758,BCT,MKD,active
+269033033,Melton Road,Marfitt Street,NW Bound,W,Belgrave,459906,306978,-1.1158,52.657244,BCT,MKD,active
+269033034,Melton Road,Marfitt Street,SE Bound,E,Belgrave,459935,306977,-1.115372,52.657232,BCT,MKD,active
+269033035,Yorkshire Road,Gipsy Lane,opposite,E,Belgrave,460248,306812,-1.110775,52.655714,BCT,MKD,active
+269033036,Rosedale Avenue,Gipsy Lane,opp,NW,Belgrave,460567,306697,-1.106081,52.654645,BCT,MKD,active
+269033037,Yorkshire Road,Gipsy Lane,outside,W,Belgrave,460261,306793,-1.110586,52.655542,BCT,MKD,active
+269033038,Purley Road,Catherine Street,adj,NE,Belgrave,460364,306330,-1.109148,52.651369,BCT,MKD,active
+269033039,Watson Road,Catherine Street,adj,NE,Belgrave,460588,306524,-1.105802,52.653088,BCT,MKD,active
+269033040,Barnwell Avenue,Thurcaston Road,opp,SE,Belgrave,458631,307810,-1.134499,52.664862,BCT,MKD,active
+269033041,Belgrave Hall,Thurcaston Road,outside,W,Belgrave,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269033042,Talbot Street,Thurcaston Road,adj,SE,Belgrave,459182,307307,-1.126443,52.660281,BCT,MKD,active
+269033043,Talbot Street,Thurcaston Road,opp,NW,Belgrave,459169,307305,-1.126636,52.660264,BCT,MKD,active
+269033044,Barnwell Avenue,Thurcaston Road,adj,NW,Belgrave,458654,307747,-1.13417,52.664293,BCT,MKD,active
+269034001,Town Hall Square,Bishop Street,Stand EL,SW,Leicester,458833,304297,-1.132141,52.633265,BCT,MKD,inactive
+269034002,Granby Street,Granby Street,Stand EU,NW,Leicester,459057,304254,-1.128835,52.632856,BCT,MKD,inactive
+269034003,St Nicholas Place,St Nicholas Place,Stand FE,E,Leicester,458371,304510,-1.138925,52.63523,BCT,MKD,inactive
+269034004,High Street,High Street,Stand FF,E,Leicester,458692,304591,-1.134174,52.635919,BCT,MKD,inactive
+269034005,Granby Street,Granby Street,Stand EL,NW,Leicester,458891,304401,-1.131263,52.634192,BCT,MKD,active
+269034006,St Nicholas Circle,St Nicholas Circle,Stand FD,W,Leicester,458254,304311,-1.14069,52.633451,BCT,MKD,inactive
+269034007,Haymarket Bus Station,Belgrave Gate,Stand BH,S,Leicester,458857,304858,-1.131687,52.638307,BCT,MKD,active
+269034008,Grand Hotel,Granby Street,outside,NW,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269034009,Granby Street,Granby Street,Stand G1,NW,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269034010,Pocklingtons Walk,POCKLINGTONS WALK,Stand EQ,NW,Leicester,458700,304200,-1.134117,52.632403,BCT,MKD,active
+269034011,Town Hall Square,Horsefair Street,Stand ER,NE,Leicester,458675,304304,-1.134471,52.633342,BCT,MKD,active
+269034014,Stamford Street,Belvoir Street,adj,SW,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269034015,Welford Place,WELFORD PLACE,Stand EM,SW,Leicester,458739,304129,-1.133557,52.631759,BCT,MKD,active
+269034016,Welford Place,WELFORD ROAD,Stand EN,S,Leicester,458730,304070,-1.133705,52.631236,BCT,MKD,active
+269034017,Welford Place,Welford Place,Stand EN,S,Leicester,458725,304108,-1.1337722,52.631571,BCT,MKD,inactive
+269034018,Welford Place,Welford Road,Stand EP,S,Leicester,458737,304032,-1.133603,52.630891,BCT,MKD,active
+269034019,Tower Street,Welford Road,Stand GA,S,Leicester,458786,303720,-1.132935,52.628081,BCT,MKD,active
+269034020,Tower Street,Welford Road,Stand GB,S,Leicester,458788,303697,-1.13291,52.627874,BCT,MKD,active
+269034021,Regent Road,Welford Road,Stand 3,S,Leicester,458782,303790,-1.132982,52.628711,BCT,MKD,inactive
+269034022,Nelson Mandela Park,Welford Road,Stand GC,S,Leicester,458840,303477,-1.132181,52.625891,BCT,MKD,active
+269034023,Nelson Mandela Park,Welford Road,Stand GD,S,Leicester,458846,303454,-1.132096,52.625683,BCT,MKD,active
+269034024,Nelson Mandela Park,Welford Road,Stand GE,S,Leicester,458852,303434,-1.132011,52.625503,BCT,MKD,active
+269034025,Tigers Way,Welford Road,outside,S,Leicester,458911,303172,-1.131186,52.623142,BCT,MKD,active
+269034026,Welford Road Cemetery,Welford Road,adj,SE,Southfields,459023,302798,-1.129598,52.619768,BCT,MKD,active
+269034027,University Road,Welford Road,adj,SE,Leicester,459180,302659,-1.127304,52.618501,BCT,MKD,active
+269034028,TA Centre,Welford Road,opposite,S,Leicester,459317,302352,-1.125336,52.615727,BCT,MKD,active
+269034029,Clarendon Park Road,Welford Road,after,S,Leicester,459384,302127,-1.124387,52.613697,BCT,MKD,active
+269034030,Houlditch Road,Welford Road,opposite,N,Knighton Fields,459443,301872,-1.123562,52.611398,BCT,MKD,active
+269034031,TA Centre,Welford Road,adj,N,Leicester,459337,302239,-1.125061,52.614709,BCT,MKD,active
+269034032,Westbury Road,Welford Road,adj,NW,Leicester,459252,302434,-1.126281,52.616471,BCT,MKD,active
+269034033,Welford Road Cemetery,Welford Road,opp,NW,Southfields,459043,302754,-1.129311,52.61937,BCT,MKD,active
+269034034,Southgates,Southgates,Stand FE,SE,Leicester,458418,304309,-1.138271,52.633414,BCT,MKD,active
+269034035,Freemen's Common,Aylestone Road,outside,SW,Aylestone,458480,302719,-1.1376372,52.6191117,BCT,MKD,active
+269034036,Saffron Lane,Aylestone Road,adj,SW,Aylestone,458400,302585,-1.138837,52.61792,BCT,MKD,active
+269034037,Saffron Lane,Aylestone Road,opp,NE,Aylestone,458370,302580,-1.139281,52.617878,BCT,MKD,active
+269034038,Raw Dykes Road,Aylestone Road,adj,N,Leicester,458567,302922,-1.136311,52.620931,BCT,MKD,active
+269034039,Sawday Street,Aylestone Road,adj,N,Leicester,458644,303135,-1.135136,52.622838,BCT,MKD,active
+269034040,Walnut Street,Aylestone Road,adj,N,Leicester,458733,303390,-1.133776,52.62512,BCT,MKD,active
+269034041,Royal Infirmary Hospital,Infirmary Road,Stand GF,NW,Leicester,458740,303663,-1.133625,52.627574,BCT,MKD,active
+269034042,Royal Infirmary Hospital,Infirmary Road,Stand GG,NW,Leicester,458729,303682,-1.133784,52.627746,BCT,MKD,active
+269034043,Bonners Lane,Oxford Street,Stand GH,NW,Leicester,458584,303912,-1.135885,52.629829,BCT,MKD,active
+269034044,Southgates,Southgates,Stand FC,N,Leicester,458358,304297,-1.139156,52.633314,BCT,MKD,inactive
+269034045,St James Road,London Road,opp,NW,Clarendon Park,459966,303292,-1.115582,52.624105,BCT,MKD,active
+269034046,Granville Road,London Road,adj,NW,Leicester,459715,303600,-1.119233,52.626901,BCT,MKD,active
+269034047,Saxby Street,London Road,opp,N,Leicester,459560,303757,-1.121495,52.628329,BCT,MKD,active
+269034048,Prebend Street,London Road,opp,NW,Leicester,459380,303934,-1.124122,52.62994,BCT,MKD,active
+269034049,Station Street,Waterloo Way,Stand EG,NW,Leicester,459241,304085,-1.126148,52.631313,BCT,MKD,active
+269034050,Grasmere Street,Mill Lane,opp,NE,Leicester,458236,303818,-1.141042,52.629021,BCT,MKD,inactive
+269034051,Gateway Street,Mill Lane,opp,NE,Leicester,458381,303909,-1.138884,52.629823,BCT,MKD,inactive
+269034052,Grange Lane,Bonners Lane,opp,NE,Leicester,458481,303961,-1.137398,52.63028,BCT,MKD,inactive
+269034053,Henshaw Street,Gateway Street,adj,SE,Leicester,458474,303781,-1.137533,52.628663,BCT,MKD,inactive
+269034054,Henshaw Street,Jarrom Street,opp,W,Leicester,458579,303753,-1.135987,52.6284,BCT,MKD,active
+269034055,Winifred Street,Havelock Street,adj,S,Leicester,458467,303580,-1.137672,52.626857,BCT,MKD,active
+269034056,Burnmoor Street,Walnut Street,adj,W,Leicester,458430,303339,-1.138261,52.624695,BCT,MKD,active
+269034057,Windermere Street,Walnut Street,opp,W,Leicester,458207,303398,-1.141545,52.625249,BCT,MKD,active
+269034058,Windermere Street,Walnut Street,adj,E,Leicester,458231,303407,-1.141189,52.625327,BCT,MKD,active
+269034059,Burnmoor Street,Walnut Street,opp,E,Leicester,458438,303347,-1.138142,52.624766,BCT,MKD,active
+269034060,Walnut Street,Walnut Street,E Bound,E,Leicester,458612,303334,-1.135574,52.62463,BCT,MKD,active
+269034061,Aylestone Road,Saffron Lane,adj,N,Aylestone,458433,302525,-1.1383656,52.6173729,BCT,MKD,active
+269034062,Aylestone Road,Saffron Lane,opp,S,Aylestone,458442,302555,-1.1382274,52.6176416,BCT,MKD,active
+269034063,Countinghouse Road,Countinghouse Road,opp,S,Southfields,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269034064,Morrison's,Counting House Road,outside,SW,Southfields,458807,302798,-1.132789,52.619791,BCT,MKD,active
+269034065,Leicester College,Almond Road,opp,W,Leicester,458716,303021,-1.134093,52.621805,BCT,MKD,active
+269034066,Dry Dock,Putney Road,opp,SE,Leicester,459092,302573,-1.128619,52.617738,BCT,MKD,active
+269034067,University Road,University Road,N Bound,NE,Leicester,459118,302747,-1.128204,52.619299,BCT,MKD,active
+269034068,Wyggeston QE College,University Road,opp,NE,Leicester,459212,302943,-1.126781,52.62105,BCT,MKD,active
+269034069,University,University Road,opp,NE,Leicester,459312,303146,-1.125268,52.622864,BCT,MKD,active
+269034070,Adventist Church,University Road,outside,SW,Leicester,459578,303674,-1.1212484,52.627577,BCT,MKD,active
+269034071,Regent Road,University Road,outside,SW,Southfields,459452,303413,-1.123152,52.625249,BCT,MKD,active
+269034072,University,University Road,adj,SW,Leicester,459328,303156,-1.12503,52.622952,BCT,MKD,active
+269034073,Wyggeston QE College,University Road,adj,SW,Leicester,459186,302863,-1.127179,52.620334,BCT,MKD,active
+269034074,Hawkins Road,SAFFRON LANE,opp,N,Aylestone,458493,302176,-1.13753,52.614232,BCT,MKD,active
+269034075,Hawkins Road,SAFFRON LANE,adj,S,Aylestone,458516,302180,-1.137202,52.61427,BCT,MKD,active
+269034076,Regent Road,Regent Road,opposite,NW,Southfields,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269034077,Regent Road,Regent Road,opp,SE,Southfields,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269034078,Regent Road ,Regent Road,outside,SE,Southfields,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269034079,Regent Road,Regent Road,outside,SE,Southfields,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269034080,Adderley Road,Victoria Park Road,opp,NE,Clarendon Park,459427,302569,-1.123673,52.617665,BCT,MKD,active
+269034081,St Leonards Road,Victoria Park Road,opp,NE,Clarendon Park,459646,302710,-1.120413,52.618909,BCT,MKD,active
+269034082,London Road,Victoria Park Road,before,NE,Clarendon Park,459967,303092,-1.115603,52.622307,BCT,MKD,active
+269034083,St Leonards Road,Victoria Park Road,adj,SW,Clarendon Park,459681,302723,-1.119894,52.619022,BCT,MKD,active
+269034084,Adderley Road,Victoria Park Road,outside,SW,Clarendon Park,459461,302577,-1.123169,52.617733,BCT,MKD,active
+269034085,Gainsborough Road,Queens Road,adj,N,Clarendon Park,459952,302092,-1.11601,52.6133244,BCT,MKD,active
+269034086,Clarendon Park Road,Queens Road,N Bound,N,Clarendon Park,459876,302529,-1.117049,52.617256,BCT,MKD,active
+269034087,Howard Road,Queens Road,adj,N,Clarendon Park,459829,302736,-1.117706,52.619122,BCT,MKD,active
+269034088,Leopold Road,Clarendon Park Road,adj,NE,Leicester,459387,302173,-1.124334,52.61411,BCT,MKD,active
+269034089,Lytton Road,Clarendon Park Road,outside,NE,Clarendon Park,459691,302355,-1.119812,52.615713,BCT,MKD,active
+269034090,Lytton Road,Clarendon Park Road,opp,SW,Clarendon Park,459665,302301,-1.120206,52.61523,BCT,MKD,active
+269034091,St Marys Road,Victoria Park Road,opp,NE,Clarendon Park,459856,302907,-1.117276,52.620656,BCT,MKD,active
+269034092,Regent Road,University Road,opposite,NE,Southfields,459451,303432,-1.123163,52.62542,BCT,MKD,active
+269034094,York Road,Oxford Street,opp,NW,Leicester,458483,304069,-1.137349,52.631251,BCT,MKD,inactive
+269034095,King Power Stadium,Raw Dykes Road,opp,SE,Leicester,458259,302951,-1.140855,52.621225,BCT,CUS,active
+269034096,Walkers Stadium,Raw Dykes Road,outside,NW,West End,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269034097,Eastern Boulevard,Eastern Boulevard,adj,S,Leicester,458126,303274,-1.142763,52.624143,BCT,MKD,active
+269034098,Eastern Boulevard,Eastern Boulevard,opposite,N,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269034099,Lancaster Road Fire Station,Lancaster Road,outside,W,Leicester,459279,303358,-1.125717,52.624774,BCT,MKD,active
+269034101,Martindale Close,Havelock Street,opp,S,Leicester,458553,303419,-1.13643,52.6254,BCT,MKD,active
+269034103,St Nicholas Circle,LCC,Stand FA,SE,Leicester,7,0,-7.55716,49.766808,BCT,MKD,inactive
+269034104,St Nicholas Circle,St Nicholas Circle,Stand FA,E,Leicester,458244,304461,-1.14081,52.634801,BCT,MKD,active
+269034106,Alvaston Road,Rowley Fields Avenue,adj,SE,Leicester,456858,302026,-1.161707,52.613059,BCT,MKD,active
+269034106A,Town Hall Square,Horsefair Street,Stand ER,NE,Leicester,458770,304363,-1.133051,52.633864,BCT,MKD,active
+269034107,Town Hall Square P3,Horsefair Street,outside,NE,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269034108,St Nicholas Circle,St Nicholas Circle,Stand FD,SE,Leicester,458352,304398,-1.139227,52.634222,BCT,MKD,active
+269034109,St Nicholas Circle,St Nicholas Circle,Stand FC,SE,Leicester,458345,304427,-1.139325,52.634484,BCT,MKD,active
+269034110,St Nicholas Circle,St Nicholas Circle,Stand FB,SE,Leicester,458336,304456,-1.139453,52.634745,BCT,MKD,active
+269034111,Humberstone Gate,HUMBERSTONE GATE,,E,Leicester,459011,304672,-1.129441,52.636614,BCT,MKD,inactive
+269034112,Humberstone Road,Humberstone Gate,,E,Leicester,459004,304669,-1.129545,52.636588,BCT,MKD,inactive
+269034113,St Nicholas Circle,St Nicholas Circle,Stand FE,N,Leicester,458185,304375,-1.141698,52.634033,BCT,MKD,inactive
+269035000,Farringdon Street,Humberstone Road,adj,E,Spinney Hills,460270,305207,-1.110742,52.641285,BCT,MKD,active
+269035001,Spinney Hill Road,Humberstone Road,E Bound,E,Spinney Hills,460484,305289,-1.107565,52.641998,BCT,MKD,active
+269035002,St Barnabas Road,Uppingham Road,outside,W,Spinney Hills,461082,305303,-1.098726,52.642057,BCT,MKD,active
+269035003,Overton Road,Uppingham Road,opp,W,Humberstone,460768,305315,-1.103364,52.6422,BCT,MKD,active
+269035004,Spinney Hill Road,Humberstone Road,W Bound,W,Spinney Hills,460371,305236,-1.109245,52.641534,BCT,MKD,active
+269035005,Farringdon Street,Humberstone Road,opp,W,Spinney Hills,460192,305162,-1.111903,52.640889,BCT,MKD,active
+269035006,St Barnabas Road,St Barnabas Road,outside,S,North Evington,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269035008,Leicester Street,East Park Road,adj,SW,North Evington,460934,304767,-1.101012,52.637256,BCT,MKD,active
+269035009,St Saviour's Road,East Park Road,SW Bound,NE,North Evington,460828,304617,-1.102606,52.635919,BCT,MKD,active
+269035010,Leicester Street,East Park Road,outside,NE,North Evington,460944,304802,-1.100858,52.637569,BCT,MKD,active
+269035011,Tavistock Drive,Wakerley Road,opp,S,Crown Hills,461713,303115,-1.08981,52.622319,BCT,MKD,active
+269035012,Spinney Hill Road,Spinney Hill Road,adj,S,Spinney Hills,460435,305201,-1.108305,52.641213,BCT,MKD,active
+269035013,Harewood Street,Green Lane Road,adj,E,Spinney Hills,460646,305026,-1.10522,52.639616,BCT,MKD,active
+269035014,Rosebery Street,Green Lane Road,opp,SE,North Evington,461010,304823,-1.099879,52.637751,BCT,MKD,active
+269035015,Kitchener Road,Green Lane Road,W Bound,W,North Evington,461175,304703,-1.097463,52.636654,BCT,MKD,active
+269035016,Rosebery Street,Green Lane Road,adj,W,North Evington,461046,304789,-1.099353,52.637441,BCT,MKD,active
+269035017,Harewood Street,Green Lane Road,opp,W,Spinney Hills,460702,304994,-1.104398,52.639322,BCT,MKD,active
+269035018,Spinney Hill Road,Spinney Hill Road,outside,N,Spinney Hills,460446,305096,-1.108162,52.640268,BCT,MKD,active
+269035019,Lombardy Rise,Forest Road,adj,N,Spinney Hills,460427,305350,-1.1084006,52.6425487,BCT,MKD,active
+269035020,Prestwold Road,Forest Road,outside,N,Spinney Hills,460419,305637,-1.108462,52.645134,BCT,MKD,active
+269035021,Prestwold Road,Forest Road,opposite,S,Spinney Hills,460433,305609,-1.10826,52.64488,BCT,MKD,active
+269035022,Lombardy Rise,Forest Road,opp,S,Spinney Hills,460438,305374,-1.108229,52.642767,BCT,MKD,active
+269035023,Mereworth Close,Hastings Road,opp,W,Humberstone,460823,305677,-1.102485,52.645448,BCT,MKD,active
+269035024,Mere Road,Mere Road,N Bound,N,Spinney Hills,460430,304774,-1.108457,52.637375,BCT,MKD,active
+269035025,Mere Road,St Saviour's Road,outside,SE,Spinney Hills,460440,304672,-1.108328,52.636457,BCT,MKD,active
+269035026,East Park Road,St Saviour's Road,outside,SE,North Evington,460821,304513,-1.102728,52.634985,BCT,MKD,active
+269035027,Osborne Road,St Saviour's Road,opp,E,North Evington,460988,304401,-1.100282,52.63396,BCT,MKD,active
+269035028,Quenby Street,Overton Road,adj,NE,Humberstone,460737,305362,-1.103813,52.642626,BCT,MKD,active
+269035029,Police Station,St Saviour's Road,opp,SE,Spinney Hills,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269036000,Peters Drive,Uppingham Road,opp,NW,New Humberstone,462550,304929,-1.077105,52.638529,BCT,MKD,active
+269036001,Rockery Close,Uppingham Road,adj,NW,New Humberstone,462306,305094,-1.080679,52.64004,BCT,MKD,active
+269036002,Humberstone Park,Uppingham Road,outside,W,New Humberstone,461970,305308,-1.085604,52.642002,BCT,MKD,active
+269036003,King Edward Road,Uppingham Road,adj,W,New Humberstone,461723,305315,-1.089252,52.642093,BCT,MKD,active
+269036004,Exton Road,Uppingham Road,adj,W,New Humberstone,461510,305318,-1.092399,52.642144,BCT,MKD,active
+269036005,Kitchener Road,Uppingham Road,adj,W,New Humberstone,461264,305314,-1.096035,52.642136,BCT,MKD,active
+269036006,Benson Street,St Saviour's Road,adj,SE,North Evington,461236,304240,-1.096647,52.632485,BCT,MKD,active
+269036007,Crown Hills Rise,St Saviour's Road,opp,SE,North Evington,461418,304122,-1.093981,52.631404,BCT,MKD,active
+269036008,Crown Hills Avenue,St Saviour's Road,adj,NE,North Evington,461666,304208,-1.090301,52.632149,BCT,MKD,active
+269036009,General Hospital Drive,Gwendolen Road,adj,E,Crown Hills,461825,304045,-1.087982,52.630665,BCT,MKD,active
+269036010,Coleman Road,Goodwood Road,adj,N,Goodwood,462734,304010,-1.07456,52.630247,BCT,MKD,active
+269036011,Gamel Road,Goodwood Road,opp,N,Goodwood,462754,304267,-1.074216,52.632555,BCT,MKD,active
+269036012,Walshe Road,Goodwood Road,opp,N,Goodwood,462756,304530,-1.074137,52.634918,BCT,MKD,active
+269036013,Devon Way,Coleman Road,opp,NW,Crown Hills,461974,304404,-1.085714,52.633875,BCT,MKD,active
+269036014,Thorpewell,Coleman Road,adj,SE,Crown Hills,461757,304583,-1.088886,52.635509,BCT,MKD,active
+269036015,Devon Way,Coleman Road,adj,SE,Crown Hills,461957,304429,-1.08596,52.634102,BCT,MKD,active
+269036016,Ambulance Station,Coleman Road,opp,SE,Crown Hills,462187,304305,-1.082586,52.632961,BCT,MKD,active
+269036017,Barnes Heath Road,Coleman Road,adj,SE,Crown Hills,462386,304206,-1.079664,52.632049,BCT,MKD,active
+269036018,Woodborough Road,Coleman Road,opp,SE,Crown Hills,462595,304024,-1.076611,52.630389,BCT,MKD,active
+269036019,Thorpewell,The Langhill,opp,W,Crown Hills,461750,304536,-1.088999,52.635087,BCT,MKD,active
+269036020,Goodwood Road,Wicklow Drive,W Bound,W,Crown Hills,462696,304678,-1.074995,52.636256,BCT,MKD,active
+269036021,Avoca Close,Wicklow Drive,opp,W,Crown Hills,462524,304791,-1.077515,52.637291,BCT,MKD,active
+269036022,Ambassador Road,Wicklow Drive,W Bound,W,Crown Hills,462331,304813,-1.080363,52.637511,BCT,MKD,active
+269036023,Rowlatts Hill Road,Wicklow Drive,adj,W,Crown Hills,462016,304888,-1.085003,52.638221,BCT,MKD,active
+269036024,Rowlatts Hill Road,Wicklow Drive,opp,E,Crown Hills,461932,304918,-1.086238,52.6385,BCT,MKD,active
+269036025,Ambassador Road,Wicklow Drive,E Bound,E,Crown Hills,462308,304828,-1.0807,52.637649,BCT,MKD,active
+269036026,Avoca Close,Wicklow Drive,adj,E,Crown Hills,462559,304787,-1.076999,52.637251,BCT,MKD,active
+269036027,Goodwood Road,Wicklow Drive,E Bound,SE,Crown Hills,462726,304672,-1.074553,52.636198,BCT,MKD,active
+269036028,Greenacre Drive,Ambassador Road,adj,NW,Crown Hills,462723,304406,-1.074648,52.633808,BCT,MKD,active
+269036029,Rockingham Close,Ambassador Road,opp,NW,Crown Hills,462507,304570,-1.077808,52.635307,BCT,MKD,active
+269036030,Ambassador Road,Ambassador Road,opposite,SE,Crown Hills,462391,304746,-1.079489,52.636902,BCT,MKD,active
+269036031,Rockingham Close,Ambassador Road,adj,SE,Crown Hills,462565,304531,-1.076959,52.634949,BCT,MKD,active
+269036032,Greenacre Drive,Ambassador Road,opp,E,Crown Hills,462743,304408,-1.074352,52.633823,BCT,MKD,active
+269036033,Kitchener Road,Green Lane Road,E Bound,NE,North Evington,461351,304717,-1.09486,52.63676,BCT,MKD,active
+269036034,Green Lane Close,Green Lane Road,opp,NE,North Evington,461678,304862,-1.090002,52.638026,BCT,MKD,active
+269036035,Tithe Street,Green Lane Road,opp,W,North Evington,461578,304809,-1.091489,52.637561,BCT,MKD,active
+269036036,The Wayne Way,Coleman Road,adj,S,Crown Hills,461654,304809,-1.090366,52.637552,BCT,MKD,active
+269036037,The Wayne Way,Coleman Road,opp,N,Crown Hills,461652,304750,-1.090407,52.637022,BCT,MKD,active
+269036038,Radstone Walk,Rowlatts Hill Road,opp,N,Crown Hills,461974,304779,-1.085644,52.637246,BCT,CUS,active
+269036039,Radstone Walk,Rowlatts Hill Road,adj,W,Crown Hills,462103,304820,-1.08373,52.6376,BCT,CUS,active
+269036049,General Hospital,General Hospital Gronuds,before ,SW,Crown Hills,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269037000,St Saviour's Road,East Park Road,adj,S,North Evington,460768,304504,-1.103513,52.63491,BCT,MKD,active
+269037001,Blanklyn Avenue,East Park Road,adj,S,North Evington,460617,304218,-1.105796,52.632356,BCT,MKD,active
+269037002,Cork Street,East Park Road,opp,S,North Evington,460551,304042,-1.106803,52.630782,BCT,MKD,active
+269037003,Glossop Street,Evington Road,adj,E,Leicester,460352,303504,-1.109841,52.625968,BCT,MKD,active
+269037004,Halsbury Street,EVINGTON ROAD,opp,E,Evington,460570,303408,-1.106632,52.625083,BCT,MKD,active
+269037005,Roundhill Road,Evington Lane,adj,W,Evington,460989,303291,-1.100471,52.623982,BCT,MKD,active
+269037006,Highway Road,Evington Lane,opp,E,Evington,461304,303202,-1.095835,52.623147,BCT,MKD,active
+269037007,Coplow Avenue,Evington Lane,opp,E,Evington,461578,303036,-1.091819,52.621624,BCT,MKD,active
+269037008,Crown Hills Avenue,St Saviour's Road,opp,SW,North Evington,461706,304221,-1.089707,52.632261,BCT,MKD,active
+269037009,Crown Hills Rise,St Saviour's Road,adj,NW,North Evington,461402,304115,-1.094218,52.631343,BCT,MKD,active
+269037010,Benson Street,St Saviour's Road,opp,NW,North Evington,461267,304207,-1.096196,52.632185,BCT,MKD,active
+269037011,Osborne Road,St Saviour's Road,adj,W,North Evington,460972,304401,-1.100518,52.633962,BCT,MKD,active
+269037012,Wakerley Road,Gwendolen Road,adj,SW,Crown Hills,461749,303923,-1.089128,52.629577,BCT,MKD,active
+269037013,Nansen Road,Gwendolen Road,W Bound,W,Crown Hills,461301,303941,-1.095742,52.62979,BCT,MKD,active
+269037014,Constance Road,Gwendolen Road,opp,W,North Evington,461002,304019,-1.100145,52.630525,BCT,MKD,active
+269037015,East Park Road,Gwendolen Road,W Bound,W,North Evington,460645,304178,-1.10539,52.631994,BCT,MKD,active
+269037016,East Park Road,Gwendolen Road,E Bound,E,North Evington,460680,304168,-1.104875,52.6319,BCT,MKD,active
+269037017,Constance Road,Gwendolen Road,adj,E,North Evington,460953,304043,-1.100865,52.630746,BCT,MKD,active
+269037018,Nansen Road,Gwendolen Road,E Bound,E,Crown Hills,461352,303936,-1.09499,52.629739,BCT,MKD,active
+269037019,Wakerley Road,Gwendolen Road,outside,NE,Crown Hills,461766,303958,-1.08887,52.62989,BCT,MKD,active
+269037020,Plymouth Drive,Ethel Road,adj,W,Crown Hills,461766,303562,-1.088944,52.626331,BCT,MKD,active
+269037021,Kedleston Road,Chesterfield Road,outside,W,North Evington,460753,303738,-1.103875,52.628027,BCT,MKD,active
+269037022,Shipley Road,Chesterfield Road,opp,W,North Evington,460550,303838,-1.106856,52.628948,BCT,MKD,active
+269037023,Shipley Road,Chesterfield Road,adj,E,North Evington,460584,303832,-1.106354,52.62889,BCT,MKD,active
+269037024,Kedleston Road,Chesterfield Road,adj,E,North Evington,460701,303774,-1.104637,52.628356,BCT,MKD,active
+269037025,Mayflower School,Evington Drive,adj,S,Evington,461561,303488,-1.091986,52.625689,BCT,MKD,active
+269037026,Kilworth Drive,Evington Drive,opp,W,Evington,461174,303418,-1.097715,52.625103,BCT,MKD,active
+269037027,Evington Valley Road,Evington Drive,adj,NE,Evington,460964,303364,-1.100827,52.624641,BCT,MKD,active
+269037028,Kilworth Drive,Evington Drive,adj,E,Evington,461211,303437,-1.097165,52.62527,BCT,MKD,active
+269037029,Mayflower School,Evington Drive,opp,E,Evington,461479,303460,-1.093202,52.625446,BCT,MKD,active
+269037030,Mervyn Road,Evington Valley Road,adj,N,Evington,460877,303377,-1.10211,52.624768,BCT,MKD,active
+269037031,Chesterfield Road,Evington Valley Road,adj,N,North Evington,460972,303700,-1.100647,52.627661,BCT,MKD,active
+269037032,Gwendolen Road,Evington Valley Road,adj,N,North Evington,461041,303981,-1.099576,52.630179,BCT,MKD,active
+269037033,Gwendolen Road,Evington Valley Road,near,S,North Evington,461052,303961,-1.099417,52.629998,BCT,MKD,active
+269037034,Chesterfield Road,Evington Valley Road,opp,S,North Evington,460997,303732,-1.100272,52.627945,BCT,MKD,active
+269037035,Mervyn Road,Evington Valley Road,opp,S,Evington,460893,303385,-1.101872,52.624838,BCT,MKD,active
+269037036,Linden Street,Gedding Road,ADJ,NE,North Evington,461109,304111,-1.098547,52.63134,BCT,MKD,active
+269037037,Linden Street,Gedding Road,opp,S,North Evington,461105,304076,-1.098613,52.631025,BCT,MKD,active
+269037038,Plymouth Drive,Ethel Road,opp,E,Crown Hills,461669,303583,-1.090373,52.62653,BCT,MKD,active
+269037039,School,Gwendolen Road,opp,W,Crown Hills,461648,303850,-1.090633,52.628933,BCT,MKD,active
+269037040,Evington Valley Road,Evington Drive,opp,W,Evington,460855,303323,-1.1024487,52.6242895,BCT,MKD,active
+269037041,Ashover Road,East Park Road,adj,S,North Evington,460478,303794,-1.107927,52.628561,BCT,MKD,active
+269037042,Goals Football Centre,Wakerley Road,adj,N,Crown Hills,461821,303703,-1.088105,52.627592,BCT,MKD,active
+269037043,Goals Football Centre,Wakerley Road,opp,S,Crown Hills,461835,303706,-1.087898,52.627617,BCT,MKD,active
+269038000,Knighton Road,London Road,opp,SE,Leicester,460793,302157,-1.103575,52.613811,BCT,MKD,active
+269038001,Guildford Road,London Road,adj,SE,Stoneygate,460872,302041,-1.102429,52.612759,BCT,MKD,active
+269038002,Shirley Road,London Road,opposite,S,Stoneygate,461021,301754,-1.100282,52.610163,BCT,MKD,active
+269038003,Holbrook Road,London Road,opp,SE,Stoneygate,461153,301588,-1.098363,52.608656,BCT,MKD,active
+269038004,Holbrook Road,London Road,adj,N,Stoneygate,461042,301681,-1.099985,52.609504,BCT,MKD,active
+269038005,Shirley Road,London Road,after,N,Stoneygate,460989,301816,-1.100743,52.610724,BCT,MKD,active
+269038006,Guildford Road,London Road,opp,NW,Stoneygate,460874,302017,-1.102404,52.612543,BCT,MKD,active
+269038007,Knighton Road,London Road,adj,NW,Leicester,460702,302260,-1.1049,52.614747,BCT,MKD,active
+269038008,Toller Road,London Road,adj,NW,Stoneygate,460502,302450,-1.107818,52.616477,BCT,MKD,active
+269038009,St Johns Road,London Road,opp,N,Clarendon Park,460298,302750,-1.110776,52.619196,BCT,MKD,active
+269038010,Elmfield Avenue,London Road,opp,N,Stoneygate,460142,303054,-1.113025,52.621946,BCT,MKD,active
+269038011,London Road,Victoria Park Road,outside,SW,Clarendon Park,460004,303122,-1.115051,52.622573,BCT,MKD,active
+269038012,St Marys Road,Victoria Park Road,adj,SW,Clarendon Park,459878,302921,-1.116948,52.62078,BCT,MKD,active
+269038013,Howard Road,Queens Road,opp,S,Clarendon Park,459851,302682,-1.11739,52.618634,BCT,MKD,active
+269038014,Clarendon Park Road,Queens Road,S Bound,S,Clarendon Park,459881,302552,-1.116971,52.617463,BCT,MKD,active
+269038015,Gainsborough Road,Queens Road,opp,S,Clarendon Park,459963,302150,-1.115833,52.61384,BCT,MKD,active
+269038016,Shanklin Drive,Carisbrooke Road,adj,N,South Knighton,460459,301153,-1.10869,52.604823,BCT,MKD,active
+269038017,Carisbrooke Avenue,Carisbrooke Road,opp,NW,South Knighton,460339,301357,-1.110425,52.60667,BCT,MKD,active
+269038018,Arboretum,Carisbrooke Road,opposite,S,South Knighton,460152,301708,-1.113122,52.609846,BCT,MKD,active
+269038019,Carisbrooke Avenue,Carisbrooke Road,adj,SE,South Knighton,460293,301421,-1.111092,52.607251,BCT,MKD,active
+269038020,Shanklin Drive,Shanklin Drive,opposite,SE,South Knighton,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269038021,Shanklin Drive,Shanklin Drive,20m before ,N,South Knighton,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269038022,Shanklin Drive,Link Road,adjacent,SW,South Knighton,461104,301217,-1.099155,52.605327,BCT,MKD,active
+269038023,London Road,Ratcliffe Road,opposite,W,South Knighton,460842,301918,-1.102895,52.611657,BCT,MKD,active
+269038024,Elms Road,Ratcliffe Road,W Bound,W,South Knighton,460563,301858,-1.107026,52.611149,BCT,MKD,active
+269038025,Wavertree Hall,Ratcliffe Road,adj,W,Knighton,460287,301810,-1.11111,52.610748,BCT,MKD,active
+269038026,Wavertree Hall,Ratcliffe Road,opp,E,Knighton,460254,301808,-1.111598,52.610734,BCT,MKD,active
+269038027,Elms Road,Ratcliffe Road,E Bound,E,South Knighton,460592,301870,-1.106595,52.611254,BCT,MKD,active
+269038028,London Road,Ratcliffe Road,E Bound,E,South Knighton,460871,301938,-1.102463,52.611834,BCT,MKD,active
+269038029,Northcote Road,Queens Road,S Bound,S,Leicester,459976,301782,-1.115707,52.610531,BCT,MKD,active
+269038030,Thomas Moore Primary School,Knighton Road,outside,SW,Knighton,460288,301906,-1.111078,52.611611,BCT,CUS,active
+269038031,East Avenue,Clarendon Park Road,outside,NE,Clarendon Park,460191,302645,-1.112376,52.618264,BCT,CUS,active
+269039000,Golf Course,Stoughton Drive,adj,S,Evington,461576,302680,-1.091915,52.618424,BCT,MKD,active
+269039001,Golf Club,Evington Lane,opp,E,Evington,461848,303015,-1.087835,52.621404,BCT,MKD,active
+269039002,Gisbourne Court,Evington Lane,adj,E,Evington,462390,302955,-1.079841,52.620803,BCT,MKD,active
+269039003,Gisbourne Court,Evington Lane,opp,W,Evington,462429,302944,-1.079267,52.6207,BCT,MKD,active
+269039004,Hawthorne Drive,Evington Lane,W Bound,W,Evington,462162,302969,-1.083206,52.620955,BCT,MKD,active
+269039005,Golf Club,Evington Lane,adj,W,Evington,461742,303004,-1.089403,52.621318,BCT,MKD,active
+269039006,The Cedars,Main Street,opp,E,Evington,462623,302998,-1.076392,52.621163,BCT,MKD,active
+269039007,Goodwood Road,Main Street,adj,NE,Evington,462866,303091,-1.072785,52.621971,BCT,MKD,active
+269039008,The Cedars,Main Street,adj,W,Evington,462648,302982,-1.076026,52.621016,BCT,MKD,active
+269039009,Mickleton Drive,Spencefield Lane,adj,NE,Goodwood,463034,303317,-1.070261,52.623983,BCT,MKD,active
+269039010,Davenport Road,Spencefield Lane,adj,NE,Goodwood,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269039011,Davenport Road,Spencefield Lane,opp,SW,Goodwood,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269039012,Welland Vale Road,Spencefield Lane,adj,SW,Goodwood,463379,303904,-1.065052,52.629219,BCT,MKD,active
+269039013,Mickleton Drive,Spencefield Lane,opp,SW,Goodwood,463117,303444,-1.069011,52.625115,BCT,MKD,active
+269039014,Goodwood Road,Spencefield Lane,opp,SW,Evington,462893,303100,-1.072385,52.622049,BCT,MKD,active
+269039015,Ingarsby Drive,Downing Drive,opp,SE,Goodwood,463286,303440,-1.066515,52.625059,BCT,MKD,active
+269039016,Barnstable Road,Downing Drive,opp,NE,Goodwood,463530,303362,-1.062926,52.62433,BCT,MKD,active
+269039017,Chatteris Avenue,Downing Drive,opp,NE,Goodwood,463742,303533,-1.059762,52.625842,BCT,MKD,active
+269039018,Woodnewton Drive,Downing Drive,adj,NE,Goodwood,463856,303701,-1.058045,52.627339,BCT,MKD,active
+269039019,Sedgebrook Road,Downing Drive,adj,S,Goodwood,463914,303845,-1.057161,52.628626,BCT,MKD,inactive
+269039020,Downing Drive ,Downing Drive,opposite,SW,Goodwood,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269039021,Tennis Court Drive,Greenland Drive,adj,NW,Humberstone,462188,305644,-1.082322,52.644998,BCT,HAR,active
+269039022,Humberstone Drive,Greenland Drive,adj,SE,Humberstone,462102,305713,-1.083582,52.645627,BCT,HAR,active
+269039023,Millersdale Avenue,Welland Vale Road,opp,W,Goodwood,463888,303893,-1.057536,52.629061,BCT,MKD,active
+269039024,Alcester Drive,Welland Vale Road,adj,W,Goodwood,463619,303926,-1.061503,52.629389,BCT,MKD,active
+269039025,Downing Drive,Uppingham Road,adj,W,Goodwood,463860,304238,-1.057883,52.632165,BCT,MKD,active
+269039026,Spencefield Lane,Uppingham Road,adj,NW,Goodwood,463473,304356,-1.063577,52.633271,BCT,MKD,active
+269039027,Silverwood Close,Uppingham Road,adj,NW,Goodwood,463225,304599,-1.067195,52.635484,BCT,MKD,active
+269039028,Greystone Avenue,Uppingham Road,adj,NW,Goodwood,462977,304754,-1.070829,52.636906,BCT,MKD,active
+269039029,Oakside Crescent,Davenport Road,adj,NW,Goodwood,463202,304095,-1.067631,52.630957,BCT,MKD,active
+269039030,Withcote Avenue,Davenport Road,opp,NW,Goodwood,463034,304223,-1.070088,52.632127,BCT,MKD,active
+269039031,Bayham Close,Davenport Road,adj,N,Goodwood,462789,304518,-1.073652,52.634807,BCT,MKD,active
+269039032,Bayham Close,Davenport Road,opp,S,Goodwood,462797,304536,-1.073532,52.634972,BCT,MKD,active
+269039033,Withcote Avenue,Davenport Road,adj,SE,Goodwood,463018,304244,-1.07032,52.632317,BCT,MKD,active
+269039034,Oakside Crescent,Davenport Road,opp,E,Goodwood,463252,304085,-1.066894,52.630861,BCT,MKD,active
+269039035,Harringworth Road,Gamel Road,adj,SW,Goodwood,462900,304266,-1.07206,52.632529,BCT,MKD,active
+269039036,Harringworth Road,Gamel Road,opp,NE,Goodwood,462911,304301,-1.07189,52.632842,BCT,MKD,active
+269039037,Walshe Road,Goodwood Road,adj,S,Goodwood,462776,304508,-1.073846,52.634718,BCT,MKD,active
+269039038,Goodwood Crescent,Goodwood Road,adj,S,Goodwood,462762,304141,-1.0741253,52.6314255,BCT,MKD,active
+269039039,Coleman Road,Goodwood Road,opp,S,Goodwood,462748,303910,-1.074373,52.629346,BCT,MKD,active
+269039040,Whitehall Road,Goodwood Road,adj,S,Goodwood,462746,303802,-1.074423,52.628376,BCT,MKD,active
+269039041,Whitehall Road,Goodwood Road,just after,S,Goodwood,462766,303585,-1.074168,52.626423,BCT,MKD,active
+269039042,Spencefield Drive,Goodwood Road,adj,S,Goodwood,462818,303399,-1.073436,52.624745,BCT,MKD,active
+269039043,Spencefield Drive,Goodwood Road,opp,N,Goodwood,462832,303353,-1.073237,52.62433,BCT,MKD,active
+269039044,Whitehall Road,Goodwood Road,opp,N,Goodwood,462754,303552,-1.074352,52.626128,BCT,MKD,active
+269039045,Whitehall Road,Goodwood Road,outside,N,Goodwood,462740,303766,-1.074518,52.628053,BCT,MKD,active
+269039046,Woodborough Road,Coleman Road,adj,W,Crown Hills,462688,303951,-1.075251,52.629722,BCT,MKD,active
+269039047,Barnes Heath Road,Coleman Road,opp,NW,Crown Hills,462522,304086,-1.077678,52.630954,BCT,MKD,active
+269039048,Ambulance Station,Coleman Road,adj,NW,Crown Hills,462288,304246,-1.081105,52.632419,BCT,MKD,active
+269039049,General Hospital,General Hospital Grounds,outside,SW,Crown Hills,462303,304189,-1.080894,52.631905,BCT,MKD,active
+269039050,General Hospital,General Hospital,adj,SW,Crown Hills,462125,303999,-1.083559,52.630218,BCT,MKD,active
+269039051,General Hospital,General Hospital,opp,NE,Crown Hills,462140,304045,-1.083329,52.63063,BCT,MKD,active
+269039052,General Hospital Drive,Wakerley Road,outside,S,Crown Hills,461829,304010,-1.08793,52.63035,BCT,MKD,active
+269039053,Clovelly Road,Ethel Road,opp,W,Crown Hills,461932,303524,-1.0865027,52.6259746,BCT,MKD,active
+269039054,Clovelly Road,Ethel Road,adj,E,Crown Hills,461885,303560,-1.087187,52.626299,BCT,MKD,active
+269039055,Landscape Drive,Whitehall Road,opp,NW,Goodwood,463122,303543,-1.068918,52.626004,BCT,MKD,active
+269039056,Susan Avenue,Whitehall Road,adj,NW,Goodwood,462955,303640,-1.071366,52.626895,BCT,MKD,active
+269039057,Susan Avenue,Whitehall Road,opp,E,Goodwood,462911,303683,-1.072008,52.627287,BCT,MKD,active
+269039058,Grocot Road,Headland Road,opp,NW,Evington,462323,303171,-1.08079,52.622753,BCT,MKD,active
+269039059,Hextall Road,Headland Road,opp,N,Evington,462077,303365,-1.084387,52.624524,BCT,MKD,active
+269039060,Hextall Road,Headland Road,adj,S,Evington,462103,303341,-1.084008,52.624306,BCT,MKD,active
+269039061,Grocot Road,Headland Road,adj,SE,Evington,462318,303187,-1.080861,52.622897,BCT,MKD,inactive
+269039062,Hawthorne Drive,The Common,opp,SE,Evington,462393,303144,-1.079761,52.622502,BCT,MKD,active
+269039063,General Hospital Drive,Wakerley Road,opp,S,Crown Hills,461835,304000,-1.087843,52.63026,BCT,MKD,active
+269039064,Judgemeadow College Grounds,Marydene Drive,inside,SW,Goodwood,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269039065,St Paul's School,Spencefield Lane,adj,N,Goodwood,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269039066,Dillon Way,Dillon Way,opp,W,New Parks,455825,306165,-1.176263,52.650371,BCT,HAR,active
+269039067,High Street,Church Road,opp,S,Evington,462873,302955,-1.072708,52.620748,BCT,CUS,active
+269039068,High Street,Church Road,adj,N,Evington,462818,302845,-1.073541,52.619765,BCT,CUS,active
+269039069,Landscape Drive,Whitehall Road,adj,SE,Goodwood,463117,303559,-1.068989,52.626149,BCT,MKD,active
+269039070,Alcester Drive,Welland Vale Road,opp,E,Goodwood,463717,303918,-1.060057,52.629306,BCT,MKD,inactive
+269040000,Allenwood Road,Sturdee Road,opp,W,Eyres Monsell,458203,299489,-1.14229,52.590112,BCT,MKD,active
+269040001,The Exchange,Sturdee Road,opposite,W,Eyres Monsell,458071,299507,-1.144236,52.590288,BCT,MKD,active
+269040002,The Exchange,Sturdee Road,adj,W,Eyres Monsell,458010,299493,-1.145138,52.590168,BCT,MKD,active
+269040003,Sturdee Close,Sturdee Road,outside,W,Eyres Monsell,457719,299563,-1.149421,52.590828,BCT,MKD,active
+269040004,Garnett Crescent,Sturdee Road,adj,NW,Eyres Monsell,457490,299603,-1.152794,52.591212,BCT,MKD,active
+269040005,Ebchester Road,Sturdee Road,opposite,NW,Eyres Monsell,457296,299690,-1.155642,52.592015,BCT,MKD,active
+269040006,Sturdee Green,Sturdee Road,opp,N,Eyres Monsell,457239,299861,-1.156454,52.593558,BCT,MKD,active
+269040007,Whitteney Drive,Sturdee Road,opp,N,Eyres Monsell,457244,300044,-1.1563544,52.5952065,BCT,MKD,active
+269040008,Whitteney Drive,Sturdee Road,adj,S,Eyres Monsell,457254,300022,-1.156205,52.595003,BCT,MKD,active
+269040009,Sturdee Green,Sturdee Road,adj,S,Eyres Monsell,457246,299810,-1.1563652,52.5931028,BCT,MKD,active
+269040010,Ebchester Road,Sturdee Road,opp,E,Eyres Monsell,457357,299676,-1.15475,52.5918866,BCT,MKD,active
+269040011,Garnett Crescent,Sturdee Road,opposite,E,Eyres Monsell,457552,299596,-1.15188,52.591143,BCT,MKD,active
+269040012,Sturdee Close,Sturdee Road,opposite,E,Eyres Monsell,457759,299566,-1.14883,52.590851,BCT,MKD,active
+269040013,The Exchange,Sturdee Road,E Bound,E,Eyres Monsell,458030,299527,-1.144837,52.590472,BCT,MKD,active
+269040014,Community Centre,Hillsborough Road,opp,S,Eyres Monsell,457975,299490,-1.145655,52.590145,BCT,MKD,active
+269040015,Eamont Close,Hillsborough Road,adj,S,Eyres Monsell,457888,299211,-1.146988,52.587646,BCT,MKD,active
+269040016,Silsden Rise,Hillsborough Road,adj,SW,Eyres Monsell,457799,299021,-1.148335,52.585948,BCT,MKD,active
+269040017,Swinford Avenue,Hillsborough Road,adj,W,Eyres Monsell,457471,299004,-1.153178,52.58583,BCT,MKD,active
+269040018,Featherstone Drive,Hillsborough Road,adj,W,Eyres Monsell,457230,298995,-1.156737,52.585774,BCT,MKD,active
+269040019,Featherstone Drive,Hillsborough Road,opp,E,Eyres Monsell,457259,299010,-1.156306,52.585906,BCT,MKD,inactive
+269040020,Swinford Avenue,Hillsborough Road,opp,E,Eyres Monsell,457626,299009,-1.15089,52.585858,BCT,MKD,inactive
+269040021,Silsden Rise,Hillsborough Road,opp,N,Eyres Monsell,457836,299121,-1.147771,52.586843,BCT,MKD,active
+269040022,Eamont Close,Hillsborough Road,opp,N,Eyres Monsell,457893,299253,-1.146907,52.588023,BCT,MKD,active
+269040023,Community Centre,Hillsborough Road,outside,N,Eyres Monsell,457964,299476,-1.14582,52.59002,BCT,MKD,active
+269040024,Sandhurst Road,Sandhurst Road,opp,N,New Parks,456860,305130,-1.161144,52.64096,BCT,HAR,active
+269040025,Great Meadow Road,Anstey Lane,opp,NW,Leicester Frith,456640,306770,-1.164114,52.655725,BCT,MKD,active
+269040026,Bus Turning Circle,Monmouth Drive,adj,E,Eyres Monsell,457395,298760,-1.154342,52.583644,BCT,MKD,active
+269040027,Tilford Crescent,Monmouth Drive,opposite,NE,Eyres Monsell,457661,298762,-1.150416,52.583634,BCT,MKD,active
+269040028,Blackhorse Road,Radcot Lawns,opp,W,Eyres Monsell,457811,299102,-1.148144,52.586675,BCT,MKD,inactive
+269040029,Tadcaster Avenue,Packhorse Road,adj,N,Eyres Monsell,457778,299165,-1.14862,52.587244,BCT,MKD,inactive
+269040030,Tadcaster Avenue,Packhorse Road,opp,S,Eyres Monsell,457800,299183,-1.148292,52.587404,BCT,CUS,inactive
+269040031,Fountains Avenue,Ambleside Drive,opp,W,Eyres Monsell,457656,299304,-1.150396,52.588507,BCT,MKD,inactive
+269040032,Epping Way,Hesketh Avenue,opp,N,Eyres Monsell,457410,299375,-1.154014,52.589171,BCT,MKD,inactive
+269040033,Epping Way,Hesketh Avenue,adj,S,Eyres Monsell,457418,299372,-1.153897,52.589143,BCT,CUS,inactive
+269040034,Hesketh Avenue,Garnett Crescent,opp,NE,Eyres Monsell,457464,299509,-1.153194,52.59037,BCT,MKD,inactive
+269040035,Garnett Crescent,Garnett Crescent,outside,S,Eyres Monsell,457529,299564,-1.152225,52.590857,BCT,MKD,inactive
+269040036,Hesketh Avenue,Garnett Crescent,adj,W,Eyres Monsell,457451,299500,-1.153388,52.59029,BCT,MKD,inactive
+269040037,Trenant Road,Saffron Lane,opp,N,Eyres Monsell,458309,299688,-1.140696,52.5918934,BCT,HAR,active
+269040038,Lydall Road,Saffron Lane,adj,N,Eyres Monsell,458276,299982,-1.1411314,52.5945397,BCT,MKD,active
+269040039,Saffron Crossroads,Saffron Lane,adjacent,S,Eyres Monsell,458248,300140,-1.141517,52.5959629,BCT,HAR,active
+269040040,Littlejohn Road,Pasley Road,adj,N,Eyres Monsell,457947,299736,-1.146026,52.592359,BCT,MKD,active
+269040041,Lydall Road,Pasley Road,opp,N,Eyres Monsell,457975,299903,-1.145583,52.593857,BCT,MKD,active
+269040042,Tamerton Road,Pasley Road,opp,N,Eyres Monsell,457980,300068,-1.145481,52.59534,BCT,MKD,active
+269040043,Tamerton Road,Pasley Road,adj,S,Eyres Monsell,457999,300042,-1.145205,52.595104,BCT,MKD,active
+269040044,Lydall Road,Pasley Road,S Bound,S,Eyres Monsell,457980,299877,-1.145514,52.593623,BCT,MKD,active
+269040045,Littlejohn Road,Pasley Road,opp,S,Eyres Monsell,457951,299708,-1.145972,52.592107,BCT,MKD,active
+269040046,Allenwood Road,Sturdee Road,adj,E,Eyres Monsell,458211,299503,-1.14217,52.590237,BCT,MKD,active
+269040047,Fountains Avenue,Ambleside Drive,adj,E,Eyres Monsell,457633,299317,-1.150733,52.588626,BCT,MKD,inactive
+269040048,Henray Avenue,Featherstone Drive,adj,S,Eyres Monsell,457199,298871,-1.157215,52.584663,BCT,MKD,active
+269041000,Humberstone Park,Uppingham Road,opp,E,New Humberstone,461984,305320,-1.085394,52.642108,BCT,MKD,active
+269041001,Barbara Avenue,Scraptoft Lane,opp,E,Nether Hall,462565,305425,-1.076789,52.642985,BCT,MKD,active
+269041002,Colchester Road,Scraptoft Lane,opp,E,New Humberstone,462773,305475,-1.073706,52.643411,BCT,MKD,active
+269041003,Thurncourt Road,Scraptoft Lane,opp,E,Nether Hall,463094,305447,-1.068968,52.643122,BCT,MKD,active
+269041004,Hartfield Road,Scraptoft Lane,adj,E,Nether Hall,463499,305473,-1.062979,52.643308,BCT,MKD,active
+269041005,Parkstone Road,Scraptoft Lane,E Bound,NE,Nether Hall,463756,305477,-1.05918,52.643314,BCT,MKD,active
+269041006,Nursery Road,Scraptoft Lane,outside,E,Nether Hall,463956,305520,-1.056216,52.643677,BCT,MKD,active
+269041007,Greenland Drive,Tennis Court Drive,adj,NE,Humberstone,462198,305604,-1.082179,52.644636,BCT,MKD,active
+269041008,Pine Tree Avenue,Tennis Court Drive,opp,NE,Humberstone,462355,305751,-1.079831,52.64594,BCT,MKD,active
+269041009,Stanley Drive,Tennis Court Drive,opp,N,Humberstone,462501,305854,-1.077654,52.646849,BCT,MKD,active
+269041010,Stanley Drive,Tennis Court Drive,adj,S,Humberstone,462503,305843,-1.077627,52.64675,BCT,MKD,active
+269041011,Pine Tree Avenue,Tennis Court Drive,adj,SW,Humberstone,462350,305732,-1.079909,52.645769,BCT,MKD,active
+269041012,Greenland Drive,Tennis Court Drive,opp,S,Humberstone,462189,305576,-1.082317,52.644386,BCT,MKD,active
+269041013,Pine Tree Avenue,Tennis Court Drive,outside,S,Humberstone,462098,305386,-1.083698,52.642688,BCT,MKD,active
+269041014,Lidster Close,Main Street,adj,E,Humberstone,462590,305886,-1.076333,52.647126,BCT,MKD,active
+269041015,Steins Lane,Main Street,opp,NE,Humberstone,462846,305952,-1.072537,52.64769,BCT,MKD,active
+269041016,Steins Lane,Main Street,adj,W,Humberstone,462864,305951,-1.072271,52.647679,BCT,MKD,active
+269041017,Lidster Close,Main Street,opp,W,Humberstone,462632,305873,-1.075714,52.647004,BCT,MKD,active
+269041018,Abbots Road North,Hungarton Boulevard,adj,N,Humberstone,462935,305704,-1.071269,52.64545,BCT,MKD,active
+269041019,Abbots Road North,Hungarton Boulevard,opp,S,Humberstone,462945,305689,-1.071124,52.645314,BCT,MKD,active
+269041020,Wigley Road,Netherhall Road,opp,E,Nether Hall,463228,305972,-1.066888,52.647825,BCT,MKD,active
+269041021,Rosebarn Way,Netherhall Road,adj,E,Nether Hall,463614,306078,-1.061163,52.648733,BCT,MKD,active
+269041022,Armdale Drive,Netherhall Road,opp,E,Nether Hall,463774,306129,-1.058788,52.649173,BCT,MKD,active
+269041023,Ivychurch Crescent,Netherhall Road,adj,E,Nether Hall,463969,306116,-1.055909,52.649033,BCT,MKD,active
+269041024,Ringwood Road,Netherhall Road,adj,SE,Nether Hall,464114,306050,-1.053779,52.648423,BCT,MKD,active
+269041025,Ringwood Road,Netherhall Road,opp,NW,Nether Hall,464167,306015,-1.053002,52.648102,BCT,MKD,active
+269041026,Ivychurch Crescent,Netherhall Road,opp,W,Nether Hall,463930,306113,-1.056486,52.649011,BCT,MKD,active
+269041027,Armdale Drive,Netherhall Road,adj,W,Nether Hall,463725,306113,-1.059516,52.649035,BCT,MKD,active
+269041028,Rosebarn Way,Netherhall Road,opp,W,Nether Hall,463576,306047,-1.06173,52.648459,BCT,MKD,active
+269041029,Wigley Road,Netherhall Road,adj,W,Nether Hall,463185,305953,-1.067527,52.64766,BCT,MKD,active
+269041030,Bankside,New Romney Crescent,adj,N,Nether Hall,464153,305672,-1.053276,52.64502,BCT,MKD,active
+269041031,Briarfield Road,New Romney Crescent,opposite,W,Nether Hall,464441,306051,-1.048946,52.648393,BCT,MKD,active
+269041032,Bankside,New Romney Crescent,opp,S,Nether Hall,464160,305736,-1.05316,52.645595,BCT,MKD,active
+269041033,Barkford Close,Hamilton Lane,opp,S,Nether Hall,464489,306195,-1.048209,52.649682,BCT,MKD,active
+269041034,Netherhall Road,Ivychurch Crescent,N Bound,N,Nether Hall,463966,306167,-1.055943,52.649492,BCT,MKD,active
+269041035,Selby Avenue,Ivychurch Crescent,adj,N,Nether Hall,464089,306366,-1.054087,52.651266,BCT,MKD,active
+269041036,Chestnut Avenue,Keyham Lane,opp,E,Nether Hall,463575,306387,-1.06168,52.651515,BCT,MKD,active
+269041037,Seaton Rise,Keyham Lane West,adj,W,Nether Hall,464279,306426,-1.051262,52.651785,BCT,HAR,active
+269041038,Orchard Mead Academy,Keyham Lane,near,E,Nether Hall,464374,306442,-1.04986,52.651916,BCT,MKD,active
+269041039,Hollowtree Road,Maidenwell Avenue,adj,E,Hamilton,463365,306585,-1.064745,52.653319,BCT,MKD,active
+269041040,Hazeldene Road,Maidenwell Avenue,opp,N,Hamilton,463537,306789,-1.062164,52.655133,BCT,MKD,active
+269041041,Celandine Road,Maidenwell Avenue,opp,S,Hamilton,463558,306904,-1.061832,52.656164,BCT,MKD,active
+269041042,Hazeldene Road,Maidenwell Avenue,adj,S,Hamilton,463547,306725,-1.062029,52.654557,BCT,MKD,active
+269041043,Hollowtree Road,Maidenwell Avenue,opp,W,Hamilton,463370,306575,-1.064674,52.653229,BCT,MKD,active
+269041044,Columbine Road,Sandhills Avenue,just after,S,Hamilton,462761,307193,-1.073557,52.658855,BCT,MKD,active
+269041045,Mallow Close,Columbine Road,opp,NW,Hamilton,462924,307119,-1.071162,52.658171,BCT,MKD,active
+269041046,Hamilton Tesco,Service Road,Stand 1,N,Hamilton,463104,306401,-1.068638,52.651696,BCT,MKD,active
+269041047,Hamilton Tesco,Service Road,Stand 2,NW,Hamilton,463097,306412,-1.06874,52.651796,BCT,MKD,active
+269041048,Hamilton Tesco,Service Road,Stand 3,N,Hamilton,463091,306426,-1.068826,52.651922,BCT,MKD,active
+269041049,Keyham Lane,Hungarton Boulevard,opp,N,Humberstone,462997,306127,-1.070272,52.649245,BCT,MKD,active
+269041050,Keyham Lane,Hungarton Boulevard,adj,S,Humberstone,463017,306112,-1.069979,52.649108,BCT,MKD,active
+269041051,Keyham Lane West,Hamilton Lane,adj,N,Nether Hall,464479,306410,-1.04831,52.651611,BCT,HAR,active
+269041052,Briarfield Road,New Romney Crescent,adj,E,Nether Hall,464438,306063,-1.048988,52.648499,BCT,HAR,active
+269041053,Elstree Avenue,Moorfields,adj,W,Nether Hall,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269041054,Columbine Road,Sandhills Avenue,before,N,Hamilton,462754,307200,-1.073655,52.658914,BCT,CUS,active
+269041055,Chestnut Avenue,Keyham Lane,adj,W,Nether Hall,463525,306368,-1.062422,52.65135,BCT,MKD,active
+269041056,Cranesbill Road,Preston Rise,adj,E,Nether Hall,463291,306314,-1.065891,52.650892,BCT,MKD,active
+269041057,Cranesbill Road,Preston Rise,opp,W,Nether Hall,463227,306297,-1.06684,52.650747,BCT,MKD,active
+269041058,Barry Road,Keyham Lane West,opp,E,Nether Hall,463851,306454,-1.057588,52.652085,BCT,MKD,active
+269041059,Barkford Close,Hamilton Lane,Near,S,Nether Hall,464486,306344,-1.048224,52.651021,BCT,MKD,active
+269041060,Gipsy Lane,Lower Keyham Lane,opposite,NE,Humberstone,462490,306021,-1.077785,52.648351,BCT,MKD,active
+269041061,Hanover Close,Lower Keyham Lane,adj,SW,Humberstone,462617,306064,-1.0759,52.648723,BCT,MKD,active
+269041062,Gateway College,Lower Keyham Lane,adj,E,Humberstone,462731,306138,-1.074201,52.649375,BCT,MKD,active
+269041063,Gateway College,Lower Keyham Lane,opp,W,Humberstone,462780,306140,-1.0734799,52.6493831,BCT,MKD,active
+269041064,Hamilton Way,Maidenwell Avenue,NE Bound,E,Nether Hall,463083,306281,-1.068972,52.65062,BCT,MKD,active
+269041065,Hamilton Way,Maidenwell Avenue,SW Bound,W,Nether Hall,463108,306267,-1.068605,52.650491,BCT,MKD,active
+269041066,Seaton Rise,Keyham Lane West,opp,E,Nether Hall,464222,306434,-1.052111,52.651858,BCT,HAR,active
+269041067,Netherhall Road,Ivychurch Crescent,S Bound,S,Nether Hall,463995,306204,-1.055508,52.649821,BCT,MKD,active
+269041068,Hanover Close,Lower Keyham Lane,opp,NE,Humberstone,462602,306076,-1.076119,52.648833,BCT,MKD,active
+269041069,Barry Road,Keyham Lane West,adj,W,Nether Hall,463766,306429,-1.058849,52.65187,BCT,MKD,active
+269041070,Nursery Road,Scraptoft Lane,opp,W,Nether Hall,463919,305503,-1.056766,52.643529,BCT,MKD,active
+269041071,Mallow Close,Columbine Road,adj,SE,Hamilton,462974,307106,-1.070425,52.658048,BCT,MKD,active
+269041072,Bakers Way,MAIDENWELL AVENUE,opp,NE,Hamilton,463626,307154,-1.060778,52.658403,BCT,MKD,active
+269041073,Bakers Way,Maidenwell Avenue,after,SW,Hamilton,463653,307162,-1.0603806,52.658468,BCT,MKD,active
+269041074,Celandine Road,Maidenwell Avenue,adj,N,Hamilton,463547,306901,-1.061995,52.656139,BCT,MKD,active
+269041075,Bellflower Road,Sandhills Avenue,adj,W,Hamilton,462575,307100,-1.076324,52.65804,BCT,MKD,active
+269041076,Lakeview Chase,Sandhills Avenue,adj,W,Hamilton,463045,307242,-1.06935,52.659262,BCT,MKD,active
+269041077,Lakeview Chase,Sandhills Avenue,opp,NE,Hamilton,463058,307257,-1.069155,52.659396,BCT,MKD,active
+269041078,Shipton Road,Sandhills Avenue,opp,SW,Hamilton,463465,307313,-1.063128,52.659851,BCT,MKD,active
+269041079,Shipton Road,Sandhills Avenue,adj,NE,Hamilton,463461,307332,-1.063183,52.660023,BCT,MKD,active
+269041080,Little Dunmow Road,Herongate Road,adj,E,Humberstone,461807,305995,-1.087884,52.648195,BCT,CUS,active
+269041081,Little Dunmow Road,Herongate Road,opp,E,Humberstone,461822,306013,-1.087659,52.648356,BCT,CUS,active
+269042000,Cobden Street,Catherine Street,opp,N,Belgrave,459622,305495,-1.120266,52.643945,BCT,MKD,active
+269042001,Southey Close,Catherine Street,adj,N,Belgrave,459718,305695,-1.118811,52.645732,BCT,MKD,active
+269042002,Martin Street,Catherine Street,opp,NE,Belgrave,459813,305800,-1.117388,52.646666,BCT,MKD,active
+269042003,Surrey Street,Catherine Street,NE Bound,NE,Belgrave,459930,305942,-1.115633,52.647929,BCT,MKD,active
+269042004,Harrogate Road,Catherine Street,opp,NE,Belgrave,460144,306145,-1.112434,52.64973,BCT,MKD,active
+269042005,Watson Road,Catherine Street,opp,SW,Belgrave,460562,306485,-1.106193,52.65274,BCT,MKD,active
+269042006,Purley Road,Catherine Street,opp,SW,Belgrave,460305,306268,-1.110032,52.650818,BCT,MKD,active
+269042007,Harrogate Road,Catherine Street,adj,SW,Belgrave,460135,306124,-1.11257,52.649543,BCT,MKD,active
+269042008,Surrey Street,Catherine Street,SW Bound,SW,Belgrave,460023,306026,-1.114243,52.648674,BCT,MKD,active
+269042009,Martin Street,Catherine Street,adj,SW,Belgrave,459893,305876,-1.116192,52.64734,BCT,MKD,active
+269042010,Southey Close,Catherine Street,opp,S,Belgrave,459716,305675,-1.118844,52.645553,BCT,MKD,active
+269042011,Cobden Street,Catherine Street,adj,S,Belgrave,459639,305489,-1.120015,52.643889,BCT,MKD,active
+269042012,Doncaster Road,Melton Road,adj,S,Belgrave,459554,306315,-1.121123,52.651323,BCT,MKD,active
+269042013,Brandon Street,Belgrave Road,adj,S,Belgrave,459403,305997,-1.123412,52.648481,BCT,MKD,active
+269042014,Donaldson Road,Belgrave Road,adj,S,Belgrave,459345,305876,-1.124291,52.6474,BCT,MKD,inactive
+269042015,Dysart Way,Belgrave Road,adj,S,Belgrave,459320,305812,-1.124672,52.646828,BCT,MKD,active
+269043000,Bevan Road,Leicester Road,opp,S,Leicester,457587,310133,-1.149529,52.685855,BCT,MKD,active
+269043001,Glebelands Road,Leicester Road,opp,S,Leicester,457667,309884,-1.1483943,52.6836044,BCT,MKD,active
+269043002,Long Spinney,Bevan Road,adj,E,Leicester,457414,309943,-1.152119,52.684165,BCT,MKD,active
+269043003,Long Spinney,Bevan Road,opp,W,Leicester,457410,309932,-1.152177,52.684066,BCT,MKD,active
+269043004,Glebelands Road,Leicester Road,adj,N,Leicester,457652,309884,-1.148611,52.683609,BCT,CUS,active
+269043005,Leycroft Road,Beaumont Leys Lane,N Bound,N,Beaumont Leys,457339,308368,-1.153504,52.670016,BCT,MKD,active
+269043006,Leycroft Road,Beaumont Leys Lane,S Bound,S,Beaumont Leys,457358,308348,-1.153227,52.669834,BCT,MKD,active
+269043007,Redruth Road,Bennion Road,adj,E,Beaumont Leys,457140,308930,-1.1563546,52.6750847,BCT,MKD,active
+269043008,Croft Road,Bennion Road,adj,E,Beaumont Leys,457473,308947,-1.151422,52.675206,BCT,MKD,active
+269043009,Croft Road,Bennion Road,opp,W,Beaumont Leys,457485,308934,-1.151247,52.675088,BCT,MKD,active
+269043010,Redruth Road,Bennion Road,opp,W,Beaumont Leys,457166,308930,-1.1559701,52.675082,BCT,MKD,active
+269043011,UK Mail,Knights Road,adj,S,Beaumont Leys,457398,308880,-1.152543,52.674612,BCT,MKD,active
+269043012,Madeline Road,Knights Road,adj,W,Beaumont Leys,457350,308738,-1.153277,52.67334,BCT,MKD,active
+269043013,UK Mail,Knights Road,opp,N,Beaumont Leys,457390,308850,-1.152666,52.674343,BCT,MKD,active
+269043014,Belgrave Boulevard,Red Hill Way,opp,E,Mowmacre Hill,458386,307921,-1.138102,52.665886,BCT,MKD,active
+269043015,Belgrave Boulevard,Redhill Way,adj,W,Mowmacre Hill,458388,307899,-1.138076,52.665688,BCT,MKD,active
+269043016,Modbury Avenue,Border Drive,adj,NW,Mowmacre Hill,458294,307954,-1.139456,52.666193,BCT,MKD,active
+269043017,Millwood Close,Border Drive,opp,NW,Mowmacre Hill,458146,308088,-1.141621,52.667413,BCT,MKD,active
+269043018,Hadrian Road,Border Drive,outside,W,Mowmacre Hill,458028,308185,-1.143348,52.668297,BCT,MKD,active
+269043019,Bewcastle Grove,Border Drive,W Bound,W,Mowmacre Hill,457875,308181,-1.145611,52.668278,BCT,MKD,active
+269043020,Bewcastle Grove,Border Drive,E Bound,E,Mowmacre Hill,457915,308189,-1.145019,52.668345,BCT,MKD,active
+269043021,Millwood Close,Border Drive,adj,SE,Mowmacre Hill,458114,308170,-1.14208,52.668153,BCT,MKD,active
+269043022,Modbury Avenue,Border Drive,opp,SE,Mowmacre Hill,458215,308035,-1.14061,52.666929,BCT,MKD,active
+269043023,Cotley Road,Holderness Road,opp,W,Mowmacre Hill,457624,308165,-1.149325,52.668161,BCT,MKD,active
+269043024,Cotley Road,Holderness Road,adj,E,Mowmacre Hill,457633,308176,-1.14919,52.668259,BCT,MKD,active
+269043025,Bewcastle Grove Bus Turning Circle,Bewcastle Grove,opposite,S,Mowmacre Hill,457812,308112,-1.146555,52.667664,BCT,MKD,active
+269043026,Mountain Road,Barkbythorpe Road,opposite ,NE,Leicester,462323,308039,-1.079872,52.666509,BCT,MKD,active
+269043027,Mountain Road,Barkbythorpe Road,adj,SW,Leicester,462284,308007,-1.080455,52.666226,BCT,MKD,active
+269043028,Heacham Drive,Beaumont Leys Lane,opp,SE,Leicester,457837,307230,-1.14634,52.659734,BCT,MKD,active
+269043029,Billington Close,Halifax Drive,opp,N,Leicester,458143,307200,-1.141822,52.659431,BCT,MKD,active
+269043030,Rainsford Crescent,Halifax Drive,opp,N,Leicester,458247,307510,-1.140229,52.662207,BCT,MKD,active
+269043031,Rainsford Crescent,Halifax Drive,adj,S,Leicester,458238,307476,-1.140369,52.661902,BCT,MKD,active
+269043032,Billington Close,Halifax Drive,adj,S,Leicester,458139,307143,-1.141891,52.658919,BCT,MKD,active
+269043033,Hattern Avenue,Marwood Road,outside,W,Leicester,457980,307609,-1.144159,52.663125,BCT,MKD,active
+269043034,Burdett Way,Marwood Road,adj,NW,Leicester,457819,307685,-1.146526,52.663825,BCT,MKD,active
+269043035,Wheatley Road,Marwood Road,opp,W,Leicester,457608,307768,-1.149631,52.664594,BCT,MKD,active
+269043036,Wheatley Road,Marwood Road,adj,E,Leicester,457574,307777,-1.150132,52.664678,BCT,MKD,active
+269043037,Burdett Way,Marwood Road,opp,SE,Leicester,457841,307686,-1.146201,52.663832,BCT,MKD,active
+269043038,Hattern Avenue,Marwood Road,adj,E,Leicester,457993,307613,-1.143966,52.66316,BCT,MKD,active
+269043039,Madeline Road,Madeline Road,NW Bound,N,Beaumont Leys,457344,308653,-1.153381,52.672577,BCT,MKD,active
+269044000,Gilroes Cemetery,Groby Road,opp,NW,Leicester Frith,456070,306261,-1.172626,52.651208,BCT,MKD,active
+269044001,Glenfield Hospital,Groby Road,opposite,W,Leicester,455650,306380,-1.178813,52.652321,BCT,MKD,active
+269044002,Aikman Avenue,New Parks Way,opp,N,New Parks,455644,305873,-1.178987,52.647764,BCT,MKD,active
+269044003,Kemp Road,New Parks Way,adjacent,N,New Parks,455779,306246,-1.176929,52.651104,BCT,MKD,active
+269044004,Kemp Road,New Parks Way,opposite,S,New Parks,455790,306226,-1.17677,52.650923,BCT,MKD,active
+269044005,Aikman Avenue,New Parks Way,adj,S,New Parks,455653,305857,-1.178857,52.64762,BCT,MKD,active
+269044006,Pindar Road,Aikman Avenue,opp,NW,New Parks,456143,305481,-1.171679,52.64419,BCT,MKD,active
+269044007,Pindar Road,Aikman Avenue,near,NW,New Parks,456041,305578,-1.17317,52.645072,BCT,MKD,active
+269044008,The Good Neighbours,Aikman Avenue,opp,W,New Parks,455861,305685,-1.175812,52.646052,BCT,MKD,active
+269044009,Fire Station,Aikman Avenue,opposite,W,New Parks,455689,305738,-1.178345,52.646546,BCT,MKD,active
+269044010,Fire Station,Aikman Avenue,outside,E,New Parks,455708,305745,-1.178063,52.646607,BCT,MKD,active
+269044011,Birds Nest Avenue,Birds Nest Avenue,outside,E,New Parks,455872,305969,-1.175601,52.648604,BCT,MKD,active
+269044012,Birds Nest Avenue,Birds Nest Avenue,near,W,New Parks,455837,305971,-1.176118,52.648626,BCT,MKD,active
+269044013,West Gate School,Glenfield Road,adj,NW,New Parks,455827,304937,-1.176441,52.639332,BCT,MKD,active
+269044014,Greencoat Road,Glenfield Road,opp,W,New Parks,455399,305217,-1.182718,52.641893,BCT,MKD,active
+269044015,Greencoat Road,Glenfield Road,adj,E,New Parks,455484,305182,-1.181468,52.641569,BCT,MKD,active
+269044016,West Gate School,Glenfield Road,opp,SE,New Parks,455809,304962,-1.176702,52.639559,BCT,MKD,active
+269044017,New Parks Way,Dominion Road,outside,NW,New Parks,455276,305302,-1.184521,52.642669,BCT,MKD,active
+269044018,Musson Road,Dominion Road,outside,W,New Parks,455152,305453,-1.186329,52.644039,BCT,MKD,active
+269044019,Veterinary Surgery,Dominion Road,opp,W,New Parks,455032,305502,-1.188094,52.644492,BCT,MKD,active
+269044020,Veterinary Surgery,Dominion Road,adj,E,New Parks,455039,305510,-1.187989,52.644563,BCT,MKD,active
+269044021,New Parks Way,Dominion Road,after,SE,New Parks,455243,305367,-1.184998,52.643257,BCT,MKD,active
+269044022,Knowles Road,Charnor Road,opp,N,New Parks,455240,305467,-1.185026,52.644156,BCT,MKD,active
+269044023,Speers Road,Charnor Road,adj,N,New Parks,455359,305739,-1.183222,52.646589,BCT,MKD,active
+269044024,Speers Road,Charnor Road,opp,S,New Parks,455371,305725,-1.183047,52.646462,BCT,MKD,active
+269044025,Knowles Road,Charnor Road,adj,S,New Parks,455243,305442,-1.184986,52.643931,BCT,MKD,active
+269044026,Outwood Close,Liberty Road,adj,N,New Parks,454836,304373,-1.191177,52.634363,BCT,MKD,active
+269044027,Cokayne Road,Liberty Road,opp,N,New Parks,454673,304690,-1.193533,52.637229,BCT,MKD,active
+269044028,Tatlow Road,Liberty Road,adj,N,New Parks,454722,304943,-1.192767,52.639498,BCT,MKD,active
+269044029,Tatlow Road,Liberty Road,opp,S,New Parks,454736,304963,-1.192557,52.639677,BCT,MKD,active
+269044030,Sacheverel Road,Liberty Road,outside,S,New Parks,454695,304760,-1.193197,52.637856,BCT,MKD,active
+269044031,Cokayne Road,Liberty Road,just after,S,New Parks,454696,304621,-1.193205,52.636606,BCT,MKD,active
+269044032,Outwood Close,Liberty Road,opp,S,New Parks,454846,304325,-1.191038,52.633931,BCT,MKD,active
+269044033,Liberty Road,Tatlow Road,just after,W,New Parks,454692,304925,-1.193214,52.63934,BCT,MKD,active
+269044034,Tournament Road,Tatlow Road,opp,W,New Parks,454497,304966,-1.196088,52.639728,BCT,MKD,active
+269044035,Ibbeston Avenue,Tatlow Road,opp,W,New Parks,454430,304979,-1.197076,52.639851,BCT,MKD,active
+269044036,Green Walk,Park Rise,outside,SE,New Parks,455115,304199,-1.187084,52.632771,BCT,MKD,active
+269044037,Park Rise,Park Rise,outside,NE,New Parks,455237,304226,-1.185277,52.633001,BCT,MKD,active
+269044038,Green Walk,Park Rise,opposite,NW,New Parks,455079,304212,-1.187614,52.632891,BCT,MKD,active
+269044039,Chevin Avenue,Scudamore Road,opp,W,New Parks,454689,304237,-1.193372,52.633155,BCT,MKD,active
+269044040,Fulford Road,Scudamore Road,opp,W,New Parks,454432,304256,-1.197165,52.633352,BCT,MKD,active
+269044041,Ryder Road,Scudamore Road,opp,W,New Parks,454100,304363,-1.202053,52.634347,BCT,MKD,inactive
+269044042,Wembley Road,Scudamore Road,adj,W,New Parks,453755,304450,-1.207136,52.635163,BCT,MKD,inactive
+269044043,Wembley Road,Scudamore Road,opp,E,New Parks,453801,304476,-1.206452,52.635392,BCT,MKD,active
+269044044,Ryder Road,Scudamore Road,adj,E,New Parks,454272,304320,-1.199519,52.633943,BCT,MKD,active
+269044045,Chevin Avenue,Scudamore Road,adj,E,New Parks,454579,304247,-1.194995,52.633256,BCT,MKD,active
+269044046,Belfry Drive,Fulford Road,opp,N,New Parks,454429,304315,-1.1972,52.633883,BCT,MKD,active
+269044047,Glenrothes Close,Fulford Road,opp,W,New Parks,454387,304408,-1.197805,52.634723,BCT,MKD,active
+269044048,Ryder Road,Fulford Road,W Bound,W,New Parks,454312,304446,-1.198907,52.635072,BCT,MKD,active
+269044049,Ryder Road Shops,Ryder Road,outside,SE,New Parks,454255,304393,-1.199758,52.634601,BCT,MKD,active
+269044050,Scudamore Road,Golf Course Lane,S Bound,S,New Parks,454501,304152,-1.196163,52.63241,BCT,MKD,inactive
+269044051,Murrayfield Road,Sunningdale Road,adj,S,New Parks,454102,304228,-1.202046,52.633133,BCT,MKD,active
+269044052,Wembley Road,Sunningdale Road,W Bound,W,New Parks,453795,303961,-1.206625,52.630764,BCT,MKD,active
+269044053,Murrayfield Road,Sunningdale Road,opp,N,New Parks,454087,304201,-1.202272,52.632892,BCT,MKD,inactive
+269044054,Sunningdale Road,Wembley Road,opp,N,New Parks,453683,304019,-1.20827,52.631296,BCT,MKD,active
+269044055,Elland Road,Wembley Road,adj,N,New Parks,453671,304241,-1.208411,52.633293,BCT,MKD,active
+269044056,Elland Road,Wembley Road,opp,S,New Parks,453683,304215,-1.208238,52.633058,BCT,MKD,inactive
+269044057,Sunningdale Road,Wembley Road,adj,S,New Parks,453696,303991,-1.208082,52.631043,BCT,MKD,inactive
+269044058,Bringhurst Road,Frolesworth Road,adj,N,New Parks,455059,305076,-1.187766,52.64066,BCT,HAR,active
+269044059,Bringhurst Road,Frolesworth Road,opp,S,New Parks,455059,305030,-1.187773,52.640246,BCT,HAR,active
+269044060,Stenson Road,Bonney Road,opposite,NW,New Parks,456168,305905,-1.171238,52.647998,BCT,HAR,active
+269044061,Dillon Way,Dillon Road,opposite,S,New Parks,455844,306088,-1.175995,52.649677,BCT,HAR,active
+269044062,Dillon Way,Dillon Road,adjacent,N,New Parks,455835,306108,-1.176125,52.649857,BCT,HAR,active
+269044999,Humberstone Medical Centre,Wycombe Road,opp,E,Leicester,461924,305682,-1.086213,52.645369,BCT,MKD,active
+269044999A,Braunstone Leisure Centre,Hamelin Road,outside,SE,Braunstone,455730,303924,-1.178045,52.630236,BCT,MKD,active
+269045000,Braunstone Leisure Centre,Hinckley Road,adj,W,Braunstone,455691,304077,-1.178595,52.631616,BCT,MKD,active
+269045001,Braunstone Way,Hinckley Road,adj,W,Leicester,455087,303997,-1.187532,52.630958,BCT,MKD,active
+269045002,Avery Hill,Hinckley Road,adj,W,Leicester,454624,303771,-1.194409,52.628973,BCT,MKD,active
+269045003,Wyatt Close,Hinckley Road,adj,SW,Leicester,454421,303668,-1.197425,52.628068,BCT,MKD,active
+269045004,Golf Course Lane,Hinckley Road,adj,E,Leicester,454585,303765,-1.194986,52.628923,BCT,MKD,active
+269045005,Avery Hill,Hinckley Road,opp,E,Leicester,454691,303830,-1.193409,52.629497,BCT,MKD,active
+269045006,Braunstone Way,Hinckley Road,opp,E,Leicester,454936,303981,-1.189765,52.630829,BCT,MKD,active
+269045007,Braunstone Leisure Centre,Hinckley Road,opp,E,Braunstone,455723,304111,-1.178117,52.631918,BCT,MKD,active
+269045008,Winstanley Drive,Winstanley Drive,outside,SE,Braunstone,455837,304101,-1.176434,52.631816,BCT,MKD,active
+269045009,Hamelin Road,Winstanley Drive,adj,S,Leicester,455959,303889,-1.1746735,52.6298941,BCT,MKD,active
+269045010,Aylmer Road,Winstanley Drive,adj,SE,Leicester,456084,303712,-1.1728568,52.6282902,BCT,MKD,active
+269045011,Rancliffe Crescent,Winstanley Drive,outside,SE,Braunstone,456238,303569,-1.1706,52.626993,BCT,MKD,active
+269045012,Valence Road,Winstanley Drive,outside,E,Leicester,456561,303411,-1.1658617,52.6255351,BCT,MKD,active
+269045013,Valence Road,Winstanley Drive,adj,W,Leicester,456519,303410,-1.1664823,52.6255304,BCT,MKD,active
+269045014,Rancliffe Crescent,Winstanley Drive,adj,NW,Leicester,456206,303584,-1.1710763,52.627127,BCT,MKD,active
+269045015,Aylmer Road,Winstanley Drive,outside,NW,Leicester,456075,303707,-1.1729906,52.6282462,BCT,MKD,active
+269045016,Hamelin Road,Winstanley Drive,outside,N,Leicester,455966,303851,-1.1745765,52.6295518,BCT,MKD,active
+269045017,Winstanley Drive,Winstanley Drive,opposite,NW,Braunstone,455852,304077,-1.176217,52.631599,BCT,MKD,active
+269045018,Bennett Walk,Hamelin Road,opposite,SW,Leicester,456052,303947,-1.1732897,52.6304059,BCT,MKD,active
+269045019,Priestley Road,Blackmore Drive,opposite,N,Leicester,456134,304020,-1.1720659,52.6310536,BCT,MKD,active
+269045020,Dickens Court,Blackmore Drive,outside,NW,Leicester,456113,304117,-1.1723597,52.6319277,BCT,MKD,active
+269045021,Walpole Court,Blackmore Drive,opposite,S,Braunstone,456018,304033,-1.173772,52.631186,BCT,MKD,active
+269045022,Guthridge Crescent,Imperial Avenue,adj,NW,Leicester,456757,303415,-1.1629658,52.6255506,BCT,MKD,active
+269045023,Guthridge Crescent,Imperial Avenue,opposite,SE,Leicester,456747,303434,-1.1631102,52.6257224,BCT,MKD,active
+269045024,Hockley Farm Road,Cort Crescent,opposite,S,Leicester,455469,303931,-1.1819053,52.6303219,BCT,MKD,active
+269045025,Football Pitches,Cort Crescent,adj,S,Leicester,455437,303606,-1.1824325,52.6274037,BCT,MKD,active
+269045026,Bendbow Rise,Cort Crescent,opposite,S,Braunstone,455483,303231,-1.18181,52.624032,BCT,MKD,active
+269045027,Woodshawe Rise,Cort Crescent,opposite,S,Leicester,455630,302909,-1.1796986,52.6211186,BCT,MKD,active
+269045028,Braunstone Avenue,Cort Crescent,before,SE,Leicester,455828,302697,-1.1768098,52.6191926,BCT,MKD,active
+269045029,Braunstone Avenue,Cort Crescent,just before,NW,Braunstone,455771,302728,-1.17764,52.619481,BCT,MKD,active
+269045030,Woodshawe Rise,Cort Crescent,adjacent,N,Braunstone,455515,303006,-1.181375,52.622006,BCT,MKD,active
+269045031,Bendbow Rise,Cort Crescent,outside,N,Leicester,455436,303430,-1.1824768,52.6258217,BCT,MKD,active
+269045032,Football Pitches,Cort Crescent,opp,N,Braunstone,455426,303700,-1.182573,52.628254,BCT,MKD,active
+269045033,Hockley Farm Road,Cort Crescent,outside,N,Braunstone,455473,303968,-1.181834,52.630658,BCT,MKD,active
+269045034,Cort Crescent,Hockley Farm Road,outside,W,Leicester,455304,303951,-1.1843396,52.6305184,BCT,MKD,active
+269045035,Hollins Road,Hockley Farm Road,outside,W,Leicester,455102,303896,-1.187333,52.6300446,BCT,MKD,active
+269045036,Hollins Road,Hockley Farm Road,opp,E,Leicester,455117,303910,-1.1871091,52.6301689,BCT,MKD,inactive
+269045037,Cort Crescent,Hockley Farm Road,opp,E,Leicester,455371,303983,-1.1833444,52.6307993,BCT,MKD,active
+269045038,Worrall Close,Worrall Road,adj,SW,Leicester,454931,303753,-1.189883,52.6287764,BCT,MKD,active
+269045039,Worrall Close,Worrall Road,opp,NE,Leicester,454919,303765,-1.1900583,52.6288855,BCT,MKD,active
+269045040,Heyford Road,Gallards Hill,adj,W,Leicester,454990,303536,-1.1890475,52.6268198,BCT,MKD,active
+269045041,Cantrell Road,Gallards Hill,just after,W,Leicester,454771,303484,-1.1922912,52.6263745,BCT,MKD,active
+269045042,Cantrell Road,Gallards Hill,opp,E,Leicester,454740,303488,-1.1927485,52.6264136,BCT,MKD,active
+269045043,Heyford Road,Gallards Hill,outside,E,Leicester,454997,303548,-1.1889421,52.626927,BCT,MKD,active
+269045044,Holmfield Avenue East,Braunstone Lane,opp,SE,Leicester,454335,303481,-1.1987323,52.6263913,BCT,MKD,active
+269045045,Beech Drive,Braunstone Lane,opposite,SE,Leicester,454606,303350,-1.1947507,52.6251865,BCT,MKD,active
+269045046,Sun Way,Braunstone Lane,opp,SE,Leicester,454746,303270,-1.1926959,52.6244533,BCT,MKD,active
+269045047,Westover Road,Braunstone Lane,opp,SE,Leicester,454917,303169,-1.1901867,52.6235282,BCT,MKD,active
+269045048,Bidford Road,Braunstone Lane,opp,SE,Leicester,455417,302800,-1.1828629,52.6201605,BCT,MKD,active
+269045049,Meynell's Gorse Park and Ride,Ratby Lane,inside,SE,Leicester,454082,303646,-1.202436,52.627904,BCT,MKD,active
+269045050,Woodshawe Rise,Woodshawe Rise,adj,E,Braunstone,455413,302982,-1.182885,52.621801,BCT,MKD,active
+269045051,Ann Street,Humberstone Road,opp,E,Leicester,459352,304745,-1.124397,52.637235,BCT,MKD,active
+269045052,Ann Street,Humberstone Road,adj,W,Leicester,459339,304729,-1.124589,52.63709,BCT,MKD,active
+269045053,Bennett Walk,Hamelin Road,adj,NE,Leicester,456018,303940,-1.1737932,52.6303465,BCT,MKD,active
+269045054,Holmfield Avenue East,Braunstone Lane,adj,NW,Braunstone,454209,303513,-1.200582,52.626695,BCT,MKD,inactive
+269045055,Beech Drive,Braunstone Lane,outside,NW,Braunstone,454576,303343,-1.195189,52.625131,BCT,MKD,inactive
+269045056,Sun Way,Braunstone Lane,adj,NW,Leicester,454792,303231,-1.1920229,52.6240981,BCT,MKD,active
+269045057,Westover Road,Braunstone Lane,adj,NW,Leicester,454966,303130,-1.1894694,52.6231727,BCT,MKD,active
+269045058,Cressida Court,Braunstone Lane,outside,NW,Leicester,455278,302863,-1.1849054,52.620741,BCT,MKD,active
+269045059,Wyatt Close,Hinckley Road,opp,NE,Leicester,454281,303610,-1.199502,52.62756,BCT,MKD,active
+269045060,Webster Road,Hollins Road,opp,N,Braunstone,455173,303721,-1.186307,52.628468,BCT,MKD,active
+269045061,Winstanley Drive,Winstanley Drive,NW Bound,NW,Braunstone,455920,303973,-1.175229,52.630657,BCT,MKD,active
+269045062,Pilkington Road,Woodshawe Rise,opp,W,Braunstone,455129,303030,-1.187072,52.622261,BCT,MKD,active
+269046000,Hopefield Road,Narborough Road,adj,SW,West End,457205,302945,-1.156424,52.621283,BCT,MKD,active
+269046001,Fullhurst Avenue,Narborough Road,opp,SW,West End,457081,302754,-1.158288,52.619579,BCT,MKD,active
+269046002,Dumbleton Avenue,Narborough Road,adj,SW,Braunstone,456941,302531,-1.160394,52.617589,BCT,MKD,active
+269046003,Meredith Road,Narborough Road,adj,SW,West End,456774,302288,-1.162902,52.615422,BCT,MKD,active
+269046004,Rowley Fields Avenue,Narborough Road,adj,SW,Leicester,456703,302181,-1.163969,52.614468,BCT,MKD,active
+269046005,Sturgess Showroom,Narborough Road,opp,SW,Leicester,456632,302079,-1.165035,52.613559,BCT,MKD,inactive
+269046006,Jaguar Garage,Narborough Road,adj,NE,Leicester,456623,302122,-1.165161,52.613946,BCT,MKD,active
+269046007,Somerville Road,Narborough Road,opp,NE,West End,456848,302454,-1.161781,52.616907,BCT,MKD,active
+269046008,Dumbleton Avenue,Narborough Road,opp,NE,Braunstone,456914,302542,-1.160791,52.617691,BCT,MKD,active
+269046009,Fullhurst Avenue,Narborough Road,outside,NE,West End,457023,302708,-1.159153,52.619172,BCT,MKD,active
+269046010,Hopefield Road,Narborough Road,opp,NE,West End,457145,302897,-1.157318,52.620858,BCT,MKD,active
+269046011,Imperial Avenue,Narborough Road,adj,NE,West End,457304,303106,-1.154934,52.62272,BCT,MKD,active
+269046012,Roundhay Road,Dumbleton Avenue,adj,S,Leicester,457038,302491,-1.158969,52.61722,BCT,MKD,active
+269046013,Somerville Road,Dumbleton Avenue,outside,S,Leicester,457071,302307,-1.158513,52.615562,BCT,MKD,active
+269046014,Meredith Road,Dumbleton Avenue,outside,S,Leicester,457099,302082,-1.158138,52.613537,BCT,MKD,active
+269046015,Bramcote Road,Rowley Fields Avenue,adj,W,Leicester,456978,301966,-1.159945,52.612507,BCT,MKD,active
+269046016,Alvaston Road,Rowley Fields Avenue,opp,W,Leicester,456856,302013,-1.161738,52.612942,BCT,MKD,active
+269046017,Sybil Road,Rowley Fields Avenue,opp,W,Leicester,456711,302110,-1.163863,52.613829,BCT,MKD,active
+269046018,Reynolds Place,Hallam Crescent East,adj,E,Leicester,456026,302576,-1.1739059,52.6180846,BCT,MKD,active
+269046019,Caldecote Road,Hallam Crescent East,opp,E,Leicester,456254,302538,-1.170545,52.6177195,BCT,MKD,active
+269046020,Hallam Crescent East,Hallam Crescent East,E Bound,E,Leicester,456495,302592,-1.1669764,52.6181799,BCT,MKD,active
+269046021,Ellesmere Road,Hallam Crescent East,before,E,Leicester,456791,302575,-1.1626076,52.6179963,BCT,MKD,active
+269046022,Ellesmere Road,Hallam Crescent East,outside,W,Leicester,456799,302566,-1.162491,52.6179145,BCT,MKD,active
+269046023,Hallam Crescent East,Hallam Crescent East,W Bound,W,Leicester,456557,302544,-1.1660689,52.617742,BCT,MKD,active
+269046024,Caldecote Road,Hallam Crescent East,outside,W,Leicester,456302,302527,-1.169838,52.6176156,BCT,MKD,active
+269046025,Reynolds Place,Hallam Crescent East,opp,W,Braunstone,456055,302554,-1.173475,52.617888,BCT,MKD,active
+269046026,Hallam Crescent East,Waltham Avenue,NE Bound,NE,Leicester,456017,302625,-1.1740306,52.618526,BCT,MKD,active
+269046027,New Fields Avenue,Waltham Avenue,NE Bound,NE,Leicester,456219,302753,-1.1710254,52.6196557,BCT,MKD,active
+269046028,Folville Rise,Waltham Avenue,outside,NE,Leicester,456486,302939,-1.1670501,52.6213,BCT,MKD,active
+269046029,New Fields Avenue,Waltham Avenue,SW Bound,SW,Leicester,456292,302796,-1.1699399,52.6200347,BCT,MKD,active
+269046030,Hallam Crescent East,Waltham Avenue,SW Bound,SW,Leicester,456015,302614,-1.174062,52.6184273,BCT,MKD,active
+269046031,Gooding Avenue,Folville Rise,outside,S,Leicester,456529,302995,-1.1664055,52.621799,BCT,MKD,active
+269046032,Fulhurst Avenue,Gooding Avenue,adj,SE,Leicester,456752,302937,-1.1631216,52.6212544,BCT,MKD,active
+269046033,Fulhurst Avenue,Gooding Avenue,opp,NW,Leicester,456790,302895,-1.1625675,52.6208729,BCT,MKD,active
+269046034,Medical Centre,Fullhurst Avenue,opposite,NW,Leicester,456943,302739,-1.1603345,52.6194546,BCT,MKD,active
+269046035,Medical Centre,Fullhurst Avenue,outside,SE,Leicester,456947,302754,-1.1602729,52.619589,BCT,MKD,active
+269046036,Harlaxton Street,Fosse Road South,opp,NE,West End,456890,302874,-1.161088,52.620678,BCT,MKD,active
+269046037,Imperial Avenue,Fosse Road South,NE Bound,NE,Leicester,457130,303194,-1.1574941,52.623525,BCT,MKD,active
+269046038,Imperial Avenue,Fosse Road South,SW Bound,SW,Leicester,457087,303120,-1.158142,52.6228643,BCT,MKD,active
+269046039,Harlaxton Street,Fosse Road South,adj,SW,West End,456957,302946,-1.160087,52.621318,BCT,MKD,active
+269046040,Gaddesby Avenue,Imperial Avenue,adj,NW,Leicester,457205,303075,-1.1564068,52.6224474,BCT,MKD,active
+269046041,Fosse Road South,IMPERIAL AVENUE,opp,NW,Leicester,457039,303204,-1.158834,52.623626,BCT,MKD,active
+269046042,Canterbury Terrace,Imperial Avenue,outside,NW,Leicester,456883,303319,-1.161121,52.6246745,BCT,MKD,active
+269046043,Canterbury Terrace,Imperial Avenue,just after,SE,Leicester,456960,303274,-1.1599914,52.6242619,BCT,MKD,active
+269046044,Gaddesby Avenue,Imperial Avenue,opposite,SE,Leicester,457142,303140,-1.1573261,52.6230383,BCT,MKD,active
+269046045,Ellesmere College,Braunstone Lane East,adj,SE,Leicester,456650,301757,-1.164824,52.610662,BCT,MKD,active
+269046046,Ellesmere College,Braunstone Lane East,opp,NW,Leicester,456667,301693,-1.164584,52.610085,BCT,MKD,active
+269047000,New Bridge,Loughborough Road,adj,SE,Belgrave,459246,307472,-1.125467,52.661757,BCT,MKD,active
+269047001,Bath Street,Loughborough Road,adj,SE,Belgrave,459382,307247,-1.123497,52.65972,BCT,MKD,active
+269047002,Bellholme Close,Checketts Road,adj,E,Belgrave,459610,307142,-1.120146,52.658751,BCT,MKD,active
+269047003,Lancashire Street,Melton Road,opp,NE,Belgrave,459918,307129,-1.115595,52.6586,BCT,MKD,active
+269047004,Belgrave Police Station,Melton Road,opp,NE,Belgrave,459999,307301,-1.114367,52.660137,BCT,MKD,active
+269047005,Rushey Mead School,Melton Road,opp,NE,Belgrave,460091,307517,-1.112967,52.662069,BCT,MKD,active
+269047006,Uxbridge Road,Melton Road,adj,N,Belgrave,460197,307726,-1.111362,52.663936,BCT,MKD,active
+269047007,Oakland Avenue,Melton Road,adj,N,Leicester,460286,307893,-1.110016,52.665427,BCT,MKD,active
+269047008,Sainsbury's,Melton Road,opp,NE,Leicester,460449,308198,-1.10755,52.66815,BCT,MKD,active
+269047009,Alderton Close,Melton Road,adj,N,Leicester,460574,308515,-1.105644,52.670986,BCT,MKD,active
+269047010,Alderton Close,Melton Road,opp,S,Leicester,460569,308436,-1.105732,52.670276,BCT,MKD,active
+269047011,Sainsbury's,Melton Road,adj,S,Leicester,460471,308171,-1.10723,52.667905,BCT,MKD,active
+269047012,Oakland Avenue,Melton Road,opposite,S,Leicester,460305,307884,-1.109737,52.665344,BCT,MKD,active
+269047013,Uxbridge Road,Melton Road,opp,SW,Belgrave,460230,307744,-1.110871,52.664094,BCT,MKD,active
+269047014,Melton Road,Troon Way,E Bound,E,Leicester,460563,308081,-1.105886,52.667086,BCT,MKD,active
+269047015,Nicklaus Road,Troon Way,adj,E,Leicester,460812,307968,-1.102225,52.666042,BCT,MKD,active
+269047016,Nicklaus Road,Troon Way,opp,W,Leicester,460834,307945,-1.101904,52.665833,BCT,MKD,active
+269047017,Melton Road,Troon Way,W Bound,W,Leicester,460560,308066,-1.105933,52.666951,BCT,MKD,active
+269047018,Badminton Road,Nicklaus Road,adj,N,Leicester,460949,308007,-1.100193,52.666378,BCT,MKD,active
+269047019,Silverstone Drive,Nicklaus Road,adj,N,Leicester,461009,308195,-1.099271,52.668061,BCT,MKD,active
+269047020,St Theodores Church,Nicklaus Road,outside,N,Leicester,461039,308296,-1.098809,52.668965,BCT,MKD,active
+269047021,Jacklin Drive,Nicklaus Road,adj,N,Leicester,461068,308358,-1.098368,52.669519,BCT,MKD,active
+269047022,Trevino Drive,NICKLAUS ROAD,opp,N,Leicester,461078,308402,-1.098206,52.669915,BCT,MKD,active
+269047023,Jacklin Drive,Nicklaus Road,opp,S,Leicester,461076,308354,-1.098251,52.669482,BCT,CUS,active
+269047024,Silverstone Drive,Nicklaus Road,opp,S,Leicester,461005,308143,-1.09934,52.667594,BCT,MKD,active
+269047025,Badminton Road,Nicklaus Road,opp,S,Leicester,460940,307964,-1.100334,52.665992,BCT,MKD,active
+269047026,Archer Close,Trevino Drive,opp,E,Leicester,461066,308009,-1.098462,52.666382,BCT,MKD,active
+269047027,Huggett Close,Trevino Drive,opposite,E,Leicester,461278,307896,-1.095349,52.665343,BCT,MKD,active
+269047028,Barnes Close,Trevino Drive,adj,N,Leicester,461408,308092,-1.093391,52.66709,BCT,MKD,active
+269047029,Owen Close,Trevino Drive,opp,NW,Leicester,461245,308307,-1.095761,52.669041,BCT,MKD,active
+269047030,Owen Close,Trevino Drive,adj,E,Leicester,461309,308287,-1.094818,52.668854,BCT,MKD,active
+269047031,Barnes Close,Trevino Drive,opp,S,Leicester,461427,308104,-1.093107,52.667196,BCT,MKD,active
+269047032,Shearer Close,Trevino Drive,outside,SW,Leicester,461404,307947,-1.093477,52.665787,BCT,MKD,active
+269047033,Huggett Close,Trevino Drive,adj,W,Leicester,461202,307927,-1.096467,52.66563,BCT,MKD,active
+269047034,Archer Close,Trevino Drive,adj,W,Leicester,461019,308018,-1.099156,52.666469,BCT,MKD,active
+269047035,Braemer Drive,Gleneagles Avenue,opp,S,Leicester,460760,307832,-1.103019,52.664826,BCT,MKD,active
+269047036,Dunblane Avenue,Gleneagles Avenue,adj,S,Leicester,460692,307717,-1.104046,52.6638,BCT,MKD,active
+269047037,Peebles Way,Gleneagles Avenue,adj,S,Leicester,460602,307525,-1.105411,52.662084,BCT,MKD,active
+269047038,Soar Valley College,Gleneagles Avenue,opp,SE,Leicester,460630,307330,-1.105033,52.660328,BCT,MKD,active
+269047039,Roseway,Gleneagles Avenue,adj,SE,Leicester,460750,307096,-1.103302,52.658211,BCT,MKD,active
+269047040,Roseway,Gleneagles Avenue,opp,NW,Leicester,460711,307147,-1.10387,52.658674,BCT,MKD,active
+269047041,Soar Valley College,Gleneagles Avenue,adj,NW,Leicester,460642,307283,-1.104865,52.659904,BCT,MKD,active
+269047042,Peebles Way,Gleneagles Avenue,opp,N,Leicester,460593,307536,-1.105543,52.662184,BCT,MKD,active
+269047043,Dunblane Avenue,Gleneagles Avenue,opp,N,Leicester,460677,307718,-1.104267,52.66381,BCT,MKD,active
+269047044,Braemer Drive,Gleneagles Avenue,adj,NE,Leicester,460765,307861,-1.10294,52.665086,BCT,MKD,active
+269047045,Selkirk Road,Peebles Way,adj,E,Leicester,460729,307427,-1.103552,52.661189,BCT,MKD,active
+269047046,Huntsmans Way,Peebles Way,opp,E,Leicester,461064,307289,-1.098625,52.659911,BCT,MKD,inactive
+269047047,Huntsmans Way,Peebles Way,adj,W,Leicester,461100,307266,-1.098097,52.6597,BCT,MKD,active
+269047048,Roseway,Peebles Way,opposite,W,Leicester,460867,307361,-1.101524,52.66058,BCT,MKD,active
+269047049,Selkirk Road,Peebles Way,opp,W,Leicester,460643,307451,-1.104819,52.661414,BCT,MKD,active
+269047050,Rosedale Avenue,Gipsy Lane,adj,E,Belgrave,460606,306693,-1.105505,52.654605,BCT,MKD,active
+269047051,Wyvern Arms,Barkby Road,outside,NE,Leicester,460808,306728,-1.102513,52.654897,BCT,MKD,active
+269047052,Wyvern Arms,Barkby Road,opp,SW,Leicester,460823,306720,-1.102293,52.654823,BCT,MKD,active
+269047053,Strathmore Avenue,Wyvern Avenue,adj,E,Leicester,460950,306880,-1.100386,52.656247,BCT,MKD,active
+269047054,Strathmore Avenue,Wyvern Avenue,opp,W,Leicester,460916,306886,-1.100887,52.656305,BCT,MKD,active
+269047055,Glenmore Road,Roseneath Avenue,opp,S,Leicester,461069,307072,-1.098591,52.65796,BCT,MKD,active
+269047056,Wyvern Avenue,Roseneath Avenue,S Bound,S,Leicester,460993,306875,-1.099751,52.656197,BCT,MKD,active
+269047057,Wyvern Avenue,Roseneath Avenue,N Bound,N,Leicester,460996,306910,-1.0997,52.656512,BCT,MKD,active
+269047058,Glenmore Road,Roseneath Avenue,adj,N,Leicester,461073,307108,-1.098526,52.658283,BCT,MKD,active
+269048000,Broughton Road,Saffron Lane,opp,N,Aylestone,458234,300396,-1.141674,52.598261,BCT,MKD,active
+269048001,Saffron Way,Saffron Lane,adj,N,Aylestone,458247,300669,-1.141434,52.600714,BCT,MKD,active
+269048002,Cyprus Road,Saffron Lane,adj,N,Aylestone,458367,300890,-1.139623,52.602688,BCT,MKD,active
+269048003,The Fairway,Saffron Lane,opposite,N,Aylestone,458406,301034,-1.139022,52.603978,BCT,MKD,active
+269048004,Recreation Ground,Saffron Lane,adj,S,Aylestone,458560,301626,-1.136644,52.609283,BCT,MKD,active
+269048005,Wren Close,Saffron Lane,Stop 2,S,Aylestone,458518,301371,-1.137309,52.606995,BCT,MKD,active
+269048006,Heathcott Road,Saffron Lane,adj,S,Aylestone,458459,301163,-1.138217,52.605132,BCT,MKD,active
+269048007,Cyprus Road,Saffron Lane,opp,S,Aylestone,458389,300920,-1.139293,52.602955,BCT,MKD,active
+269048008,Saffron Way,Saffron Lane,opp,S,Aylestone,458282,300710,-1.14091,52.601079,BCT,MKD,active
+269048009,Broughton Road,Saffron Lane,adj,S,Aylestone,458246,300397,-1.141496,52.598269,BCT,MKD,active
+269048010,Saffron Crossroads,Saffron Lane,outside,S,Eyres Monsell,458270,300100,-1.141194,52.595597,BCT,MKD,active
+269048011,Trenant Road,Saffron Lane,adj,S,Eyres Monsell,458331,299779,-1.14035,52.592705,BCT,MKD,active
+269048012,Grant Way,Saffron Lane,opposite,S,Eyres Monsell,458310,299629,-1.140687,52.591359,BCT,MKD,active
+269048013,Aylestone Leisure Centre,Knighton Lane East,opp,W,Aylestone,458697,301701,-1.134608,52.609942,BCT,MKD,active
+269048014,Garden Street,Abbey Street,Stand BL,SE,Leicester,458848,304987,-1.131794,52.639463,BCT,MKD,inactive
+269048015,Pasley Road,Glenhills Way,opp,NE,Eyres Monsell,458107,300197,-1.143583,52.596486,BCT,MKD,active
+269048016,Pasley Road,Glenhills Way,adj,SW,Eyres Monsell,458073,300157,-1.144092,52.59613,BCT,MKD,active
+269048017,Southfields Drive,Attlee Way,E Bound,E,Aylestone,458375,300292,-1.13961,52.597311,BCT,MKD,active
+269048018,Arnesby Crescent,Attlee Way,opposite,E,Leicester,458720,300313,-1.134514,52.597463,BCT,MKD,active
+269048019,Linwood Lane,Attlee Way,adjacent,E,Leicester,458944,300279,-1.131213,52.597133,BCT,MKD,active
+269048020,Southlands Infant School,Attlee Way,outside,W,Leicester,458864,300276,-1.132395,52.597115,BCT,MKD,inactive
+269048021,Jubilee Road,Belgrave Gate,Stand BT,SW,Leicester,458941,305035,-1.130411,52.639884,BCT,MKD,inactive
+269048022,Garden Street,Belgrave Gate,Stand BR,NE,Leicester,458910,305010,-1.130874,52.639663,BCT,MKD,inactive
+269048023,Glenhills Boulevard,Aylestone Drive,opp,N,Aylestone,457675,300106,-1.149976,52.595714,BCT,MKD,active
+269048024,Seaford Road,Aylestone Drive,adj,N,Aylestone,457750,300381,-1.148821,52.598178,BCT,MKD,active
+269048025,Belvoir Drive East,Aylestone Drive,opp,N,Aylestone,457820,300552,-1.147758,52.599708,BCT,MKD,active
+269048026,Burnaston Road,Aylestone Drive,opp,NE,Aylestone,457905,300678,-1.146481,52.600831,BCT,MKD,active
+269048027,Burnaston Road,Aylestone Drive,outside,SW,Aylestone,457938,300711,-1.145988,52.601124,BCT,MKD,active
+269048028,Belvoir Drive East,Aylestone Drive,adjacent,S,Aylestone,457831,300554,-1.147595,52.599724,BCT,MKD,active
+269048029,Wigston Lane,Aylestone Drive,adjacent,S,Aylestone,457791,300462,-1.148202,52.598902,BCT,MKD,active
+269048030,Seaford Road,Aylestone Drive,opp,SW,Aylestone,457728,300296,-1.149161,52.597416,BCT,MKD,active
+269048031,Glenhills Boulevard,Aylestone Drive,adj,S,Aylestone,457690,300153,-1.149746,52.596135,BCT,MKD,active
+269048032,Montrose School,Wigston Lane,opp,W,Aylestone,457643,300568,-1.150368,52.59987,BCT,MKD,active
+269048033,Paget Street,Wigston Lane,adj,NW,Aylestone,457501,300683,-1.1524498,52.6009234,BCT,MKD,active
+269048034,Paget Street,Wigston Lane,opp,E,Aylestone,457533,300669,-1.1519798,52.6007942,BCT,MKD,inactive
+269048035,Burgess Road,Milligan Road,opp,N,Aylestone,458014,300846,-1.144843,52.60233,BCT,MKD,active
+269048036,Duncan Road,Milligan Road,adj,S,Aylestone,458144,301159,-1.142868,52.605129,BCT,MKD,active
+269048037,Burgess Road,Milligan Road,adj,S,Aylestone,458031,300869,-1.144588,52.602535,BCT,MKD,active
+269048038,The Fairway,The Fairway,outside,E,Aylestone,458430,300970,-1.138679,52.6034,BCT,MKD,active
+269048039,The Crossway,The Fairway,opp,E,Aylestone,458650,300899,-1.1354485,52.6027424,BCT,MKD,active
+269048040,Boulder Lane,The Fairway,adj,S,Aylestone,458819,300776,-1.13297,52.601614,BCT,MKD,active
+269048041,Boulder Lane,The Fairway,opposite,N,Aylestone,458801,300792,-1.133233,52.60176,BCT,MKD,active
+269048042,The Crossway,The Fairway,outside,NW,Aylestone,458615,300903,-1.13596,52.602778,BCT,MKD,active
+269048043,Stanton Row,Brookfield Rise,adj,W,Aylestone,458934,300599,-1.131304,52.600011,BCT,MKD,active
+269048044,Stanton Row,Brookfield Rise,opp,E,Aylestone,458938,300610,-1.131243,52.600109,BCT,MKD,active
+269048045,Meadow Gardens,Windley Road,N Bound,N,Aylestone,459046,300395,-1.129687,52.598165,BCT,MKD,active
+269048046,Meadow Gardens,Windley Road,S Bound,S,Aylestone,459074,300323,-1.129286,52.597515,BCT,MKD,active
+269048047,Crabtree Corner,Windley Road,opposite,S,Leicester,459116,300144,-1.128698,52.595901,BCT,MKD,active
+269048048,Elmwood Row,Windley Road,outside,S,Leicester,459125,299893,-1.12861,52.593644,BCT,MKD,active
+269048049,Parvian Road,Glenborne Road,adj,S,Leicester,459176,299798,-1.127874,52.592784,BCT,MKD,active
+269048050,Durham Drive,Glenborne Road,adj,S,Leicester,459116,299644,-1.128788,52.591407,BCT,MKD,active
+269048051,Durham Drive,Glenborne Road,opp,N,Leicester,459108,299648,-1.128905,52.591443,BCT,MKD,active
+269048052,Parvian Road,Glenborne Road,opp,N,Leicester,459165,299797,-1.128037,52.592777,BCT,MKD,active
+269048053,Windley Road,Stonesby Avenue,opp,W,Leicester,459116,299845,-1.128752,52.593213,BCT,MKD,active
+269048054,Saffron Hill Cemetery,Stonesby Avenue,outside,W,Leicester,458868,299926,-1.132398,52.593968,BCT,MKD,active
+269048055,Holy Cross School,Stonesby Avenue,adj,W,Leicester,458638,300030,-1.135774,52.594928,BCT,MKD,active
+269048056,Cottagers Close,Stonesby Avenue,opposite,W,Leicester,458463,300121,-1.138342,52.595765,BCT,MKD,active
+269048057,Library,Stonesby Avenue,opposite,NW,Leicester,458305,300208,-1.140659,52.596564,BCT,MKD,active
+269048058,Library,Stonesby Avenue,outside,E,Leicester,458340,300200,-1.140143,52.596488,BCT,MKD,active
+269048059,Holy Cross School,Stonesby Avenue,opp,E,Leicester,458669,300023,-1.135318,52.594862,BCT,MKD,active
+269048060,Saffron Hill Cemetery,Stonesby Avenue,opposite,E,Leicester,458993,299887,-1.13056,52.593604,BCT,MKD,active
+269048061,Church Road,Thurcaston Road,adj,W,Belgrave,459275,307247,-1.125079,52.659731,BCT,CUS,active
+269048062,Duncan Road,Duncan Road,outside,W,Aylestone,458390,301124,-1.139242,52.604789,BCT,MKD,active
+269048063,Windley Road,Stonesby Avenue,adj,E,Leicester,459182,299840,-1.127778,52.593161,BCT,MKD,active
+269048064,Holy Cross School Bus Only,Stonesby Avenue,outside,W,Leicester,458697,299995,-1.13491,52.594607,BCT,MKD,active
+269048065,Orchard Street,Belgrave Gate,Stand BS,NE,Leicester,458928,305050,-1.1306,52.640021,BCT,MKD,inactive
+269048066,Cottagers Close,Stonesby Avenue,adjacent,E,Leicester,458496,300116,-1.137855,52.595716,BCT,MKD,active
+269049000,Cecil Road,Melbourne Road,opp,S,Highfields,460096,304661,-1.113413,52.636396,BCT,MKD,inactive
+269049001,Duffield Street,Melbourne Road,adj,S,Highfields,460100,304501,-1.113383,52.634958,BCT,MKD,inactive
+269049002,Donnington Street,Melbourne Road,adj,S,Highfields,460099,304143,-1.113462,52.63174,BCT,MKD,inactive
+269049003,Melbourne Road,St Peters Road,outside,E,Highfields,460113,303902,-1.113299,52.629572,BCT,MKD,active
+269049004,Laurel Road,St Peters Road,opposite,E,Highfields,460303,303884,-1.110496,52.629389,BCT,MKD,active
+269049005,Laurel Road,St Peters Road,after,W,Highfields,460331,303872,-1.110084,52.629278,BCT,MKD,active
+269049006,Evington Road,East Park Road,N Bound,N,Leicester,460332,303562,-1.110126,52.626492,BCT,MKD,active
+269049007,Ashover Road,East Park Road,opp,N,North Evington,460453,303769,-1.108301,52.628339,BCT,MKD,active
+269049008,Cork Street,East Park Road,adj,N,North Evington,460530,303993,-1.107123,52.630344,BCT,MKD,active
+269049009,Blanklyn Avenue,East Park Road,opp,N,North Evington,460672,304351,-1.104959,52.633546,BCT,MKD,active
+269049010,Lotus Road,Wycombe Road,adj,W,Leicester,461599,305667,-1.091019,52.645271,BCT,MKD,active
+269049011,St Stephens Road,Evington Road,adj,E,Leicester,460148,303569,-1.112843,52.626575,BCT,MKD,active
+269050000,Woodville Road,Glenfield Road,E Bound,E,Western Park,457053,304535,-1.158395,52.635591,BCT,MKD,active
+269050001,Muriel Road,Glenfield Road,opp,E,Western Park,457229,304490,-1.155802,52.635168,BCT,MKD,active
+269050002,Flora Street,Glenfield Road,adj,E,West End,457504,304423,-1.151751,52.634537,BCT,MKD,active
+269050003,Kate Street,King Richards Road,adj,E,West End,457661,304389,-1.149437,52.634215,BCT,MKD,active
+269050004,Tudor Road,King Richards Road,adj,E,West Bridge,457807,304369,-1.147284,52.63402,BCT,MKD,active
+269050005,West Bridge,St Augustine Road,adjacent,E,West Bridge,458113,304353,-1.142765,52.633843,BCT,MKD,active
+269050006,Fosse Road North,Henley Road,adjacent,W,Newfoundpool,457387,304785,-1.153417,52.637803,BCT,MKD,active
+269050007,Noble Street,Fosse Road North,opp,N,West End,457454,304506,-1.152475,52.635288,BCT,MKD,active
+269050008,Pool Road,Fosse Road North,adj,N,Newfoundpool,457435,304891,-1.152689,52.638751,BCT,MKD,active
+269050009,Beatrice Road,Fosse Road North,adj,N,Newfoundpool,457512,305161,-1.151504,52.64117,BCT,MKD,active
+269050010,Central Road,Fosse Road North,opposite,N,Newfoundpool,457591,305399,-1.150295,52.643301,BCT,MKD,inactive
+269050011,Central Road,Fosse Road North,adj,S,Newfoundpool,457618,305412,-1.149894,52.643415,BCT,MKD,active
+269050012,Beatrice Road,Fosse Road North,opp,S,Newfoundpool,457509,305098,-1.15156,52.640604,BCT,MKD,active
+269050013,Noble Street,Fosse Road North,adj,S,West End,457464,304537,-1.152322,52.635566,BCT,MKD,active
+269050014,Dunton Street,Woodgate,adj,W,Frog Island,457865,305448,-1.146238,52.643712,BCT,MKD,active
+269050015,Fosse Road Corner,Groby Road,adj,W,Leicester,457577,305478,-1.1504938,52.6440087,BCT,MKD,active
+269050016,Garland Crescent,Groby Road,opp,SE,Leicester,457171,305601,-1.156467,52.645161,BCT,MKD,active
+269050017,Fosse Road Corner,Groby Road,Opp,E,Leicester,457580,305497,-1.150441,52.644183,BCT,MKD,inactive
+269050018,Dunton Street,Woodgate,opp,E,Frog Island,457777,305476,-1.147533,52.643973,BCT,MKD,active
+269050019,Abbey Gate,Woodgate,outside,E,Leicester,457980,305423,-1.144543,52.643475,BCT,MKD,active
+269050020,Bradgate Street,Blackbird Road,opp,N,Leicester,457708,305577,-1.148535,52.644889,BCT,MKD,active
+269050021,Ravensbridge Drive,Blackbird Road,opp,N,Leicester,457868,305886,-1.146117,52.647649,BCT,MKD,inactive
+269050022,Ravensbridge Drive,Blackbird Road,opposite,S,Leicester,457856,305820,-1.146306,52.647057,BCT,MKD,active
+269050023,Bradgate Street,Blackbird Road,adj,S,Leicester,457732,305572,-1.148182,52.644841,BCT,MKD,active
+269050024,The Blackbird,Anstey Lane,outside,W,Leicester,457706,305889,-1.148507,52.647692,BCT,MKD,active
+269050025,Buckminster Road,Anstey Lane,adj,W,Leicester,457434,305953,-1.152519,52.648297,BCT,MKD,active
+269050026,Buckminster Road,Anstey Lane,opp,E,Leicester,457451,305961,-1.152267,52.648368,BCT,MKD,active
+269050027,The Blackbird,Anstey Lane,opp,E,Leicester,457757,305886,-1.147757,52.647661,BCT,MKD,active
+269050028,Medina Road,Buckminster Road,adj,NW,Leicester,457633,305588,-1.149642,52.644996,BCT,MKD,active
+269050029,Bembridge Road,Buckminster Road,opposite,NW,Leicester,457489,305786,-1.151735,52.646791,BCT,MKD,active
+269050030,Brading Road,Buckminster Road,opposite,SE,Leicester,457378,305934,-1.15335,52.648133,BCT,MKD,active
+269050031,Bembridge Road,Buckminster Road,outside,SE,Leicester,457551,305725,-1.15083,52.646236,BCT,MKD,active
+269050032,Totland Road,Medina Road,opp,W,Leicester,457576,305598,-1.150482,52.645091,BCT,MKD,active
+269050033,Fosse Road North,Stephenson Drive,E Bound,W,Newfoundpool,457437,305213,-1.152603,52.641645,BCT,MKD,active
+269050034,Swannington Road,Stephenson Drive,opp,W,Newfoundpool,457083,305277,-1.157823,52.642258,BCT,MKD,active
+269050035,Samson Road,Stephenson Drive,opp,W,Newfoundpool,456939,305297,-1.159948,52.642453,BCT,MKD,active
+269050036,Swannington Road,Stephenson Drive,adj,E,Newfoundpool,457112,305276,-1.157395,52.642246,BCT,MKD,active
+269050037,Fosse Road North,Stephenson Drive,W Bound,E,Newfoundpool,457485,305207,-1.151895,52.641586,BCT,MKD,active
+269050038,Maher Community Centre,Ravensbridge Drive,opp,NW,Abbey Park,458101,305654,-1.142714,52.645539,BCT,MKD,active
+269050039,Maher Community Centre,Ravensbridge Drive,outside,SE,Abbey Park,458089,305687,-1.142886,52.645837,BCT,MKD,active
+269050040,Pool Road,Fosse Road North,opp,S,Newfoundpool,457448,304888,-1.152497,52.638723,BCT,MKD,active
+269051000,Granville Road,London Road,opp,SE,Leicester,459813,303525,-1.117799,52.626216,BCT,MKD,active
+269051001,Haymarket Bus Station,Charles Street,Stand HC,,Leicester,458866,304863,-1.13155,52.638347,BCS,,active
+269051002,St James Road,London Road,adj,SE,Clarendon Park,460007,303275,-1.114979,52.623948,BCT,MKD,active
+269051003,Elmfield Avenue,London Road,adj,SE,Stoneygate,460199,302968,-1.112199,52.621167,BCT,MKD,active
+269051004,St Johns Road,London Road,adj,SE,Clarendon Park,460366,302659,-1.109789,52.618371,BCT,MKD,active
+269051005,Toller Road,London Road,opp,SE,Stoneygate,460598,302379,-1.106414,52.615828,BCT,MKD,active
+269051006,Medina Road,Groby Road,adj,E,Leicester,457471,305512,-1.152054,52.644334,BCT,MKD,active
+269051007,Golf Course,Stoughton Drive,opp,N,Evington,461543,302643,-1.092409,52.618095,BCT,MKD,active
+269051008,Evington Lane,Stoughton Drive,outside,N,Evington,461640,302954,-1.090918,52.62088,BCT,MKD,active
+269051009,Coplow Avenue,Evington Lane,adj,W,Evington,461563,303033,-1.092041,52.621599,BCT,MKD,active
+269051010,Highway Road,Evington Lane,adj,W,Evington,461306,303190,-1.095808,52.623039,BCT,MKD,active
+269051011,Roundhill Road,Evington Lane,opp,E,Evington,461017,303306,-1.100055,52.624114,BCT,MKD,active
+269051012,Conway Road,Evington Road,adj,W,Evington,460645,303363,-1.105539,52.624668,BCT,MKD,active
+269051013,Chepstow Road,Evington Road,adj,W,Evington,460478,303434,-1.107993,52.625325,BCT,MKD,active
+269051014,Beckingham Road,Evington Road,adj,W,Leicester,460227,303533,-1.111683,52.626242,BCT,MKD,active
+269051015,St Stephens Road,Evington Road,opp,W,Leicester,460068,303556,-1.114027,52.626467,BCT,MKD,active
+269051016,Hamilton Street,Evington Road,opp,W,Evington,459827,303585,-1.117582,52.626754,BCT,MKD,active
+269051017,Broadway Road,Highway Road,adjacent,NE,Leicester,461182,302487,-1.097769,52.616734,BCT,MKD,inactive
+269051018,Homeway Road,Highway Road,adj,N,Evington,461363,303051,-1.094992,52.621783,BCT,MKD,inactive
+269051019,Homeway Road,Highway Road,opp,S,Evington,461346,302977,-1.095256,52.62112,BCT,MKD,inactive
+269051020,Broadway Road,Highway Road,outside,SW,Leicester,461209,302535,-1.097362,52.617162,BCT,MKD,inactive
+269051021,Highway Road,Romway Road,opposite,E,Evington,461349,302909,-1.095225,52.620508,BCT,MKD,active
+269051022,Southview Drive,Romway Road,adj,E,Evington,461567,302844,-1.092017,52.619899,BCT,MKD,active
+269051023,Byway Road,Kingsway Road,W Bound,NW,Evington,461227,302743,-1.097057,52.61903,BCT,MKD,active
+269051024,Trueway Road,Kingsway Road,outside,NW,Evington,461059,302844,-1.09952,52.619956,BCT,MKD,active
+269051025,Trueway Road,Kingsway Road,adj,SE,Evington,461087,302823,-1.09911,52.619765,BCT,MKD,active
+269051026,Byway Road,Kingsway Road,E Bound,SE,Evington,461240,302750,-1.096864,52.619091,BCT,MKD,active
+269051027,Holmfield Road,Stoughton Drive North,adj,NW,Evington,460924,303023,-1.101481,52.621581,BCT,MKD,active
+269051028,St Phillip's Road,Stoughton Drive North,NW Bound,NW,Evington,460802,303228,-1.103245,52.623437,BCT,MKD,active
+269051029,St Phillip's Road,Stoughton Drive North,SE Bound,SE,Evington,460801,303251,-1.103256,52.623644,BCT,MKD,active
+269051030,Holmfield Road,Stoughton Drive North,opp,SE,Evington,460948,303004,-1.10113,52.621407,BCT,MKD,active
+269051031,Evington Road,Beckingham Road,S Bound,S,Leicester,460241,303477,-1.111486,52.625738,BCT,MKD,active
+269051032,Family Centre,Mayfield Road,outside,S,Leicester,460076,303247,-1.113965,52.623688,BCT,MKD,active
+269051033,Family Centre,Mayfield Road,opp,N,Leicester,460072,303276,-1.114019,52.623949,BCT,MKD,active
+269051034,Knightwood Road,Barkbythorpe Road,opposite,SW,Leicester,462531,308130,-1.07678,52.667303,BCT,MKD,active
+269051035,Knightwood Road,Barkbythorpe Road,adjacent,NE,Leicester,462549,308148,-1.07651,52.667463,BCT,MKD,active
+269052000,Bowhill Grove,Scraptoft Lane,outside,W,Nether Hall,464184,305553,-1.052841,52.643947,BCT,MKD,active
+269052001,Parkstone Road,Scraptoft Lane,W Bound,W,Nether Hall,463709,305455,-1.059879,52.643122,BCT,MKD,active
+269052002,Hartfield Road,Scraptoft Lane,opp,W,Nether Hall,463469,305465,-1.063423,52.64324,BCT,MKD,active
+269052003,Thurncourt Road,Scraptoft Lane,adj,W,Nether Hall,463182,305447,-1.067668,52.643112,BCT,MKD,active
+269052004,Colchester Road,Scraptoft Lane,adj,W,New Humberstone,462801,305466,-1.073294,52.643327,BCT,MKD,active
+269052005,Barbara Avenue,Scraptoft Lane,adj,W,Nether Hall,462521,305401,-1.077444,52.642775,BCT,MKD,active
+269052006,Rockery Close,Uppingham Road,opp,SE,New Humberstone,462397,305034,-1.079346,52.63949,BCT,MKD,active
+269052007,Peters Drive,Uppingham Road,adj,SE,New Humberstone,462590,304927,-1.076514,52.638506,BCT,MKD,active
+269052008,Greystone Avenue,Uppingham Road,opp,SE,Goodwood,463008,304746,-1.070373,52.636831,BCT,MKD,active
+269052009,Silverwood Close,Uppingham Road,opp,SE,Goodwood,463262,304583,-1.066651,52.635336,BCT,MKD,active
+269052010,Spencefield Lane,Uppingham Road,opp,SE,Goodwood,463470,304375,-1.063618,52.633442,BCT,MKD,active
+269052011,Downing Drive,Uppingham Road,opp,E,Goodwood,463980,304248,-1.056108,52.632241,BCT,MKD,active
+269052012,Havencrest Drive,Colchester Road,adj,N,Nether Hall,462812,304875,-1.073244,52.638013,BCT,MKD,active
+269052013,Elmcroft Avenue,Colchester Road,opp,N,New Humberstone,462854,305084,-1.072584,52.639887,BCT,MKD,active
+269052014,Averil Road,Colchester Road,opp,N,New Humberstone,462869,305376,-1.072307,52.64251,BCT,MKD,active
+269052015,Averil Road,Colchester Road,adj,S,New Humberstone,462895,305428,-1.071912,52.642974,BCT,MKD,active
+269052016,Elmcroft Avenue,Colchester Road,adj,S,New Humberstone,462881,305115,-1.072179,52.640162,BCT,MKD,active
+269052017,Havencrest Drive,Colchester Road,opp,S,Nether Hall,462847,304907,-1.072721,52.638297,BCT,MKD,active
+269052018,Thurncourt Gardens,Thurncourt Road,opp,W,Thurnby Lodge,464597,304881,-1.046869,52.637858,BCT,MKD,inactive
+269052019,Drumcliff Road,Thurncourt Road,adj,W,Thurnby Lodge,464490,304867,-1.048453,52.637745,BCT,MKD,inactive
+269052020,Bowhill Grove,Thurncourt Road,opp,W,Thurnby Lodge,464154,304816,-1.053427,52.637326,BCT,MKD,inactive
+269052021,Dakyn Road,Thurncourt Road,adj,W,Thurnby Lodge,463851,304883,-1.057891,52.637964,BCT,MKD,active
+269052022,Brook Road,Thurncourt Road,opp,NW,Thurnby Lodge,463543,305096,-1.062401,52.639915,BCT,MKD,active
+269052023,Radiant Road,Thurncourt Road,opp,NW,Thurnby Lodge,463289,305286,-1.066118,52.641652,BCT,MKD,inactive
+269052024,Radiant Road,Thurncourt Road,adj,SE,Thurnby Lodge,463354,305247,-1.065165,52.641294,BCT,MKD,active
+269052025,Brook Road,Thurncourt Road,adj,SE,Thurnby Lodge,463645,305028,-1.060907,52.639291,BCT,MKD,active
+269052026,Dakyn Road,Thurncourt Road,opp,E,Thurnby Lodge,463876,304891,-1.05752,52.638033,BCT,MKD,active
+269052027,Bowhill Grove,Thurncourt Road,adj,E,Thurnby Lodge,464146,304830,-1.053543,52.637453,BCT,MKD,inactive
+269052028,Drumcliff Road,Thurncourt Road,opp,E,Thurnby Lodge,464429,304833,-1.049361,52.637446,BCT,MKD,inactive
+269052029,Thurncourt Gardens,Thurncourt Road,adj,E,Thurnby Lodge,464595,304892,-1.046897,52.637957,BCT,MKD,inactive
+269052030,Thurnby Mead Academy,Dudley Avenue,Opp,W,Thurnby Lodge,463642,304768,-1.061001,52.636955,BCT,MKD,active
+269052031,Herthull Road,Dudley Avenue,W Bound,W,Thurnby Lodge,463467,304817,-1.063577,52.637416,BCT,MKD,active
+269052032,Dudley Close,Dudley Avenue,opp,NW,Thurnby Lodge,463255,304897,-1.066694,52.638159,BCT,MKD,active
+269052033,Dudley Close,Dudley Avenue,adj,SE,Thurnby Lodge,463157,304952,-1.068132,52.638665,BCT,MKD,active
+269052034,Somers Road,Dudley Avenue,adj,SE,Thurnby Lodge,463316,304882,-1.065796,52.638017,BCT,MKD,active
+269052035,Herthull Road,Dudley Avenue,E Bound,E,Thurnby Lodge,463531,304799,-1.062635,52.637246,BCT,MKD,active
+269052036,Thurnby Mead Academy,Dudley Avenue,adj,E,Thurnby Lodge,463728,304761,-1.059728,52.636882,BCT,MKD,active
+269052037,Ocean Close,Ocean Road,opp,N,Thurnby Lodge,463093,304989,-1.06907,52.639005,BCT,MKD,active
+269052038,Ocean Close,Ocean road,adj,S,Thurnby Lodge,463109,305108,-1.068811,52.640073,BCT,MKD,active
+269052039,Ocean Road,Elmcroft Avenue,outside,W,Thurnby Lodge,463058,305145,-1.069558,52.640411,BCT,MKD,active
+269052040,Colchester Road,Elmcroft Avenue,corner of,E,Thurnby Lodge,462904,305163,-1.07183,52.640591,BCT,MKD,active
+269052041,Croyland Green,Bowhill Grove,opp,N,Thurnby Lodge,464133,304924,-1.053716,52.638299,BCT,MKD,active
+269052042,Cross Keys Green,Bowhill Grove,adj,N,Thurnby Lodge,464196,305170,-1.052738,52.640503,BCT,MKD,active
+269052043,Gretna Way,Bowhill Grove,opp,N,Thurnby Lodge,464241,305352,-1.052038,52.642134,BCT,MKD,active
+269052044,Scraptoft Lane,Bowhill Grove,S Bound,S,Thurnby Lodge,464270,305471,-1.051586,52.6432,BCT,MKD,active
+269052045,Gretna Way,Bowhill Grove,adj,S,Thurnby Lodge,464245,305317,-1.051985,52.641819,BCT,MKD,active
+269052046,Cross Keys Green,Bowhill Grove,opp,S,Thurnby Lodge,464194,305118,-1.052778,52.640036,BCT,MKD,active
+269052047,Croyland Green,Bowhill Grove,adj,S,Thurnby Lodge,464132,304877,-1.05374,52.637877,BCT,MKD,active
+269052048,The Manor,Nursery Road,opposite,NE,Thurnby Lodge,463805,304956,-1.0585595,52.63863,BCT,MKD,active
+269052049,Briar Road,Nursery Road,outside,N,Thurnby Lodge,463909,305190,-1.056975,52.640717,BCT,MKD,active
+269052050,Chater Close,Nursery Road,adj,N,Thurnby Lodge,463945,305337,-1.056414,52.642034,BCT,MKD,active
+269052051,Tarbat Road,Brook Road,opp,N,Thurnby Lodge,463634,305093,-1.061057,52.639877,BCT,MKD,active
+269052052,Tuskar Road,Brook Road,opp,N,Thurnby Lodge,463736,305302,-1.059509,52.641744,BCT,MKD,active
+269052053,Scraptoft Lane,Brook Road,outside,S,Thurnby Lodge,463744,305422,-1.059368,52.642821,BCT,MKD,active
+269052054,Tuskar Road,Brook Road,adj,S,Thurnby Lodge,463744,305313,-1.059389,52.641842,BCT,MKD,active
+269052055,Tarbat Road,Brook Road,adj,S,Thurnby Lodge,463662,305135,-1.060635,52.640251,BCT,MKD,active
+269052056,Haymarket Bus Station,Charles Street,Stand HA,,Leicester,458864,304870,-1.131578,52.63841,BCS,,active
+269052057,Scraptoft Lane,Bowhill Grove,N Bound,N,Thurnby Lodge,464265,305496,-1.051655,52.643425,BCT,MKD,active
+269053000,Quenby Street,Overton Road,opp,SW,Humberstone,460802,305377,-1.10285,52.642754,BCT,MKD,active
+269053001,Overton Road,Uppingham Road,adj,E,Humberstone,460788,305327,-1.103066,52.642306,BCT,MKD,active
+269053002,Sulgrave Road,Uppingham Road,outside,E,New Humberstone,460951,305308,-1.100661,52.642117,BCT,MKD,active
+269053003,Kitchener Road,Uppingham Road,opp,E,New Humberstone,461164,305320,-1.097511,52.642201,BCT,MKD,active
+269053004,Exton Road,Uppingham Road,opp,E,New Humberstone,461445,305332,-1.093357,52.642277,BCT,MKD,active
+269053005,King Edward Road,Uppingham Road,opp,E,New Humberstone,461627,305327,-1.090668,52.642211,BCT,MKD,active
+269053006,Turner Road,Uppingham Road,opposite,E,New Humberstone,461850,305320,-1.087375,52.642123,BCT,MKD,active
+269053007,Smedmore Road,Hastings Road,opp,W,Humberstone,461050,305564,-1.099151,52.644407,BCT,MKD,active
+269053008,Mereworth Close,Hastings Road,adj,E,Humberstone,460814,305695,-1.102614,52.645611,BCT,MKD,active
+269053009,Smedmore Road,Hastings Road,adj,E,Humberstone,461044,305580,-1.099237,52.644551,BCT,MKD,active
+269053010,Portishead Road,Hastings Road,adj,N,Humberstone,461224,305769,-1.096542,52.64623,BCT,MKD,active
+269053011,Braybrooke Road,Victoria Road East,adj,N,Humberstone,461344,306100,-1.094707,52.649192,BCT,MKD,active
+269053012,Braybrooke Road,Victoria Road East,opp,S,Humberstone,461368,306134,-1.094346,52.649495,BCT,MKD,active
+269053013,Portishead Road,Victoria Road East,opp,S,Humberstone,461279,305893,-1.095706,52.647338,BCT,MKD,active
+269053014,Claydon Road,Tailby Avenue,adj,NW,Humberstone,461354,305725,-1.094629,52.64582,BCT,MKD,active
+269053015,Ireton Road,Gipsy Lane,opp,W,Humberstone,461382,306384,-1.094092,52.65174,BCT,MKD,active
+269053016,Northfield Road,Gipsy Lane,opposite,E,Leicester,461176,306447,-1.097125,52.65233,BCT,MKD,active
+269053017,Ireton Road,Gipsy Lane,adj,E,Humberstone,461435,306379,-1.09331,52.651689,BCT,MKD,active
+269053018,Hampden Road,Edgehill Road,N bound,N,Leicester,461135,306503,-1.097721,52.652838,BCT,MKD,active
+269053019,Fairfax Road,Edgehill Road,NE Bound,N,Leicester,461261,306767,-1.09581,52.655197,BCT,MKD,active
+269053020,Fairfax Road,Marston Road,SW Bound,S,Leicester,461188,306791,-1.096884,52.655421,BCT,MKD,active
+269053021,Hampden Road,Marston Road,S Bound,S,Leicester,461064,306528,-1.098766,52.65307,BCT,MKD,active
+269053022,St Ives Road,Barkby Road,opp,N,Leicester,461141,307018,-1.097537,52.657466,BCT,MKD,active
+269053023,Lewisher Road,Barkby Road,opp,NE,Leicester,461257,307127,-1.095802,52.658433,BCT,MKD,active
+269053024,Rayner Road,Barkby Road,adj,NE,Leicester,461561,307369,-1.091263,52.660574,BCT,MKD,active
+269053025,Thurmaston Lane,Barkby Road,NE Bound,NE,Leicester,461716,307519,-1.088944,52.661905,BCT,MKD,active
+269053026,Rayner Road,Barkby Road,opp,SW,Leicester,461587,307374,-1.090878,52.660616,BCT,MKD,active
+269053027,Lewisher Road,Barkby Road,adj,SW,Leicester,461322,307139,-1.094839,52.658533,BCT,MKD,active
+269053028,St Ives Road,Barkby Road,adj,S,Leicester,461114,306936,-1.097951,52.656732,BCT,MKD,active
+269053029,Thurmaston Boulevard,Troon Way,adj,NW,Leicester,461628,307590,-1.090232,52.662553,BCT,MKD,active
+269053030,Thurmaston Boulevard,Troon Way,opp,E,Leicester,461624,307603,-1.090288,52.66267,BCT,MKD,active
+269053031,New Star Road,Thurmaston Lane,adj,SE,Humberstone,462006,307408,-1.084678,52.660874,BCT,MKD,active
+269053032,Progress Way,Thurmaston Lane,opp,SE,Humberstone,462281,307141,-1.080663,52.658442,BCT,HAR,active
+269053033,Progress Way,Thurmaston Lane,adj,NW,Humberstone,462209,307184,-1.081719,52.658837,BCT,MKD,active
+269053034,New Star Road,Thurmaston Lane,opp,NW,Humberstone,462000,307372,-1.084773,52.660551,BCT,MKD,active
+269053035,Claymill Road,Humberstone Lane,adj,NW,Leicester,461704,307775,-1.089073,52.664207,BCT,MKD,active
+269053036,The Roundway,Humberstone Lane,N Bound,N,Leicester,461641,307965,-1.089969,52.665922,BCT,MKD,active
+269053037,The Roundway,Humberstone Lane,opposite,N,Leicester,461693,308150,-1.089166,52.667579,BCT,MKD,active
+269053038,The Roundway,Humberstone Lane,S Bound,S,Leicester,461678,308059,-1.089405,52.666763,BCT,MKD,active
+269053039,Claymill Road,Humberstone Lane,opp,SE,Leicester,461766,307687,-1.088173,52.663409,BCT,MKD,active
+269053040,Thurmaston Lane,Humberstone Lane,adj,S,Leicester,461813,307576,-1.087499,52.662406,BCT,MKD,active
+269053041,The Roundway,The Roundway,adj,E,Leicester,461730,308122,-1.088624,52.667323,BCT,MKD,active
+269053042,Herricks Avenue,Hill Rise,just after,N,Leicester,461909,308340,-1.0859404,52.6692584,BCT,MKD,active
+269053043,The Roundway,Hill Rise,outside,S,Leicester,461820,308142,-1.08729,52.667493,BCT,MKD,active
+269053044,Humberstone Lane,Barkbythorpe Road,outside,NE,Leicester,461871,307692,-1.08662,52.663442,BCT,MKD,active
+269053045,Stanier Drive,Barkbythorpe Road,adj,NE,Leicester,461996,307800,-1.084752,52.664399,BCT,HAR,active
+269053046,Cheney Road,Barkbythorpe Road,adj,NE,Leicester,462213,307924,-1.08152,52.665488,BCT,MKD,active
+269053047,Cheney Road,Barkbythorpe Road,opp,SW,Leicester,462220,307917,-1.081418,52.665425,BCT,MKD,active
+269053048,Stanier Drive,Barkbythorpe Road,opp,SW,Leicester,462030,307815,-1.084246,52.664529,BCT,MKD,active
+269053049,Humberstone Lane,Barkbythorpe Road,opposite,SW,Leicester,461855,307666,-1.086861,52.66321,BCT,MKD,active
+269053050,Barkby Thorpe Road,Mountain Road,NW Bound,NW,Leicester,462310,307962,-1.080079,52.665819,BCT,MKD,inactive
+269053051,Barkby Thorpe Road,Mountain Road,SE Bound,SE,Leicester,462366,307948,-1.079254,52.665687,BCT,MKD,inactive
+269053052,Mountain Road,Waterside Road,opp,S,Leicester,462521,307779,-1.076994,52.66415,BCT,MKD,inactive
+269053053,Tuxford Road,Waterside Road,opp,S,Leicester,462476,307585,-1.077696,52.662411,BCT,MKD,inactive
+269053054,Highcliffe Road,Waterside Road,opp,S,Leicester,462466,307352,-1.077888,52.660318,BCT,MKD,active
+269053055,Thurmaston Lane,Waterside Road,N Bound,NE,Leicester,462388,307158,-1.079078,52.658583,BCT,MKD,active
+269053056,Highcliffe Road,Waterside Road,adj,N,Leicester,462452,307342,-1.078097,52.66023,BCT,MKD,inactive
+269053057,Tuxford Road,Waterside Road,adj,N,Leicester,462468,307557,-1.07782,52.66216,BCT,MKD,inactive
+269053058,Mountain Road,Waterside Road,adj,N,Leicester,462497,307756,-1.077353,52.663946,BCT,MKD,inactive
+269053059,Waterside Road,Tuxford Road,W Bound,W,Leicester,462437,307477,-1.078293,52.661445,BCT,MKD,inactive
+269053060,Waterside Road,Tuxford Road,E Bound,E,Leicester,462409,307484,-1.078706,52.661511,BCT,MKD,inactive
+269053061,Cannock Street,Wenlock Way,opp,NE,Leicester,462171,307444,-1.082232,52.661179,BCT,MKD,inactive
+269053062,Wenlock Way,Wenlock Way,outside,N,Leicester,462220,307658,-1.081467,52.663097,BCT,MKD,inactive
+269053063,Wenlock Way,Cannock Street,adj,NW,Leicester,462164,307752,-1.082277,52.663948,BCT,MKD,active
+269053064,Wenlock Way,Cannock Street,opp,SE,Leicester,462209,307733,-1.081615,52.663772,BCT,MKD,inactive
+269053065,Tuxford Road,Cannock Street,outside,S,Leicester,462338,307580,-1.079737,52.662382,BCT,MKD,inactive
+269053066,Cannock Street,Cannock Street,outside,SW,Leicester,462263,307361,-1.080887,52.660422,BCT,MKD,inactive
+269053067,Waterside Road,Sandhills Avenue,opp,W,Hamilton,462483,307078,-1.077689,52.657853,BCT,MKD,active
+269053068,Bellflower Road,Sandhills Avenue,opp,E,Hamilton,462589,307112,-1.076115,52.658146,BCT,MKD,active
+269053069,Claydon Road,Tailby Avenue,opp,SE,Humberstone,461386,305723,-1.094156,52.645798,BCT,MKD,active
+269053070,Herongate Road,Humberstone Drive,adj,NE,Humberstone,462150,305806,-1.08285,52.646458,BCT,MKD,active
+269053071,Herongate Road,Humberstone Drive,opp,SW,Humberstone,462176,305798,-1.082467,52.646383,BCT,MKD,active
+269053072,Herricks Avenue,Hill Rise,opposite,S,Leicester,461926,308334,-1.0856901,52.6692025,BCT,MKD,active
+269053073,Gipsy Lane,Victoria Road East,N Bound,NE,Humberstone,461490,306412,-1.092491,52.65198,BCT,MKD,active
+269053074,Gipsy Lane,Victoria Road East,S Bound,SW,Humberstone,461518,306412,-1.092077,52.651977,BCT,MKD,active
+269053075,Golf Course,Victoria Road East,W Bound,W,Humberstone,462133,306907,-1.082894,52.656356,BCT,MKD,active
+269053076,Golf Course,Victoria Road East,E Bound,E,Humberstone,462120,306924,-1.083083,52.65651,BCT,MKD,active
+269053077,Haymarket Bus Station,Charles Street,Stand HG,,Leicester,458870,304842,-1.131494,52.638157,BCS,,active
+269053078,Haymarket Bus Station,Charles Street,Stand HF,,Leicester,458869,304849,-1.131508,52.63822,BCS,,active
+269054000,Palmerston Way,Welford Road,opp,NW,Knighton,459968,300692,-1.116023,52.600734,BCT,MKD,active
+269054001,Overdale Road,Welford Road,opp,N,Knighton,459744,300972,-1.119279,52.603275,BCT,MKD,active
+269054002,Muston Gardens,Welford Road,adj,N,Knighton,459635,301281,-1.120833,52.606065,BCT,MKD,active
+269054003,Heather Road,Welford Road,adj,N,Leicester,459507,301655,-1.122655,52.609441,BCT,MKD,active
+269054004,Houlditch Road,Welford Road,outside,S,Knighton Fields,459462,301862,-1.123283,52.611306,BCT,MKD,active
+269054005,Heather Road,Welford Road,opp,S,Leicester,459519,301679,-1.122474,52.609655,BCT,MKD,active
+269054006,Chapel Lane,Welford Road,outside,S,Knighton,459627,301396,-1.12093,52.607099,BCT,MKD,active
+269054007,Muston Gardens,Welford Road,opp,S,Knighton,459696,301162,-1.119954,52.604988,BCT,MKD,active
+269054008,Overdale Road,Welford Road,adj,SE,Knighton,459842,300897,-1.117846,52.60259,BCT,MKD,active
+269054009,Aberdale Road,Asquith Way,opp,SW,Knighton,459783,300473,-1.118793,52.598786,BCT,MKD,inactive
+269054010,Aberdale Road,Asquith Way,adj,NE,Knighton,459758,300483,-1.119161,52.598878,BCT,MKD,inactive
+269054011,Lamborne Road,Lamborne Road,outside,N,Knighton,459415,300616,-1.1242,52.600111,BCT,MKD,active
+269054012,Woodcroft Avenue,Lamborne Road,adj,N,Knighton,459489,300840,-1.123068,52.602117,BCT,MKD,active
+269054013,Woodcroft Avenue,Lamborne Road,opp,S,Knighton,459492,300822,-1.123026,52.601955,BCT,MKD,active
+269054014,Hylion Road,Aberdale Road,outside,N,Knighton,459668,300503,-1.120486,52.599068,BCT,MKD,active
+269054015,Lynholme Road,Aberdale Road,outside,N,Knighton,459744,300736,-1.119322,52.601154,BCT,MKD,active
+269054016,Lynholme Road,Aberdale Road,adj,S,Knighton,459773,300814,-1.118879,52.601852,BCT,MKD,active
+269054017,Hylion Road,Aberdale Road,opp,S,Knighton,459684,300524,-1.120246,52.599255,BCT,MKD,active
+269054018,Ferndale Road,Hylion Road,opposite,W,Knighton,459519,300548,-1.122677,52.599489,BCT,MKD,active
+269054019,Ferndale Road,Hylion Road,Adj,E,Knighton,459448,300577,-1.12372,52.599757,BCT,MKD,active
+269054020,Hylion Road,Hylion Road,adj,E,Knighton,459651,300531,-1.120731,52.599321,BCT,MKD,active
+269054021,Northdene Road,Cairnsford Road,adj,W,Knighton,459737,300865,-1.119402,52.602314,BCT,MKD,active
+269054022,Lambourne Road,Cairnsford Road,adj,W,Knighton,459533,300848,-1.122417,52.602184,BCT,MKD,active
+269054023,Northdene Road,Cairnsford Road,opp,E,Knighton,459728,300871,-1.119534,52.602369,BCT,MKD,active
+269054024,Pendlebury Drive,Pendlebury Drive,N Bound,N,Knighton,459531,301143,-1.122393,52.604836,BCT,MKD,active
+269054025,Lancaster School,Pendlebury Drive,opp,W,Knighton,459471,301270,-1.123256,52.605984,BCT,MKD,active
+269054026,Chadderton Close,Pendlebury Drive,inside,S,Knighton,459351,301012,-1.125074,52.603678,BCT,MKD,active
+269054027,Lancaster School,Pendlebury Drive,adj,E,Knighton,459451,301270,-1.123551,52.605986,BCT,MKD,active
+269054028,Pendlebury Drive,Pendlebury Drive,S Bound,S,Knighton,459542,301116,-1.122235,52.604592,BCT,MKD,active
+269054029,Cairnsford Road,Pendlebury Drive,adj,S,Knighton,459514,300922,-1.122684,52.602851,BCT,MKD,active
+269054030,Northfold Road,Overdale Road,outside,W,Knighton,460184,301084,-1.112763,52.604234,BCT,MKD,active
+269054031,Kingsmead Road,Overdale Road,W Bound,W,Knighton,459992,300982,-1.115616,52.603338,BCT,MKD,active
+269054032,Meadvale Road,Overdale Road,opp,W,Knighton,459847,300940,-1.117764,52.602976,BCT,MKD,active
+269054033,Meadvale Road,Overdale Road,adj,E,Knighton,459896,300963,-1.117037,52.603178,BCT,MKD,active
+269054034,Northfold Road,Overdale Road,opp,E,Knighton,460069,301029,-1.114471,52.603752,BCT,MKD,active
+269054035,Ashclose Avenue,Meadvale Road,opp,E,Knighton,460286,301108,-1.111252,52.604438,BCT,MKD,active
+269054036,Lancaster Boys School,Knighton Lane East,outside,W,Knighton,459490,301418,-1.122949,52.607312,BCT,MKD,active
+269054037,Aston Hill,Knighton Lane East,outside,W,Knighton,459103,301537,-1.128642,52.608424,BCT,MKD,active
+269054038,Lancaster Boys School,Knighton Lane East,opp,E,Knighton,459351,301425,-1.125,52.60739,BCT,MKD,active
+269054039,Northcote Road,Queens Road,N Bound,N,Leicester,459959,301809,-1.115953,52.610775,BCT,MKD,active
+269054040,Arboretum,Carisbrooke Road,adjacent,N,South Knighton,460137,301655,-1.113353,52.609371,BCT,MKD,active
+269054041,Ramsbury Road,Shackerdale Road,adj,N,Knighton,459595,300272,-1.121605,52.596999,BCT,MKD,active
+269054042,Ramsbury Road,Shackerdale Road,opp,S,Knighton,459625,300248,-1.121166,52.59678,BCT,MKD,active
+269054043,Palmerston Way,Welford Road,adj,S,Knighton,460052,300581,-1.114803,52.599727,BCT,MKD,active
+269054044,Highgate Drive,Welford Road,opp,SE,Knighton,460175,300306,-1.113037,52.597241,BCT,MKD,active
+269054045,Highgate Drive,Welford Road,outside,NW,Knighton,460159,300299,-1.113274,52.59718,BCT,MKD,active
+269054046,Ashclose Avenue,Meadvale Road,adj,W,South Knighton,460435,301103,-1.109054,52.604377,BCT,MKD,active
+269054047,Aston Hill,Knighton Lane East,opposite,E,Knighton,459086,301565,-1.128888,52.608678,BCT,MKD,active
+269055000,West Bridge,St Augustine Road,Stand FF,W,West Bridge,458096,304319,-1.143023,52.633539,BCT,MKD,active
+269055001,Tudor Road,King Richards Road,opp,W,West Bridge,457774,304341,-1.147776,52.633771,BCT,MKD,active
+269055002,Mostyn Street,Hinckley Road,opp,W,West End,456933,304231,-1.16022,52.632871,BCT,MKD,active
+269055003,Flora Street,Glenfield Road,opp,W,West End,457558,304397,-1.150957,52.634298,BCT,MKD,active
+269055004,Ruding Road,Narborough Road,adj,S,West Bridge,457790,303978,-1.147598,52.630505,BCT,MKD,active
+269055005,Gaul Street,Narborough Road,adj,S,West Bridge,457640,303673,-1.149872,52.627781,BCT,MKD,active
+269055006,Noel Street,Narborough Road,adj,SW,West End,457519,303422,-1.151703,52.625538,BCT,MKD,active
+269055007,Westleigh Road,Narborough Road,opp,SW,West End,457408,303226,-1.153377,52.623788,BCT,MKD,active
+269055008,Westleigh Road,Narborough Road,adj,N,West End,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269055009,Stuart Street,Narborough Road,opp,N,West End,457451,303333,-1.152723,52.624745,BCT,MKD,active
+269055010,Equity Road,Narborough Road,opp,N,West End,457574,303555,-1.150868,52.626727,BCT,MKD,active
+269055011,Gaul Street,Narborough Road,opp,N,West Bridge,457654,303731,-1.149655,52.628301,BCT,MKD,active
+269055012,Ruding Road,Narborough Road,opp,N,West Bridge,457739,303919,-1.148367,52.629982,BCT,MKD,active
+269055013,Narborough Road,Hinckley Road,corner of,NW,West Bridge,457739,304022,-1.148349,52.630908,BCT,MKD,active
+269055014,Tyndale Street,Hinckley Road,outside,NW,West End,457558,304087,-1.151011,52.631511,BCT,MKD,active
+269055015,Fosse Road,Hinckley Road,opposite,W,West End,457403,304137,-1.153293,52.631977,BCT,MKD,active
+269055016,Dulverton Road,Hinckley Road,adj,W,West End,457140,304227,-1.157162,52.632814,BCT,MKD,active
+269055017,Dulverton Road,Hinckley Road,opp,E,West End,457179,304228,-1.156586,52.632819,BCT,MKD,active
+269055018,Fosse Road,Hinckley Road,outside,E,West End,457482,304127,-1.152127,52.631879,BCT,MKD,active
+269055019,Narborough Road,Hinckley Road,corner,SE,West Bridge,457702,304047,-1.148891,52.631136,BCT,MKD,active
+269055020,Foxon Street,Braunstone Gate,adj,NE,West Bridge,457932,304063,-1.14549,52.631256,BCT,MKD,inactive
+269055021,New Park Street,Duns Lane,adj,N,West Bridge,458024,304218,-1.144104,52.632639,BCT,MKD,active
+269055022,New Park Street,Duns Lane,opp,SW,West Bridge,458031,304203,-1.144003,52.632504,BCT,MKD,active
+269055023,Bede House,Western Boulevard,opp,S,West Bridge,458125,303990,-1.142652,52.630579,BCT,MKD,active
+269055024,Wilberforce Road,Upperton Road,W Bound,W,West End,457618,303462,-1.150234,52.625887,BCT,MKD,active
+269055025,Wilberforce Road,Upperton Road,E Bound,E,West End,457640,303472,-1.149907,52.625974,BCT,MKD,active
+269055026,Lotus Road,WYCOMBE ROAD,opp,E,Humberstone,461561,305674,-1.091579,52.645338,BCT,MKD,active
+269055027,Beaconsfield Road,Fosse Road South,adj,N,West End,457295,303573,-1.154986,52.626919,BCT,MKD,active
+269055028,Westcotes Drive,Fosse Road South,opposite,N,West End,457363,303884,-1.153927,52.629707,BCT,MKD,active
+269055029,Hinckley Road,Fosse Road Central,adj,N,West End,457450,304168,-1.152593,52.632251,BCT,MKD,active
+269055030,Hinckley Road,Fosse Road South,outside,S,West End,457435,304088,-1.152828,52.631533,BCT,MKD,active
+269055031,Westcotes Drive,Fosse Road South,adj,S,West End,457355,303793,-1.154061,52.62889,BCT,MKD,active
+269055032,Ashleigh Road,Fosse Road South,adj,S,West End,457291,303495,-1.155058,52.626218,BCT,MKD,active
+269055033,Haymarket Bus Station,Charles Street,Stand HK,,Leicester,458874,304828,-1.131438,52.638031,BCS,,active
+269055034,Haymarket Bus Station,Charles Street,Stand HJ,,Leicester,458873,304833,-1.131452,52.638076,BCS,,active
+269055035,Hoods Close,BEAUMONT LEYS LANE,adj,S,Beaumont Leys,457476,308690,-1.151422,52.672895,BCT,MKD,active
+269055036,Percival Street,Humberstone Road,adj,W,Humberstone,460511,305284,-1.107167,52.64195,BCT,MKD,active
+269055037,Coriander Road,Western Boulevard,opp,N,West End,458075,303538,-1.14347,52.626521,BCT,MKD,active
+269056000,Frampton Avenue,Hinckley Road,outside,W,Western Park,456733,304204,-1.163179,52.63265,BCT,MKD,active
+269056001,Dovelands School,Hinckley Road,opposite,W,Western Park,456579,304194,-1.165456,52.632576,BCT,MKD,active
+269056002,Sunnycroft Road,Hinckley Road,opp,W,Western Park,456372,304226,-1.168509,52.632885,BCT,MKD,active
+269056003,Western Park,Hinckley Road,opp,W,Western Park,456101,304259,-1.172507,52.633209,BCT,MKD,active
+269056004,Western Park,Hinckley Road,adj,E,Western Park,456204,304276,-1.170982,52.633352,BCT,MKD,active
+269056005,Sunnycroft Road,Hinckley Road,outside,E,Western Park,456405,304228,-1.168021,52.632899,BCT,MKD,active
+269056006,Dovelands School,Hinckley Road,outside,E,Western Park,456690,304213,-1.163813,52.632735,BCT,MKD,active
+269056007,Mostyn Street,Hinckley Road,adjacent,E,West End,456939,304259,-1.160127,52.633122,BCT,MKD,active
+269056008,St Paul's Church,Glenfield Road,outside,W,West End,457396,304437,-1.153344,52.634674,BCT,MKD,active
+269056009,Muriel Road,Glenfield Road,adj,W,Western Park,457257,304473,-1.155391,52.635013,BCT,MKD,active
+269056010,Woodville Road,Glenfield Road,W Bound,W,Western Park,456968,304548,-1.159648,52.635717,BCT,MKD,active
+269056011,Westfield Road,Glenfield Road,adj,W,Western Park,456345,304740,-1.16882,52.637508,BCT,MKD,active
+269056012,Letchworth Road,Glenfield Road,W Bound,W,Western Park,456054,304814,-1.173107,52.638203,BCT,MKD,active
+269056013,Letchworth Road,Glenfield Road,adj,E,Western Park,456100,304824,-1.172426,52.638288,BCT,MKD,active
+269056014,Westfield Road,Glenfield Road,opp,E,Western Park,456360,304762,-1.168595,52.637704,BCT,MKD,active
+269056015,Ambrose Close,Glenfield Road,adj,SE,Dane Hills,456587,304704,-1.165251,52.637159,BCT,MKD,active
+269056016,Henley Road,Petworth Drive,opp,NW,Dane Hills,457021,304669,-1.158844,52.636799,BCT,MKD,active
+269056017,Henley Road,Petworth Drive,outside,NE,Dane Hills,457065,304691,-1.15819,52.636992,BCT,MKD,active
+269056018,Sandhurst Road,Aikman Avenue,adj,NW,Dane Hills,456853,304769,-1.161309,52.637716,BCT,MKD,active
+269056019,Crawford Road,Aikman Avenue,opp,NW,Dane Hills,456672,304922,-1.163958,52.63911,BCT,MKD,active
+269056020,Mossgate,Aikman Avenue,adj,NW,New Parks,456554,305053,-1.165679,52.6403,BCT,MKD,active
+269056021,Adcock Road,Aikman Avenue,opposite,NW,New Parks,456469,305140,-1.16692,52.641091,BCT,MKD,inactive
+269056022,Coates Avenue,Aikman Avenue,opp,NW,New Parks,456384,305210,-1.168164,52.641729,BCT,MKD,active
+269056023,Aikman Close,Aikman Avenue,opp,NW,New Parks,456253,305346,-1.170077,52.642965,BCT,MKD,active
+269056024,Kay Road,Aikman Avenue,adj,SE,New Parks,455923,305667,-1.174899,52.645884,BCT,MKD,active
+269056025,Pindar Road,Aikman Avenue,adj,SE,New Parks,456138,305504,-1.171749,52.644397,BCT,MKD,active
+269056026,Aikman Close,Aikman Avenue,adj,SE,New Parks,456240,305378,-1.170263,52.643254,BCT,MKD,active
+269056027,Coates Avenue,Aikman Avenue,outside,SE,New Parks,456418,305196,-1.167664,52.641599,BCT,MKD,active
+269056028,Mossgate,Aikman Avenue,opp,SE,New Parks,456581,305040,-1.165282,52.64018,BCT,MKD,active
+269056029,Crawford Road,Aikman Avenue,adj,SE,Dane Hills,456720,304888,-1.163254,52.638799,BCT,MKD,active
+269056030,Sandhurst Road,Aikman Avenue,outside,SE,Dane Hills,456860,304778,-1.161204,52.637796,BCT,MKD,active
+269056031,Fosse Road North,Henley Road,outside,E,Newfoundpool,457353,304790,-1.153918,52.637852,BCT,MKD,active
+269056032,Garland Crescent,Groby Road,adj,NW,Leicester,457043,305705,-1.158341,52.646109,BCT,MKD,active
+269056033,Mary Road,Groby Road,adj,NW,Leicester Frith,456897,305885,-1.160467,52.647743,BCT,MKD,active
+269056034,Darlington Road,Groby Road,adj,W,Leicester Frith,456551,306051,-1.165552,52.649271,BCT,MKD,active
+269056035,Heathley Park Drive,Groby Road,opp,W,Leicester Frith,456343,306141,-1.168611,52.650102,BCT,MKD,active
+269056036,Samson Road,Stephenson Drive,adj,E,Newfoundpool,456913,305310,-1.16033,52.642572,BCT,MKD,active
+269056037,Bloxham Road,Pindar Road,adj,NW,New Parks,456756,305383,-1.162637,52.643245,BCT,MKD,active
+269056038,New Park House,Pindar Road,opp,NW,New Parks,456640,305448,-1.16434,52.643841,BCT,MKD,active
+269056039,Gillman Road,Pindar Road,opp,W,New Parks,456360,305552,-1.16846,52.644805,BCT,MKD,active
+269056040,Aikman Avenue,Pindar Road,adjacent,NE,New Parks,456130,305545,-1.1718662,52.6447623,BCT,MKD,active
+269056041,Gillman Road,Pindar Road,adj,E,New Parks,456301,305576,-1.169328,52.645027,BCT,MKD,active
+269056042,Kay Road,Birds Nest Avenue,opp,SE,New Parks,456064,305806,-1.172791,52.647119,BCT,MKD,active
+269056043,Pindar Road,Birds Nest Avenue,outside,SE,New Parks,456257,305628,-1.169969,52.645499,BCT,MKD,active
+269056044,Pindar Road,Birds Nest Avenue,NW Bound,NW,New Parks,456204,305652,-1.170749,52.64572,BCT,MKD,active
+269056045,Kay Road,Birds Nest Avenue,adjacent,NW,New Parks,456075,305778,-1.172634,52.646866,BCT,MKD,active
+269056046,New Park House,Pindar Road,adj,SE,New Parks,456572,305497,-1.165337,52.644289,BCT,MKD,active
+269056047,Glazebrook Road,Gillman Road,adj,N,New Parks,456368,305630,-1.168329,52.645506,BCT,HAR,active
+269056048,Glazebrook Road,Gillman Road,opp,S,New Parks,456388,305634,-1.168033,52.64554,BCT,HAR,active
+269056049,Ambrose Close,Glenfield Road,opp,W,Dane Hills,456659,304651,-1.164196,52.636675,BCT,MKD,active
+269056050,Christ The King School,Glenfield Road,outside,W,Dane Hills,456697,304634,-1.163638,52.636518,BCT,MKD,active
+269057000,Orchard Street,Belgrave Gate,Stand BG,S,Leicester,458940,305037,-1.130423,52.639906,BCT,MKD,active
+269057001,Haymarket,Haymarket,Stand BA,SW,Leicester,458809,304744,-1.132413,52.637283,BCT,MKD,inactive
+269057002,Haymarket,Haymarket,Stand BB,SW,Leicester,458799,304720,-1.132565,52.637068,BCT,MKD,inactive
+269057003,Haymarket,Belgrave Gate,Stand BC,SW,Leicester,458791,304699,-1.132687,52.63688,BCT,MKD,inactive
+269057004,Haymarket,Haymarket,Stand BD,SW,Leicester,458785,304679,-1.132779,52.636701,BCT,MKD,inactive
+269057005,Haymarket Bus Station,Charles Street,Stand HE,,Leicester,458868,304853,-1.131522,52.638256,BCS,,active
+269057006,Haymarket Bus Station,Charles Street,Stand HD,,Leicester,458867,304858,-1.131536,52.638301,BCS,,active
+269057007,Charles Street,Charles Street,Stand EJ,NW,Leicester,459059,304364,-1.128787,52.63384,BCT,MKD,active
+269057008,Haymarket Bus Station,Charles Street,Stand HL,,Leicester,458875,304823,-1.131424,52.637986,BCS,,active
+269057009,Charles Street,Charles Street,Stand CH,N,Leicester,458982,304482,-1.129904,52.634909,BCT,MKD,active
+269057010,Charles Street,Charles Street,Stand CR,N,Leicester,458961,304585,-1.130196,52.635837,BCT,MKD,inactive
+269057010A,Charles Street,Charles Street,Stand not supplied,N,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269057010B,Charles Street (Stand not supplied),Charles Street,outside,N,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269057011,Charles Street,Charles Street,Stand CL,N,Leicester,458955,304614,-1.130279,52.636099,BCT,MKD,active
+269057012,Charles Street,Charles Street,Stand CM,,Leicester,458934,304676,-1.130578,52.636658,BCS,,active
+269057013,Charles Street,Charles Street,Stand CU,,Leicester,458928,304702,-1.130662,52.636893,BCS,,inactive
+269057014,Charles Street,Charles Street,Stand CA,,Leicester,458922,304833,-1.130728,52.638071,BCS,,inactive
+269057015,Charles Street,Charles Street,Stand CB,,Leicester,458927,304812,-1.130658,52.637882,BCS,,inactive
+269057016,Charles Street,Charles Street,Stand CC,,Leicester,458931,304795,-1.130602,52.637728,BCS,,inactive
+269057017,Charles Street,Charles Street,Stand CD,,Leicester,458936,304778,-1.130531,52.637575,BCS,,inactive
+269057018,Charles Street,Charles Street,Stand CE,,Leicester,458940,304760,-1.130475,52.637413,BCS,,inactive
+269057019,Charles Street,Charles Street,Stand CF,,Leicester,458945,304742,-1.130404,52.63725,BCS,,inactive
+269057020,Charles Street,Charles Street,Stand CA,,Leicester,458953,304705,-1.130293,52.636917,BCS,,active
+269057021,Haymarket,Haymarket,Stand BQ,SW,Leicester,458816,304766,-1.132306,52.63748,BCT,MKD,inactive
+269057022,Charles Street,Charles Street,Stand CB,S,Leicester,458964,304669,-1.130136,52.636592,BCT,MKD,active
+269057023,Charles Street,Charles Street,Stand CC,S,Leicester,458985,304574,-1.129843,52.635736,BCT,MKD,active
+269057024,Charles Street,Charles Street,Stand CD,S,Leicester,458991,304557,-1.129757,52.635582,BCT,MKD,active
+269057025,Charles Street,Charles Street,Stand CE,S,Leicester,459000,304526,-1.12963,52.635303,BCT,MKD,active
+269057026,Charles Street,Charles Street,Stand CF,S,Leicester,459003,304511,-1.129588,52.635168,BCT,MKD,active
+269057027,Haymarket Bus Station,Charles Street,Stand HB,,Leicester,458865,304866,-1.131564,52.638374,BCS,,active
+269057028,Charles Street,Charles Street,Stand EA,SE,Leicester,459079,304376,-1.12849,52.633946,BCT,MKD,active
+269057029,Charles Street,Charles Street,Stand EB,SE,Leicester,459106,304360,-1.128094,52.633799,BCT,MKD,active
+269057030,Rutland Street,Rutland Street,Stand EK,SW,Leicester,459008,304360,-1.129541,52.63381,BCT,MKD,active
+269057031,Sybil Road,Rowley Fields Avenue,adj,SE,Leicester,456777,302080,-1.162894,52.613552,BCT,MKD,active
+269057032,Haymarket Bus Station,Charles Street,Stand HH,,Leicester,458872,304837,-1.131466,52.638112,BCS,,active
+269057033,Humberstone Gate,Humberstone Gate,Stand DA,E,Leicester,459022,304669,-1.129279,52.636586,BCT,MKD,active
+269057033A,Humberstone Gate,Humberstone Gate,Stand not supplied,,Leicester,7,0,-7.5571602,49.7668072,BCS,,inactive
+269057034,Humberstone Gate,Humberstone Gate,Stand DB,E,Leicester,459058,304689,-1.128744,52.636762,BCT,MKD,active
+269057035,Humberstone Gate,Humberstone Gate,Stand DC,E,Leicester,459076,304693,-1.128477,52.636796,BCT,MKD,active
+269057036,Humberstone Gate,Humberstone Gate,Stand DD,E,Leicester,459137,304708,-1.127572,52.636924,BCT,MKD,active
+269057037,Humberstone Gate,Humberstone Gate,Stand DE,E,Leicester,459160,304712,-1.127229,52.636961,BCT,MKD,active
+269057038,Humberstone Gate,Humberstone Gate,Stand DF,W,Leicester,459129,304674,-1.127691,52.636623,BCT,MKD,active
+269057039,Humberstone Gate,Humberstone Gate,Stand DG,W,Leicester,459090,304666,-1.128279,52.636548,BCT,MKD,active
+269057040,Humberstone Gate,Humberstone Gate,Stand DH,W,Leicester,459066,304659,-1.128627,52.636494,BCT,MKD,active
+269057041,Humberstone Gate,Humberstone Gate,Stand DJ,W,Leicester,459004,304642,-1.129556,52.636346,BCT,MKD,active
+269057042,Charles Street,Charles Street,Stand CG,S,Leicester,459005,304495,-1.129562,52.635024,BCT,MKD,active
+269057043,Leicester Mercury,St George's Way,opp,W,Leicester,459317,304310,-1.124985,52.633327,BCT,MKD,active
+269057044,Station Street,LONDON ROAD,Stand ED,SE,Leicester,459280,304090,-1.125571,52.631353,BCT,MKD,active
+269057044A,Railway Station,London Road,Arrivals,S,Leicester,7,0,-7.5571602,49.7668072,BCT,MKD,inactive
+269057045,Rail Station,LONDON ROAD,Stand EE,SE,Leicester,459292,304077,-1.125396,52.631235,BCT,MKD,active
+269057046,Rail Station,LONDON ROAD,Stand EF,SE,Leicester,459316,304040,-1.125048,52.6309,BCT,MKD,active
+269057047,Prebend Street,London Road,adj,SE,Leicester,459437,303904,-1.123285,52.629664,BCT,MKD,active
+269057048,Saxby Street,London Road,Stand A,S,Leicester,459573,303767,-1.121301,52.628418,BCT,MKD,active
+269057049,Saxby Street,London Road,Stand B,SE,Leicester,459586,303754,-1.121111,52.6283,BCT,MKD,active
+269057050,Collingham Road,Roundhay Road,opp,NE,Leicester,457038,302546,-1.158959,52.617714,BCT,MKD,active
+269057051,Hamilton Street,Evington Road,adj,E,Evington,459853,303591,-1.117197,52.626805,BCT,MKD,active
+269057052,St Peters Road,Melbourne Road,outside,N,Highfields,460061,303938,-1.114061,52.629901,BCT,MKD,active
+269057053,Donnington Street,Melbourne Road,opp,N,Highfields,460090,304173,-1.11359,52.63201,BCT,MKD,active
+269057054,Duffield Street,Melbourne Road,opposite,N,Highfields,460074,304401,-1.113785,52.634062,BCT,MKD,active
+269057055,Melbourne Road,St Peter's Road,opposite,W,Highfields,460006,303907,-1.114879,52.629629,BCT,MKD,active
+269057056,Highfield Street,St Peter's Road,opp,E,Highfields,459935,303924,-1.115925,52.629789,BCT,MKD,active
+269057057,Highfield Street,Sparkenhoe Street,adj,NW,Highfields,459848,303938,-1.117208,52.629925,BCT,MKD,active
+269057058,Lincoln Street,Sparkenhoe Street,adj,NW,Highfields,459646,304108,-1.120161,52.631475,BCT,MKD,active
+269057059,Lincoln Street,Sparkenhoe Street,opp,SE,Highfields,459651,304126,-1.120084,52.631636,BCT,MKD,active
+269057060,Cecil Road,Nedham Street,adj,NW,Highfields,460039,304740,-1.114241,52.637113,BCT,MKD,active
+269057061,Upper Charnwood Street,Nedham Street,adj,NW,Highfields,459906,304897,-1.116177,52.638539,BCT,MKD,active
+269057062,Humberstone Road,Nedham Street,near,SE,Leicester,459818,305006,-1.117458,52.639528,BCT,MKD,inactive
+269057063,Maynard Road,Nedham Street,opp,SE,Highfields,459984,304822,-1.115038,52.637856,BCT,MKD,inactive
+269057064,Dysart Way,Humberstone Road,opp,SW,Leicester,459740,304999,-1.118611,52.639474,BCT,MKD,active
+269057065,Brunswick Street,Humberstone Road,opp,SW,Leicester,459559,304836,-1.121315,52.638028,BCT,MKD,active
+269057066,Brunswick Street,Humberstone Road,adj,NE,Leicester,459520,304833,-1.121892,52.638006,BCT,MKD,active
+269057067,Madras Road,Humberstone Road,adj,NE,Leicester,459555,304867,-1.121369,52.638307,BCT,MKD,active
+269057068,Dysart Way,Humberstone Road,Stand 1,NE,Leicester,459667,304980,-1.119694,52.639311,BCT,MKD,inactive
+269057069,Dysart Way,Humberstone Road,Stand A,NE,Leicester,459675,304988,-1.119574,52.639382,BCT,MKD,active
+269057070,Dysart Way,Humberstone Road,Stand B,NE,Leicester,459681,304995,-1.119484,52.639444,BCT,MKD,active
+269057071,Leicester College,Belgrave Gate,opp,S,Belgrave,459184,305495,-1.126738,52.643993,BCT,MKD,active
+269057072,George Street,Belgrave Gate,adj,S,Leicester,459051,305269,-1.128744,52.641976,BCT,MKD,active
+269057073,Crafton Street East,St Matthew's Way,adj,SE,Leicester,459399,304867,-1.123674,52.638325,BCT,MKD,inactive
+269057074,Manitoba Road,Christow Street,adj,N,Leicester,459474,305064,-1.12253,52.640087,BCT,MKD,active
+269057075,Manitoba Road,Christow Street,opp,S,Leicester,459506,305156,-1.122041,52.640911,BCT,MKD,active
+269057076,Madras Road,Ottawa Road,opp,E,Leicester,459513,304999,-1.121966,52.639499,BCT,MKD,active
+269057077,Kashmir Road,Taylor Road,adj,S,Leicester,459458,305297,-1.122725,52.642183,BCT,MKD,active
+269057078,Kashmir Road,Taylor Road,opp,N,Leicester,459464,305381,-1.122621,52.642938,BCT,MKD,active
+269057081,Haymarket Bus Station,Charles Street,Stand HZ,,Leicester,458898,304756,-1.131096,52.637381,BCS,,active
+269057081A,Haymarket Bus Station,Charles Street,Stand not supplied,,Leicester,7,0,-7.5571602,49.7668072,BCS,,inactive
+269057082,Haymarket Bus Station,Charles Street,Stand HY,,Leicester,458897,304761,-1.13111,52.637426,BCS,,active
+269057083,Haymarket Bus Station,Charles Street,Stand HX,,Leicester,458896,304767,-1.131124,52.63748,BCS,,active
+269057084,Haymarket Bus Station,Charles Street,Stand HW,,Leicester,458895,304773,-1.131137,52.637534,BCS,,active
+269057085,Haymarket Bus Station,Charles Street,Stand HV,,Leicester,458893,304778,-1.131166,52.63758,BCS,,active
+269057086,Haymarket Bus Station,Charles Street,Stand HT,,Leicester,458892,304783,-1.13118,52.637625,BCS,,active
+269057087,Haymarket Bus Station,Charles Street,Stand HS,,Leicester,458891,304788,-1.131194,52.63767,BCS,,active
+269057088,Haymarket Bus Station,Charles Street,Stand HR,,Leicester,458890,304793,-1.131208,52.637715,BCS,,active
+269057089,Haymarket Bus Station,Charles Street,Stand HQ,,Leicester,458888,304798,-1.131236,52.63776,BCS,,active
+269057090,Haymarket Bus Station,Charles Street,Stand HP,,Leicester,458887,304804,-1.13125,52.637814,BCS,,active
+269057091,Haymarket Bus Station,Charles Street,Stand HN,,Leicester,458886,304809,-1.131264,52.637859,BCS,,active
+269057092,Haymarket Bus Station,Charles Street,Stand HM,,Leicester,458876,304817,-1.13141,52.637932,BCS,,active
+269057093,Charles Street,Charles Street,Stand EC,SE,Leicester,459187,304301,-1.126907,52.63326,BCT,MKD,active
+269057094,Rail Station,WATERLOO WAY,Stand EH,NW,Leicester,459245,304076,-1.126093,52.631234,BCT,MKD,inactive
+269057095,Charles Street,Charles Street,Stand CJ,N,Leicester,458978,304506,-1.129959,52.635125,BCT,MKD,active
+269057096,Charles Street,Charles Street,Stand CK,N,Leicester,458973,304524,-1.130029,52.635288,BCT,MKD,active
+269070068,Musson Road,Chadwell Road,adj,SE,New Parks,455207,305292,-1.185543,52.642586,BCT,HAR,active
+269070069,Frolesworth Road,Kerrial Road,adj,W,New Parks,455180,305236,-1.185951,52.642086,BCT,HAR,active
+269070070,Brex Rise,Sacheverel Road,adjacent,W,New Parks,454898,304814,-1.190188,52.638321,BCT,HAR,active
+269070071,Tatlow Road,Ibbetson Avenue,N Bound,N,New Parks,454349,305076,-1.198257,52.640731,BCT,HAR,active
+269070072,Cranstone Crescent,Cranstone Crescent,outside,E,New Parks,454443,305121,-1.196861,52.641126,BCT,HAR,active
+269070073,Forbes Close,Tournament Road,opp,S,New Parks,454499,305029,-1.1960547,52.64029,BCT,HAR,active
+269070074,Brex Rise,Sacheverel Road,opp,E,New Parks,454900,304823,-1.190157,52.638402,BCT,HAR,active
+269070075,Frolesworth Road,Kerrial Road,opp,E,New Parks,455179,305246,-1.185964,52.642176,BCT,HAR,active
+269070076,Musson Road,Chadwell Road,opp,N,New Parks,455190,305299,-1.185793,52.642651,BCT,HAR,active
+269070077,Stenson Road,Bonney Road,adjacent,SE,New Parks,456185,305906,-1.170986,52.648005,BCT,HAR,active
+269070101,Cantrell Road,Meadwell Road,adjacent,SE,Leicester,454714,303387,-1.1931492,52.6255083,BCT,HAR,active
+269070102,Cantrell Road,Meadwell Road,opposite,NW,Leicester,454699,303383,-1.1933715,52.6254738,BCT,HAR,active
+269070121,Cranfield Road,Burnaston Road,adj,NW,Aylestone,458006,300771,-1.144973,52.601655,BCT,MKD,active
+269070122,Cranfield Road,Burnaston Road,opp,SE,Aylestone,458021,300771,-1.144758,52.601656,BCT,MKD,active
+269070154,Churchgate,CHURCH GATE,Stand BG,SE,Leicester,458605,304930,-1.135395,52.638975,BCT,MKD,inactive
+269070155,Avery Hill,Winforde Crescent,adjacent,E,Braunstone,454813,303753,-1.19162,52.628792,BCT,MKD,active
+269070156,Meadwell Road,Meadwell Road,adj,S,Braunstone,454579,303533,-1.195113,52.626838,BCT,HAR,active
+269070157,Gunthorpe Road,Heyford Road,adj,W,Braunstone,454629,303637,-1.194357,52.627768,BCT,HAR,active
+269070158,Camville Road,Hamelin Road,opposite,E,Braunstone,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269070159,St Nicholas Place ,St Nicholas Place,Stand PD ,S,Leicester,458303,304527,-1.139928,52.635387,BCT,CUS,inactive
+269070160,Pilkington Road,Woodshawe Rise,adj,SE,Braunstone,455155,303035,-1.186687,52.622304,BCT,CUS,active
+269070161,Camville Road,Hamelin Road,adj,W,Braunstone,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269070162,Greengate Lane,Leicester Road,opp,NW,Leicester,457780,309540,-1.146778,52.680504,BCT,CUS,active
+269070163,Folville Rise,Waltham Avenue,opposite,W,Braunstone,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269070164,Woodshawe Rise,Woodshawe Rise,opp,W,Braunstone,455434,302965,-1.182578,52.621646,BCT,MKD,active
+269070165,Meadwell Road,Meadwell Road,opp,N,Leicester,454561,303531,-1.1953856,52.6268181,BCT,HAR,active
+269070166,Gunthorpe Road,Heyford Road,opp,E,Braunstone,454613,303648,-1.194592,52.627869,BCT,HAR,active
+269070167,Webster Road,Hollins Road,adj,S,Braunstone,455188,303708,-1.186088,52.62835,BCT,MKD,active
+269070168,Gallards Hill,Gallards Hill,adj,W,Braunstone,455395,303608,-1.183047,52.62743,BCT,MKD,active
+269070169,Hollins Road,Gallards Hill,just before,E,Braunstone,455237,303605,-1.185381,52.627419,BCT,CUS,inactive
+269070170,Gallards Hill,Gallards Hill,outside,E,Braunstone,455317,303643,-1.184193,52.627753,BCT,HAR,active
+269070189,Byway Road,Broadway Road,adj,SE,Evington,461070,302601,-1.099402,52.617771,BCT,HAR,active
+269070190,Highway,Broadway,SE Bound,SE,Evington,461184,302536,-1.097731,52.617174,BCT,HAR,active
+269070191,Tournament Road,Tatlow Road,adj,E,New Parks,454579,304961,-1.1948838,52.6396707,BCT,HAR,active
+269070193,Blue Gates Road,Heatherbrook Road,adj,N,Beaumont Leys,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269070194,Blue Gates Road,Heatherbrook Road,opp,S,Beaumont Leys,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269070195,Lipton Road,Harrison Road,adj,NE,Belgrave,459972,306652,-1.114884,52.654307,BCT,CUS,active
+269070196,Leire Street,Harrison Road,opp,SW,Belgrave,459971,306618,-1.114905,52.654001,BCT,CUS,active
+269070259,Byway Road,Broadway Road,opp,W,Evington,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269070260,Midway Road,Trueway Road,adj,N,Evington,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269080061,Greengate Lane,Leicester Road,adj,SE,Leicester,457795,309550,-1.1465596,52.6805885,BCT,MKD,active
+269080082,Kingsway Road,Highway Road,Corner,N,Evington,461278,302786,-1.096296,52.619411,BCT,CUS,active
+269080100,Ruby Street,Pool Road,opp,W,Newfoundpool,457160,304920,-1.156747,52.639041,BCT,HAR,active
+269080128,National Space Centre,Wallingford Road,outside,S,Belgrave,458828,306650,-1.131793,52.654414,BCT,CUS,active
+269080129,Great Central Railway,The Sidings,Inside,N,Birstall,458676,308049,-1.133792,52.667005,BCT,CUS,active
+269080131,De Montfort Street,De Montfort Street,outside,NE,Leicester,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269080133,St Paul's School,Spencefield Lane,opp,S,Goodwood,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269080135,Judgemeadow School Grounds,Marydene Drive,inside,N,Evington,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269080181,St Patrick School,Harrison Road,outside,S,Belgrave,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269080202,Cannock Street,Wenlock Way,adj,S,Leicester,462218,307544,-1.081518,52.662072,BCT,CUS,inactive
+269080205,Maidenhead Avenue,Maidenhead Avenue,outside,N,Hamilton,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269080238,Dillon Way,Dillon Way,adj,E,New Parks,455825,306183,-1.17626,52.650532,BCT,HAR,active
+269080245,Thomas Moore Primary School,Knighton Road,opp,E,Knighton,460222,301893,-1.112055,52.611501,BCT,CUS,active
+269080264,Riverside College,Braunstone Lane East,inside,N,Leicester,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+269080265,Hoods Close,BEAUMONT LEYS LANE,opp,N,Beaumont Leys,457462,308709,-1.151626,52.673068,BCT,MKD,active
+269080300,St Nicholas Circle,St Nicholas Circle,Jewry Wall,NE,Leicester,7,0,-7.5571602,49.7668072,BCT,CUS,inactive
+2690LESTER0,Leicester Rail Station,London Road,Entrance,,Leicester,459328,304043,-1.124871,52.630926,RSE,,active
+2690ZZGCLCN,Great Central Railway,The Sidings,Entrance,,Leicester,7,0,-7.5571602,49.7668072,RSE,,inactive
+2690ZZGCLCN0,Great Central Railway,The Sidings,Entrance,,Birstall,458721,308206,-1.133098,52.668412,TMU,,active
+269030128,Gravel Street,GRAVEL STREET,Stand BP,NE,Leicester,458626,304924,-1.135092,52.638924,BCT,MKD,active
+269030094,St Margaret's Bus Station,,Stand SY,,Leicester,458746,305042,-1.1332971,52.6399722,BCS,,active
+269030095,St Margaret's Bus Station,,Stand SZ,,Leicester,458749,305044,-1.1332401,52.6399864,BCS,,active
+269037044,St Saviours Road,Drinkstone Road,adjacent,NE,Leicester,461263,304171,-1.096256,52.6318595,BCT,MKD,active
